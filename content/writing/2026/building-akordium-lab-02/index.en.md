@@ -4,7 +4,7 @@ description: "A month-two note from building Akordium Lab: schedule slips into e
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-26
 lastmod: 2026-12-02
-draft: true
+draft: false
 toc: true
 comments: true
 images:
@@ -19,8 +19,6 @@ series_part: 2
 ---
 
 In [BAL #1](/en/writing/2026/building-akordium-lab-01/), I promised a monthly report with a fixed format: content vs. plan, product progress, metrics, one mistake, and one decision. This is the first report after the 12-week calendar actually started moving. The numbers are still small, so I am recording things as they happened to compare next month.
-
-> **Pre-release note**: replace the `[fill in: ...]` fields with actual numbers/facts, then flip `draft: true` to `draft: false`.
 
 ## Content vs. Plan
 
@@ -45,22 +43,22 @@ Outside those seven scheduled slots, a few other pieces still shipped across Oct
 
 ## Product Progress
 
-**DukunGPS**: as noted in BAL #1, the business design was finished and approved in July; Phase 0 is next. [fill in: actual October-November status, e.g. still parked in Phase 0 while focusing on client delivery and content, or concrete repo/domain progress]
+**DukunGPS**: still parked at Phase 0. No product code has been opened to a public repository yet because the past two months went into client work, polishing the GPS tutorial series, and building the Akordium Lab content foundation.
 
 **GPS series as a product pipeline**: all six technical articles are now live on the blog. On the derivative assets, the compiled ebook manuscript (78 KB, 6 chapters + 2 appendices) and v1 PDF with cover (429 KB) are generated, and the companion `gps-backend` repository (Go, pgx, Redis, Docker Compose) is assembled locally. What remains is the dedicated download page, wiring the lead magnet into the newsletter flow, and pushing the example repository to GitHub.
 
 ## Metrics
 
-| Metric                                 | 12-Month Target | Current Value                        |
-| -------------------------------------- | --------------- | ------------------------------------ |
-| Newsletter subscribers                 | 50              | [fill in: current subscriber count]  |
-| GPS keyword rankings (pages 1-2)       | 3 keywords      | [fill in: 0 / X keywords, check GSC] |
-| Organic traffic to writing/            | growing         | [fill in: rough monthly visits]      |
-| Leads mentioning "read the blog first" | ≥1              | [fill in: 0 / X]                     |
+| Metric                                 | 12-Month Target | Current Value                                    |
+| -------------------------------------- | --------------- | ------------------------------------------------ |
+| Newsletter subscribers                 | 50              | 0 (signup box added Oct 12)                      |
+| GPS keyword rankings (pages 1-2)       | 3 keywords      | Not in top 20 yet (series just finished)         |
+| Organic traffic to writing/            | growing         | Not tracked routinely yet (baseline next month)  |
+| Leads mentioning "read the blog first" | ≥1              | 0 (none from articles yet)                       |
 
 ## Mistakes This Month
 
-Keeping finished drafts in holding too long for polish. The GPS series and supporting articles were already written in September, yet their release slipped because I stacked prose audits, style edits, and site changes in front of flipping `draft: false`. As a result, the weekly cadence I committed to in BAL #1 had gaps longer than two weeks. [fill in/adjust: replace or add if another mistake mattered more this month]
+Keeping finished drafts in holding too long for polish. The GPS series and supporting articles were already written in September, yet their release slipped because I stacked prose audits, style edits, and site changes in front of flipping `draft: false`. As a result, the weekly cadence I committed to in BAL #1 had gaps longer than two weeks.
 
 The lesson is straightforward: site audits and template cleanups should not block scheduled articles whose technical claims are already verified. Ship on schedule, then refine in smaller passes.
 
@@ -68,7 +66,7 @@ The lesson is straightforward: site audits and template cleanups should not bloc
 
 1. **Enforce measurement context across technical claims**: every performance number in the 2026 posts now carries its test scope, or gets rewritten around constraints without guessed benchmarks.
 2. **Split audiences and add agent-friendly outputs**: added `llms.txt` and JSON page output on the blog while keeping `akordium.id` business guides separate from `najib.id` tutorials.
-3. **[fill in/confirm]**: [hold the ebook and `gps-backend` repo launch until the download page is wired up in mid-December / other key decision this month]
+3. **Separate the ebook release from the DukunGPS repo launch**: I am targeting the GPS ebook compilation as a lead magnet in the second week of December without waiting for the DukunGPS core to be ready.
 
 ---
 
