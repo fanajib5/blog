@@ -3,8 +3,8 @@ title: "Geofencing with PostGIS: Real-Time Entry-Exit Detection"
 description: "Detecting when vehicles enter and exit areas with PostGIS: polygon geofences, ST_Within, entry/exit events using window functions, up to POI radius with geography, tested against real routes."
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-11
-lastmod: 2026-11-11
-draft: true
+lastmod: 2026-12-02
+draft: false
 toc: true
 comments: true
 images:

@@ -3,8 +3,8 @@ title: "Membangun Real-Time GPS Dashboard"
 description: "Episode terakhir seri GPS Backend: mengirim posisi armada ke peta lewat WebSocket, Redis pub/sub, dan Leaflet.js. Saya uji alurnya dari Go dan Redis sampai browser."
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-25
-lastmod: 2026-11-25
-draft: true
+lastmod: 2026-12-02
+draft: false
 toc: true
 comments: true
 images:

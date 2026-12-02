@@ -1,9 +1,9 @@
 ---
 title: "Building Akordium Lab #2: The Actual First Month"
-description: "A month-two note from building Akordium Lab: what happened to the schedule, product progress, and a few things I need to fix."
+description: "A month-two note from building Akordium Lab: schedule slips into early December, ebook and article progress, and what needs fixing."
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-26
-lastmod: 2026-11-26
+lastmod: 2026-12-02
 draft: true
 toc: true
 comments: true
@@ -18,53 +18,62 @@ series: "building-akordium-lab"
 series_part: 2
 ---
 
-In [BAL #1](/en/writing/2026/building-akordium-lab-01/), I promised a monthly report with a fixed format: content vs. plan, product progress, metrics, one mistake, and one decision. This is the first report with numbers. Let’s see if I can keep this format going next month too.
+In [BAL #1](/en/writing/2026/building-akordium-lab-01/), I promised a monthly report with a fixed format: content vs. plan, product progress, metrics, one mistake, and one decision. This is the first report after the 12-week calendar actually started moving. The numbers are still small, so I am recording things as they happened to compare next month.
 
-> **Draft status**: sections marked _(fill in)_ are still waiting for my October notes. I’ll fill them in before the November 26 release. The outline is here; I just need to make sure the story matches what actually happened.
+> **Pre-release note**: replace the `[fill in: ...]` fields with actual numbers/facts, then flip `draft: true` to `draft: false`.
 
 ## Content vs. Plan
 
-Here’s the October-November schedule I put in the roadmap:
+Here is the October-November roadmap schedule alongside what actually shipped through early December:
 
-| Item                   | Schedule | Outcome                                              |
-| ---------------------- | -------- | ---------------------------------------------------- |
-| GPS-3 Decode Packet    | Oct 14   | _(fill in: published on time / delayed / revised)_   |
-| AI-1 Workflow AI       | Oct 13   | _(fill in)_                                          |
-| GPS-4 TimescaleDB      | Oct 28   | _(fill in)_                                          |
-| AI-2 Apps Script       | Nov 10   | _(fill in)_                                          |
-| GPS-5 Geofencing       | Nov 11   | _(fill in)_                                          |
-| OPS-1 Modular Monolith | Nov 24   | _(fill in)_                                          |
-| GPS-6 Dashboard        | Nov 25   | _(fill in)_                                          |
+| Item                   | Schedule | Outcome                                  |
+| ---------------------- | -------- | ---------------------------------------- |
+| AI-1 Workflow AI       | Oct 13   | Published Oct 25 (12 days late)          |
+| GPS-3 Decode Packet    | Oct 14   | Published Oct 25 (11 days late)          |
+| GPS-4 TimescaleDB      | Oct 28   | Published Dec 2 (5 weeks late)           |
+| AI-2 Apps Script       | Nov 10   | Published Dec 2 (3 weeks late)           |
+| GPS-5 Geofencing       | Nov 11   | Published Dec 2 (3 weeks late)           |
+| OPS-1 Modular Monolith | Nov 24   | Published Dec 2 (8 days late)            |
+| GPS-6 Dashboard        | Nov 25   | Published Dec 2 (7 days late)            |
 
-_(fill in: write what went to plan and what didn’t. If everything stayed on schedule, include what it took. If something slipped, explain why. I’ll check my notes first rather than make something up.)_
+On the calendar, the October-November batch slipped badly. The drafts for all six GPS chapters, AI-2, and OPS-1 were actually written back in September, but they stayed in draft while I went through English localizations, style revisions, and an anti-slop audit before finally flipping them together in early December.
+
+Outside those seven scheduled slots, a few other pieces still shipped across October and November:
+
+- **najib.id**: `BAL #1` went live on October 9 together with English versions of the 2026 articles, followed by a new post on [Real-Time GPS Pipeline Reliability](/en/writing/2026/realtime-pipeline-reliability/) on November 11. On the site side, I added a newsletter signup card (Web3Forms), a series index, plus `llms.txt` and JSON outputs.
+- **akordium.id**: four fleet and logistics business articles went live on November 11, with the remaining two (`Fleet Dashboards` and `Fleet-System Pilot Checklist`) following in early December once their technical counterparts were out.
 
 ## Product Progress
 
-**DukunGPS**: as mentioned in BAL #1, the business design was finished and approved in July; Phase 0 is next. _(fill in: check what actually moved this month. The open-source core repo, domain, landing page, or nothing yet? If nothing moved, note why.)_
+**DukunGPS**: as noted in BAL #1, the business design was finished and approved in July; Phase 0 is next. [fill in: actual October-November status, e.g. still parked in Phase 0 while focusing on client delivery and content, or concrete repo/domain progress]
 
-**GPS series as a product pipeline**: six chapters are final drafts with tested code; the compiled ebook manuscript is assembled (±80 KB, 6 chapters + 2 appendices). _(fill in: check the status of the PDF, download page, and lead magnet.)_
+**GPS series as a product pipeline**: all six technical articles are now live on the blog. On the derivative assets, the compiled ebook manuscript (78 KB, 6 chapters + 2 appendices) and v1 PDF with cover (429 KB) are generated, and the companion `gps-backend` repository (Go, pgx, Redis, Docker Compose) is assembled locally. What remains is the dedicated download page, wiring the lead magnet into the newsletter flow, and pushing the example repository to GitHub.
 
 ## Metrics
 
-| Metric                                      | 12-Month Target | Current Value                         |
-| ------------------------------------------- | --------------- | ------------------------------------- |
-| Newsletter subscribers                      | 50              | _(fill in)_                           |
-| GPS keyword rankings (pages 1-2)            | 3 keywords      | _(fill in: top position + keyword)_   |
-| Organic traffic to writing/                 | growing         | _(fill in: rough figures this month)_ |
-| Leads mentioning "read the blog first"      | ≥1              | _(fill in)_                           |
+| Metric                                 | 12-Month Target | Current Value                        |
+| -------------------------------------- | --------------- | ------------------------------------ |
+| Newsletter subscribers                 | 50              | [fill in: current subscriber count]  |
+| GPS keyword rankings (pages 1-2)       | 3 keywords      | [fill in: 0 / X keywords, check GSC] |
+| Organic traffic to writing/            | growing         | [fill in: rough monthly visits]      |
+| Leads mentioning "read the blog first" | ≥1              | [fill in: 0 / X]                     |
 
 ## Mistakes This Month
 
-_(fill in: pick one mistake that actually happened and what I learned from it. Check the decision log instead of picking from this list just because it sounds good. Maybe the deadline was too optimistic, a post kept getting rewritten, or client work took over. I’ll see what the notes say.)_
+Keeping finished drafts in holding too long for polish. The GPS series and supporting articles were already written in September, yet their release slipped because I stacked prose audits, style edits, and site changes in front of flipping `draft: false`. As a result, the weekly cadence I committed to in BAL #1 had gaps longer than two weeks. [fill in/adjust: replace or add if another mistake mattered more this month]
+
+The lesson is straightforward: site audits and template cleanups should not block scheduled articles whose technical claims are already verified. Ship on schedule, then refine in smaller passes.
 
 ## Key Decisions
 
-_(fill in: note the decisions I actually made this month and why. The early plan included releasing the ebook as a lead magnet and requiring tested sample code. Check whether those really became decisions.)_
+1. **Enforce measurement context across technical claims**: every performance number in the 2026 posts now carries its test scope, or gets rewritten around constraints without guessed benchmarks.
+2. **Split audiences and add agent-friendly outputs**: added `llms.txt` and JSON page output on the blog while keeping `akordium.id` business guides separate from `najib.id` tutorials.
+3. **[fill in/confirm]**: [hold the ebook and `gps-backend` repo launch until the download page is wired up in mid-December / other key decision this month]
 
 ---
 
-Writing the second report honestly still takes some effort. Next month I’ll write the third report and take stock at mid-quarter. Then I’ll choose what comes next: message queues, an API layer, or deployment.
+Writing the second report honestly still takes effort when the schedule slipped. Next month I will write the third report after the GPS ebook release and pick the next track: message queues, an API layer, or deployment.
 
-If you’re also building something and want to keep each other accountable, [get in touch](/en/contact/). You can follow the next report via [RSS](/en/writing/index.xml).
+If you are also building something and want to keep each other accountable, [get in touch](/en/contact/). You can follow the next report via [RSS](/en/writing/index.xml).
 
 Cheers.

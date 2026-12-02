@@ -1,9 +1,9 @@
 ---
 title: "Building Akordium Lab #2: Bulan Pertama yang Sebenarnya"
-description: "Catatan bulan kedua membangun Akordium Lab, dari jadwal yang kejadian, progres produk, sampai hal-hal yang perlu saya benahi."
+description: "Catatan bulan kedua membangun Akordium Lab, dari jadwal yang sempat mundur sampai awal Desember, progres ebook dan artikel, sampai hal-hal yang perlu saya benahi."
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-26
-lastmod: 2026-11-26
+lastmod: 2026-12-02
 draft: true
 toc: true
 comments: true
@@ -18,52 +18,61 @@ series: "building-akordium-lab"
 series_part: 2
 ---
 
-Di [BAL #1](/writing/2026/building-akordium-lab-01/) saya menjanjikan laporan bulanan dengan format tetap: konten vs rencana, progres produk, metrik, satu kesalahan, dan satu keputusan. Ini laporan pertama yang punya angka. Kita lihat saja apakah saya sanggup mempertahankan format ini bulan depan juga.
+Di [BAL #1](/writing/2026/building-akordium-lab-01/) saya menjanjikan laporan bulanan dengan format tetap: konten vs rencana, progres produk, metrik, satu kesalahan, dan satu keputusan. Ini laporan pertama setelah kalender 12 minggu benar-benar berjalan. Angkanya belum besar, tapi saya tetap catat apa adanya supaya bisa dibandingkan bulan depan.
 
-> **Status draft**: bagian bertanda _(isi)_ masih menunggu catatan Oktober. Saya isi sebelum rilis 26 November. Kerangka besarnya sudah ada, tinggal memastikan ceritanya cocok dengan yang benar-benar terjadi.
+> **Catatan sebelum flip**: ganti bagian bertanda `[isi: ...]` dengan angka/fakta aktual, lalu ubah `draft: true` menjadi `draft: false`.
 
 ## Konten vs Rencana
 
-Ini jadwal Oktober-November yang saya catat di roadmap:
+Ini jadwal Oktober-November yang saya taruh di roadmap beserta realisasinya sampai awal Desember:
 
-| Item                   | Jadwal | Hasil                                               |
-| ---------------------- | ------ | --------------------------------------------------- |
-| GPS-3 Decode Packet    | 14 Okt | _(isi: terbit tepat waktu / telat / revisi jadwal)_ |
-| AI-1 Workflow AI       | 13 Okt | _(isi)_                                             |
-| GPS-4 TimescaleDB      | 28 Okt | _(isi)_                                             |
-| AI-2 Apps Script       | 10 Nov | _(isi)_                                             |
-| GPS-5 Geofencing       | 11 Nov | _(isi)_                                             |
-| OPS-1 Monolith Modular | 24 Nov | _(isi)_                                             |
-| GPS-6 Dashboard        | 25 Nov | _(isi)_                                             |
+| Item                   | Jadwal | Realisasi                                             |
+| ---------------------- | ------ | ----------------------------------------------------- |
+| AI-1 Workflow AI       | 13 Okt | Terbit 25 Okt (telat 12 hari)                         |
+| GPS-3 Decode Packet    | 14 Okt | Terbit 25 Okt (telat 11 hari)                         |
+| GPS-4 TimescaleDB      | 28 Okt | Terbit 2 Des (telat 5 minggu)                         |
+| AI-2 Apps Script       | 10 Nov | Terbit 2 Des (telat 3 minggu)                         |
+| GPS-5 Geofencing       | 11 Nov | Terbit 2 Des (telat 3 minggu)                         |
+| OPS-1 Monolith Modular | 24 Nov | Terbit 2 Des (telat 8 hari)                           |
+| GPS-6 Dashboard        | 25 Nov | Terbit 2 Des (telat 7 hari)                           |
 
-_(isi: ceritakan apa yang berjalan dan apa yang meleset. Kalau semua sesuai jadwal, tulis juga apa yang harus dikorbankan. Kalau ada yang telat, jelaskan sebabnya. Nanti saya cek catatan dulu supaya tidak mengarang.)_
+Secara jadwal, gelombang Oktober-November memang banyak mundur. Naskah keenam part seri GPS, AI-2, dan OPS-1 sebenarnya sudah selesai ditulis sejak September, tapi tertahan di fase revisi gaya bahasa, terjemahan Inggris, dan audit *anti-slop* sebelum akhirnya di-flip serentak di awal Desember.
+
+Di luar tujuh item di tabel itu, ada pekerjaan lain yang tetap keluar selama Oktober-November:
+
+- **najib.id**: `BAL #1` terbit 9 Oktober beserta versi bahasa Inggris untuk seluruh artikel 2026, disusul artikel baru [Reliability Pipeline GPS Real-Time](/writing/2026/realtime-pipeline-reliability/) pada 11 November. Di sisi situs, saya menambah kotak newsletter (Web3Forms), halaman indeks seri, serta `llms.txt` dan output JSON.
+- **akordium.id**: empat artikel bisnis armada dan logistik terbit pada 11 November, lalu dua artikel sisa (`Dashboard Armada` dan `Checklist Pilot Sistem Armada`) menyusul di awal Desember setelah pasangan teknisnya terbit.
 
 ## Progres Produk
 
-**DukunGPS**: dari BAL #1, business design selesai dan disetujui Juli, berikutnya Fase 0. _(isi: cek apa yang benar-benar bergerak bulan ini. Repo core open source, domain, halaman tunggu, atau memang belum ada yang maju? Kalau belum, tulis alasannya.)_
+**DukunGPS**: dari BAL #1, business design selesai dan disetujui Juli, berikutnya Fase 0. [isi: status nyata Oktober-November, misalnya belum sempat bergerak karena fokus merapikan layanan/klien dan konten, atau progres repo/domain yang terjadi]
 
-**Seri GPS sebagai pipeline produk**: enam bab sudah selesai sebagai draft final dengan kode teruji; manuskrip ebook kompilasi sudah tersusun (±80 KB, 6 bab + 2 lampiran). _(isi: cek status PDF, halaman unduh, dan cara kerja lead magnet-nya.)_
+**Seri GPS sebagai pipeline produk**: keenam artikel teknis di blog kini sudah lengkap terbit. Di sisi aset turunan, manuskrip kompilasi ebook (78 KB, 6 bab + 2 lampiran) dan PDF v1 dengan cover (429 KB) sudah tergenerasi, sementara repo kode pendamping `gps-backend` sudah tersusun lokal (Go, pgx, Redis, Docker Compose). Yang belum beres tinggal halaman unduh khusus, penyambungan ke alur newsletter sebagai lead magnet, dan push repo contoh ke GitHub.
 
 ## Metrik
 
-| Metrik                                 | Target 12 bulan | Nilai sekarang                        |
-| -------------------------------------- | --------------- | ------------------------------------- |
-| Newsletter subscriber                  | 50              | _(isi)_                               |
-| Ranking keyword GPS (hal. 1-2)         | 3 keyword       | _(isi: posisi terbaik + keyword-nya)_ |
-| Trafik organik writing/                | tumbuh          | _(isi: angka kasar bulan ini)_        |
-| Lead yang menyebut "baca blognya dulu" | ≥1              | _(isi)_                               |
+| Metrik                                 | Target 12 bulan | Nilai sekarang                    |
+| -------------------------------------- | --------------- | --------------------------------- |
+| Newsletter subscriber                  | 50              | [isi: jumlah subscriber saat ini] |
+| Ranking keyword GPS (hal. 1-2)         | 3 keyword       | [isi: 0 / X keyword, cek GSC]     |
+| Trafik organik writing/                | tumbuh          | [isi: angka kasar kunjungan/bln]  |
+| Lead yang menyebut "baca blognya dulu" | ≥1              | [isi: 0 / X]                      |
 
 ## Kesalahan Bulan Ini
 
-_(isi: pilih satu kesalahan yang memang terjadi dan apa yang saya pelajari. Cek log keputusan dulu, jangan pilih dari daftar kemungkinan ini hanya karena kedengarannya bagus. Bisa jadi jadwalnya terlalu optimistis, tulisan bolak-balik direvisi, atau pekerjaan klien makan waktu. Nanti lihat faktanya.)_
+Menahan naskah yang sudah jadi terlalu lama di fase poles. Naskah seri GPS dan artikel pendukungnya sebenarnya sudah selesai sejak September, tetapi tertunda rilisnya karena saya menumpuk pekerjaan audit bahasa, revisi gaya, dan pembaruan fitur situs sebelum membalik status `draft`. Akibatnya ritme mingguan yang saya targetkan di BAL #1 bolong lebih dari dua minggu. [isi/sesuaikan: tambah atau ubah jika ada kesalahan lain yang lebih utama bulan ini]
+
+Pelajarannya cukup sederhana: audit dan perbaikan template situs jangan dijadikan alasan menunda rilis artikel yang secara teknis sudah teruji. Rilis dulu sesuai jadwal, rapikan sisanya bertahap.
 
 ## Keputusan Penting
 
-_(isi: tulis keputusan yang benar-benar saya ambil bulan ini dan alasannya. Rencana awalnya termasuk rilis ebook sebagai lead magnet dan mewajibkan kode contoh diuji. Cek lagi apakah keduanya memang jadi keputusan bulan ini.)_
+1. **Menstandarkan klaim teknis dan audit *anti-slop* sebelum rilis massal**: semua angka performa di artikel 2026 harus punya konteks uji yang jelas, atau diganti penjelasan batasannya tanpa angka tebakan.
+2. **Menyiapkan pondasi agen & distribusi**: menambahkan `llms.txt` dan output JSON di blog serta memisahkan artikel bisnis `akordium.id` dari tutorial teknis `najib.id` supaya tiap situs berbicara ke audiensnya masing-masing.
+3. **[isi/konfirmasi]**: [lanjut menunda rilis ebook & repo `gps-backend` sampai halaman unduh siap di minggu kedua Desember / keputusan lain bulan ini]
 
 ---
 
-Menulis laporan kedua dengan jujur ternyata masih perlu usaha. Bulan depan saya akan menulis laporan ketiga dan melihat lagi progres pertengahan kuartal. Setelah itu baru memilih topik lanjutan: antrean pesan, API layer, atau deployment.
+Menulis laporan kedua tetap butuh usaha ekstra untuk jujur pada jadwal yang meleset. Bulan depan saya akan menulis laporan ketiga setelah rilis ebook GPS dan meninjau topik kuartal berikutnya: antrean pesan, API layer, atau deployment.
 
 Kalau kamu juga sedang membangun sesuatu dan ingin saling menjaga komitmen, [hubungi saya](/contact/). Laporan berikutnya bisa diikuti lewat [RSS](/writing/index.xml).
 

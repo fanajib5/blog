@@ -3,8 +3,8 @@ title: "Monolith Modular Dulu, Microservice Nanti: Filosofi Kesederhanaan di Bac
 description: "Kenapa monolith modular masih jadi pilihan default saya, dan masalah seperti apa yang baru layak dibayar dengan microservice."
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-24
-lastmod: 2026-11-24
-draft: true
+lastmod: 2026-12-02
+draft: false
 toc: true
 comments: true
 images:

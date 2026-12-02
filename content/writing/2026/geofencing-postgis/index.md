@@ -3,8 +3,8 @@ title: "Geofencing dengan PostGIS: Deteksi Masuk-Keluar Real-Time"
 description: "Mendeteksi kendaraan masuk dan keluar area dengan PostGIS, dari polygon geofence dan ST_Within sampai event entry/exit dan POI radius geography. Saya coba dengan rute nyata."
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-11
-lastmod: 2026-11-11
-draft: true
+lastmod: 2026-12-02
+draft: false
 toc: true
 comments: true
 images:

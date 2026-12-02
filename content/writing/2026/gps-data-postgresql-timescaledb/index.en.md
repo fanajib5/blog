@@ -3,8 +3,8 @@ title: "Storing GPS Data with PostgreSQL and TimescaleDB"
 description: "Storing millions of GPS points without bringing PostgreSQL to its knees: hypertable setup, continuous aggregates for reporting, compression policies for historical data, all tested with 155k rows."
 author: "Faiq Najib Al-Aziz"
 date: 2026-10-28
-lastmod: 2026-10-28
-draft: true
+lastmod: 2026-12-02
+draft: false
 toc: true
 comments: true
 images:

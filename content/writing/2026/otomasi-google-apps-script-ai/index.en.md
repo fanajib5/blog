@@ -3,8 +3,8 @@ title: "Automating Google Apps Script with AI Assistance"
 description: "An invoice reminder example with Apps Script. I asked AI to help write it, then tested the logic on my laptop before copying it into Google’s editor."
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-10
-lastmod: 2026-11-10
-draft: true
+lastmod: 2026-12-02
+draft: false
 toc: true
 comments: true
 images:

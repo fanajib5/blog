@@ -3,8 +3,8 @@ title: "Building a Real-Time GPS Dashboard"
 description: "The last GPS Backend episode: sending fleet positions to a map with WebSockets, Redis pub/sub, and Leaflet.js. I tested the flow from Go and Redis through to a browser."
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-25
-lastmod: 2026-11-25
-draft: true
+lastmod: 2026-12-02
+draft: false
 toc: true
 comments: true
 images:

@@ -3,8 +3,8 @@ title: "Modular Monolith First, Microservices Later: A Philosophy of Backend Sim
 description: "Why the modular monolith is still my default, and what kind of problem might make microservices worth the cost."
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-24
-lastmod: 2026-11-24
-draft: true
+lastmod: 2026-12-02
+draft: false
 toc: true
 comments: true
 images:

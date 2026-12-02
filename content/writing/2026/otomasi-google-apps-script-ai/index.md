@@ -3,8 +3,8 @@ title: "Otomasi Google Apps Script dengan Bantuan AI"
 description: "Contoh reminder invoice dengan Apps Script. Saya minta bantuan AI menulisnya, lalu menguji logikanya di laptop sebelum menyalin ke editor Google."
 author: "Faiq Najib Al-Aziz"
 date: 2026-11-10
-lastmod: 2026-11-10
-draft: true
+lastmod: 2026-12-02
+draft: false
 toc: true
 comments: true
 images:

@@ -3,8 +3,8 @@ title: "Menyimpan Data GPS dengan PostgreSQL + TimescaleDB"
 description: "Menyimpan jutaan titik GPS tanpa membuat PostgreSQL tumbang: setup hypertable, continuous aggregate untuk reporting, compression policy untuk data lama: semua diuji dengan 155 ribu baris data."
 author: "Faiq Najib Al-Aziz"
 date: 2026-10-28
-lastmod: 2026-10-28
-draft: true
+lastmod: 2026-12-02
+draft: false
 toc: true
 comments: true
 images:
