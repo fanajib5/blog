@@ -711,12 +711,8 @@ textarea {
 }
 
 .content {
+  max-width: 68ch;
   overflow-wrap: break-word;
-
-  p,
-  li {
-    max-width: 68ch;
-  }
 
   figure {
     height: auto;
