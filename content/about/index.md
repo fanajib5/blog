@@ -47,10 +47,10 @@ Tertarik untuk bekerja sama? Lihat halaman [Layanan](/services/) atau langsung [
 
 ## Find me on...
 
-* Telegram: [@fanajib5](http://t.me/fanajib5)
-* Twitter: [@fanajib5](https://twitter.com/fanajib5)
-* GitHub: [fanajib5](https://github.com/fanajib5)
-* LinkedIn: [fanajib5](https://linkedin.com/in/fanajib5)
+* Telegram: <a href="http://t.me/fanajib5" target="_blank" rel="me noopener">@fanajib5</a>
+* Twitter: <a href="https://twitter.com/fanajib5" target="_blank" rel="me noopener">@fanajib5</a>
+* GitHub: <a href="https://github.com/fanajib5" target="_blank" rel="me noopener">fanajib5</a>
+* LinkedIn: <a href="https://linkedin.com/in/fanajib5" target="_blank" rel="me noopener">fanajib5</a>
 * Email: [faiq.najib@gmail.com](mailto:faiq.najib@gmail.com)
 * CV: [faiq-resume.pdf](/cv/faiq-resume.pdf)
 

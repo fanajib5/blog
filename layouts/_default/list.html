@@ -14,9 +14,12 @@
 			<div class="dim post-year" id="{{ .Key }}">{{ .Key }}</div>
 			<ul class="lsn post-list">
 				{{ range .Pages -}}
-				<li class="post-item">
-					<span class="dim post-day">{{ .Date.Format "Jan 02" }}</span>
-					<a href="{{.RelPermalink}}" class="post-title">{{.Title | markdownify}}</a>
+				<li>
+					<a href="{{ .RelPermalink }}" class="post-item tdln">
+						<span class="post-title">{{ .Title | markdownify }}</span>
+						<span class="dotted-line" aria-hidden="true"></span>
+						<time class="dim post-day" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "01-02" }}</time>
+					</a>
 				</li>
 				{{- end }}
 			</ul>
