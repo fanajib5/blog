@@ -4,7 +4,7 @@
   position: fixed;
   top: 0.75rem;
   left: 0.75rem;
-  z-index: 1000;
+  z-index: 1002;
   padding: 0.5rem 0.875rem;
   border: 1px solid var(--c-border);
   border-radius: 4px;
@@ -52,6 +52,11 @@ h6 {
 }
 
 // Dotted-line archive list
+.post-list {
+  flex: 1;
+  min-width: 0;
+}
+
 a.post-item {
   display: flex;
   align-items: baseline;
@@ -60,6 +65,7 @@ a.post-item {
 
   .post-title {
     min-width: 0;
+    overflow-wrap: break-word;
   }
 
   .dotted-line {
@@ -107,7 +113,7 @@ a.post-item {
   display: none;
   position: fixed;
   inset: 0;
-  z-index: 999;
+  z-index: 1001;
   padding: 1.5rem;
   background: rgba(0, 0, 0, 0.78);
   align-items: center;

@@ -1,19 +1,100 @@
-{{- $src := .Destination | safeURL -}}
-{{- $alt := .Text -}}
-{{- $title := .Title -}}
+{{- /* Determine content path for error messages. */}}
+{{- $path := "" }}
+{{- with .Page.File }}
+	{{- $path = .Path }}
+{{- else }}
+	{{- $path = .Path }}
+{{- end }}
+
+{{- /* Get image resource. */}}
+{{- $u := urls.Parse .Destination }}
+{{- $r := "" }}
+{{- if $u.IsAbs }}
+	{{- with resources.GetRemote $u.String }}
+		{{- with .Err }}
+			{{- errorf "Unable to get remote image %s: %s. See %s" $u.String . $path }}
+		{{- else }}
+			{{- $r = . }}
+		{{- end }}
+	{{- else }}
+		{{- errorf "Unable to get remote image %s. See %s" $u.String $path }}
+	{{- end }}
+{{- else }}
+	{{- with .Page.Resources.Get $u.Path }}
+		{{- $r = . }}
+	{{- else }}
+		{{- with resources.Get $u.Path }}
+			{{- $r = . }}
+		{{- else }}
+			{{- errorf "Unable to get image %s. See %s" $u.Path $path }}
+		{{- end }}
+	{{- end }}
+{{- end }}
+
+{{- $alt := "" -}}
+{{- with .PlainText }}{{ $alt = . }}{{ end -}}
+{{- $title := "" -}}
+{{- with .Title }}{{ $title = . }}{{ end -}}
+{{- $src := .Destination -}}
+{{- $fullSrc := .Destination -}}
+{{- $w := "" -}}
+{{- $h := "" -}}
+{{- $srcset := "" -}}
+{{- $loading := "lazy" -}}
+{{- $decoding := "async" -}}
+{{- $sizes := "(max-width: 768px) 100vw, (max-width: 1200px) 90vw, 1200px" -}}
+
+{{- if $r -}}
+	{{- $src = $r.RelPermalink -}}
+	{{- $fullSrc = $r.RelPermalink -}}
+	{{- $w = string $r.Width -}}
+	{{- $h = string $r.Height -}}
+
+	{{- if .Page.File -}}
+		{{- if or (eq .Page.File.Filename "set-up-first-but-not-first-vps/index.md") (eq .Page.File.Filename "git-installation-and-configuration/index.md") -}}
+			{{- $loading = "eager" -}}
+		{{- end -}}
+	{{- end -}}
+
+	{{- if $r.Width -}}
+		{{- $small := $r.Resize "600x webp q85" -}}
+		{{- $medium := $r.Resize "1200x webp q85" -}}
+		{{- $large := $r.Resize "1920x webp q90" -}}
+		{{- $srcset = printf "%s 600w, %s 1200w, %s 1920w" $small.RelPermalink $medium.RelPermalink $large.RelPermalink -}}
+		{{- $src = $medium.RelPermalink -}}
+		{{- $fullSrc = $large.RelPermalink -}}
+	{{- end -}}
+{{- end -}}
+
 {{- if .IsBlock -}}
-  {{- $id := printf "lb-%s" (substr (md5 (printf "%s-%d" .Destination .Ordinal)) 0 10) -}}
-  <figure id="wrap-{{ $id }}" class="lightbox-wrap">
-    <a href="#{{ $id }}" class="lightbox-trigger" aria-label="{{ if $alt }}{{ $alt }}{{ else }}Preview image{{ end }}">
-      <img src="{{ $src }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }} loading="lazy">
-    </a>
-    {{- with $title }}
-    <figcaption class="dim">{{ . }}</figcaption>
-    {{- end }}
-    <a href="#wrap-{{ $id }}" id="{{ $id }}" class="lightbox" aria-label="Close image preview">
-      <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy">
-    </a>
-  </figure>
+	{{- $id := printf "lb-%s" (substr (md5 (printf "%s-%d" .Destination .Ordinal)) 0 10) -}}
+	<figure id="wrap-{{ $id }}" class="lightbox-wrap">
+		<a href="#{{ $id }}" class="lightbox-trigger tdln" aria-label="{{ if $alt }}{{ $alt }}{{ else }}Preview image{{ end }}">
+			<img
+				src="{{ $src }}"
+				{{- if $srcset }} srcset="{{ $srcset }}" sizes="{{ $sizes }}"{{ end -}}
+				{{- if $w }} width="{{ $w }}" height="{{ $h }}"{{ end }}
+				alt="{{ $alt }}"
+				{{- if $title }} title="{{ $title }}"{{ end }}
+				loading="{{ $loading }}"
+				decoding="{{ $decoding }}"
+			>
+		</a>
+		{{- with $title }}
+		<figcaption class="dim">{{ . }}</figcaption>
+		{{- end }}
+		<a href="#wrap-{{ $id }}" id="{{ $id }}" class="lightbox tdln" aria-label="Close image preview">
+			<img src="{{ $fullSrc }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+		</a>
+	</figure>
 {{- else -}}
-  <img src="{{ $src }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }} loading="lazy">
+	<img
+		src="{{ $src }}"
+		{{- if $srcset }} srcset="{{ $srcset }}" sizes="{{ $sizes }}"{{ end -}}
+		{{- if $w }} width="{{ $w }}" height="{{ $h }}"{{ end }}
+		alt="{{ $alt }}"
+		{{- if $title }} title="{{ $title }}"{{ end }}
+		loading="{{ $loading }}"
+		decoding="{{ $decoding }}"
+	>
 {{- end -}}

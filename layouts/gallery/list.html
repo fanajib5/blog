@@ -1,0 +1,23 @@
+{{ define "main" }}
+<style></style>
+<main id="main" tabindex="-1" class="wrapper">
+  <h1>{{.Title | markdownify}}</h1>
+  {{ if .Content -}}
+  <div class="content">
+    {{ .Content }}
+  </div>
+  {{- end }}
+
+  {{- range (.Pages.ByParam "shot_date").Reverse}}
+  <div class="album">
+    {{ $albumLink := .RelPermalink -}}
+    <h2><a href="{{ $albumLink }}" class="tdln">{{.Title | markdownify}}</a></h2>
+    <a href="{{ $albumLink }}" class="album-row">
+      {{- range $image := .Params.images -}}
+      <div class="img-tile"><img src="{{ $albumLink }}{{  $image }}" height="130px" width="auto" loading="lazy"></div>
+      {{- end -}}
+    </a>
+  </div>
+  {{- end }}
+</main>
+{{- end }}
