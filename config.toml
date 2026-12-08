@@ -67,6 +67,10 @@ tabWidth = 4
   series = "series"
   pillar = "pillar"
 
+[mediaTypes]
+  [mediaTypes."application/atom+xml"]
+    suffixes = ["xml"]
+
 [outputFormats]
   [outputFormats.Atom]
     mediaType = "application/atom+xml"
