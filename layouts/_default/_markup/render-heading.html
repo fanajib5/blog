@@ -1,0 +1,4 @@
+<h{{ .Level }} id="{{ .Anchor | safeURL }}"{{ range $k, $v := .Attributes }}{{ if ne $k "id" }} {{ $k }}="{{ $v }}"{{ end }}{{ end }}>
+  {{- .Text | safeHTML -}}
+  {{- if and (ge .Level 2) .Anchor }} <a href="#{{ .Anchor | safeURL }}" class="anchor tdln dim" aria-label="Anchor link">#</a>{{ end -}}
+</h{{ .Level }}>

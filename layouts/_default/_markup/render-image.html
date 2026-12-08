@@ -1,0 +1,19 @@
+{{- $src := .Destination | safeURL -}}
+{{- $alt := .Text -}}
+{{- $title := .Title -}}
+{{- if .IsBlock -}}
+  {{- $id := printf "lb-%s" (substr (md5 (printf "%s-%d" .Destination .Ordinal)) 0 10) -}}
+  <figure id="wrap-{{ $id }}" class="lightbox-wrap">
+    <a href="#{{ $id }}" class="lightbox-trigger" aria-label="{{ if $alt }}{{ $alt }}{{ else }}Preview image{{ end }}">
+      <img src="{{ $src }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }} loading="lazy">
+    </a>
+    {{- with $title }}
+    <figcaption class="dim">{{ . }}</figcaption>
+    {{- end }}
+    <a href="#wrap-{{ $id }}" id="{{ $id }}" class="lightbox" aria-label="Close image preview">
+      <img src="{{ $src }}" alt="{{ $alt }}" loading="lazy">
+    </a>
+  </figure>
+{{- else -}}
+  <img src="{{ $src }}" alt="{{ $alt }}"{{ with $title }} title="{{ . }}"{{ end }} loading="lazy">
+{{- end -}}
