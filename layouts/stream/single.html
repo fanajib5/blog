@@ -1,0 +1,38 @@
+{{ define "main" }}
+<main id="main" tabindex="-1" class="wrapper">
+  <div class="breadcrumb">
+    <a href="{{ "stream/" | relLangURL }}" class="back-link">&larr; {{ if eq .Site.Language.Lang "id" }}Kembali ke Stream{{ else }}Back to Stream{{ end }}</a>
+  </div>
+
+  <article class="box" id="{{ with .File }}{{ .ContentBaseName }}{{ else }}{{ md5 .RelPermalink | substr 0 8 }}{{ end }}">
+    <div class="content">
+      {{ .Content }}
+    </div>
+    <footer class="stream-footer">
+      <small><time class="dim" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Local.Format "2006-01-02 15:04" }}</time></small>
+    </footer>
+  </article>
+
+  <ul class="post-footer stream-nav lsn">
+    <li>
+      {{- with .PrevInSection }}
+      <a href="{{ .RelPermalink }}">&larr; {{ .Date.Local.Format "2006-01-02" }}</a>
+      {{- else }}
+      <span class="dim">&larr; {{ if eq .Site.Language.Lang "id" }}Awal{{ else }}Start{{ end }}</span>
+      {{- end }}
+    </li>
+    <li>
+      {{- with .NextInSection }}
+      <a href="{{ .RelPermalink }}">{{ .Date.Local.Format "2006-01-02" }} &rarr;</a>
+      {{- else }}
+      <span class="dim">{{ if eq .Site.Language.Lang "id" }}Terbaru{{ else }}Latest{{ end }} &rarr;</span>
+      {{- end }}
+    </li>
+  </ul>
+
+  {{ with .Params.comments -}}
+  <hr>
+  {{ partialCached "comments.html" . }}
+  {{- end }}
+</main>
+{{- end }}

@@ -1,0 +1,42 @@
+{{ define "main" }}
+<main id="main" tabindex="-1" class="wrapper">
+  <h1>{{ .Title | markdownify }}</h1>
+  {{ if .Content -}}
+  <div class="content">
+    {{ .Content }}
+  </div>
+  {{- end }}
+
+  {{- $paginator := .Paginate .Pages 15 -}}
+  {{- if gt (len $paginator.Pages) 0 -}}
+    {{- range $paginator.Pages }}
+    <article class="box" id="{{ with .File }}{{ .ContentBaseName }}{{ else }}{{ md5 .RelPermalink | substr 0 8 }}{{ end }}">
+      <div class="content">
+        {{ .Content }}
+      </div>
+      <footer class="stream-footer">
+        <small><time class="dim" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">{{ .Date.Local.Format "2006-01-02 15:04" }}</time></small>
+        <a href="{{ .RelPermalink }}" class="tdln dim" aria-label="{{ if eq $.Site.Language.Lang "id" }}Permalink catatan{{ else }}Note permalink{{ end }}" title="Permalink">#</a>
+      </footer>
+    </article>
+    {{- end }}
+
+    {{- if gt $paginator.TotalPages 1 }}
+    <nav class="stream-nav" aria-label="Pagination">
+      <div>
+        {{- if $paginator.HasPrev }}
+        <a href="{{ $paginator.Prev.URL }}">&larr; {{ if eq .Site.Language.Lang "id" }}Lebih baru{{ else }}Newer{{ end }}</a>
+        {{- end }}
+      </div>
+      <div>
+        {{- if $paginator.HasNext }}
+        <a href="{{ $paginator.Next.URL }}">{{ if eq .Site.Language.Lang "id" }}Lebih lama{{ else }}Older{{ end }} &rarr;</a>
+        {{- end }}
+      </div>
+    </nav>
+    {{- end }}
+  {{- else }}
+    <p class="dim">{{ if eq .Site.Language.Lang "id" }}Belum ada catatan singkat di stream.{{ else }}No stream notes published yet.{{ end }}</p>
+  {{- end }}
+</main>
+{{- end }}

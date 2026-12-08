@@ -67,9 +67,16 @@ tabWidth = 4
   series = "series"
   pillar = "pillar"
 
+[outputFormats]
+  [outputFormats.Atom]
+    mediaType = "application/atom+xml"
+    baseName = "atom"
+    isPlainText = false
+    notAlternative = false
+
 [outputs]
-  home = ["html", "rss", "markdown"]
-  section = ["html", "rss", "markdown"]
+  home = ["html", "rss", "atom", "markdown"]
+  section = ["html", "rss", "atom", "markdown"]
   page = ["html", "markdown", "json"]
 
 [params]
