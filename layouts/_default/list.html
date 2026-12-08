@@ -1,5 +1,5 @@
 {{ define "main" }}
-	<main class="wrapper">
+	<main id="main" tabindex="-1" class="wrapper">
 		<h1>
       {{ cond (eq (strings.Contains .RelPermalink "tags") true) (print "Tulisan tentang #" .Title) (.Title | markdownify) }}
     </h1>
