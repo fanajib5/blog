@@ -17,6 +17,19 @@ tags:
 
 Halaman ini mengumpulkan **tools, template, dan resource gratis** yang saya buat atau rekomendasikan untuk backend developer, independent builder, dan educator.
 
+## Ebook Gratis
+
+### Membangun GPS Backend dengan Go
+
+![Cover ebook Membangun GPS Backend dengan Go](/img/ebook/gps-backend-go-cover.png)
+
+Kompilasi seri **GPS Backend** di blog ini — dari byte mentah tracker sampai dashboard real-time, dengan kode yang diuji bukan ditulis dari ingatan: protokol TCP, decode GT06 & Teltonika, PostgreSQL + TimescaleDB, geofencing PostGIS, sampai WebSocket dashboard.
+
+- **Unduh PDF (42 halaman, A4):** [gps-backend-go.pdf](/docs/gps-backend-go.pdf)
+- **Baca serinya:** [Bagian 1](/writing/2026/memahami-gps-protocol/) · [2](/writing/2026/tcp-listener-gps-go/) · [3](/writing/2026/decode-packet-gt06-teltonika/) · [4](/writing/2026/gps-data-postgresql-timescaledb/) · [5](/writing/2026/geofencing-postgis/) · [6](/writing/2026/real-time-gps-dashboard/)
+
+{{< newsletter-box >}}
+
 ## Open Source Tools
 
 ### go-starter (Go Project Scaffolder)

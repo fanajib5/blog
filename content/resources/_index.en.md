@@ -17,6 +17,19 @@ tags:
 
 This page collects **tools, templates, and free resources** that I built or recommend for backend developers, independent builders, and educators.
 
+## Free Ebook
+
+### Building a GPS Backend with Go
+
+![Cover of the ebook "Building a GPS Backend with Go"](/img/ebook/gps-backend-go-cover.png)
+
+The **GPS Backend** series from this blog, compiled into one volume — from raw tracker bytes to a real-time dashboard, with code that was tested rather than written from memory: the TCP protocol, GT06 & Teltonika decoding, PostgreSQL + TimescaleDB, PostGIS geofencing, and the WebSocket dashboard.
+
+- **Download the PDF (42 pages, A4):** [gps-backend-go.pdf](/docs/gps-backend-go.pdf)
+- **Read the series:** [Part 1](/en/writing/2026/memahami-gps-protocol/) · [2](/en/writing/2026/tcp-listener-gps-go/) · [3](/en/writing/2026/decode-packet-gt06-teltonika/) · [4](/en/writing/2026/gps-data-postgresql-timescaledb/) · [5](/en/writing/2026/geofencing-postgis/) · [6](/en/writing/2026/real-time-gps-dashboard/)
+
+{{< newsletter-box >}}
+
 ## Open Source Tools
 
 ### go-starter (Go Project Scaffolder)

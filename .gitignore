@@ -10,8 +10,8 @@ public/
 # Environment variables
 .env
 
-# Internal planning documents
-docs/
+# Internal planning documents (root blog/docs/ only, not static/docs/)
+/docs/
 
 # Local Git worktrees
 .worktrees/
