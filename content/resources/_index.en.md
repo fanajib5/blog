@@ -21,7 +21,7 @@ This page collects **tools, templates, and free resources** that I built or reco
 
 ### Building a GPS Backend with Go
 
-![Cover of the ebook "Building a GPS Backend with Go"](/img/ebook/gps-backend-go-cover.png)
+![Cover of the ebook "Building a GPS Backend with Go"](gps-backend-go-cover.png)
 
 The **GPS Backend** series from this blog, compiled into one volume — from raw tracker bytes to a real-time dashboard, with code that was tested rather than written from memory: the TCP protocol, GT06 & Teltonika decoding, PostgreSQL + TimescaleDB, PostGIS geofencing, and the WebSocket dashboard.
 
