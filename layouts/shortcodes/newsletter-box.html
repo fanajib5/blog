@@ -6,16 +6,106 @@
     <p class="dim">{{ if $isID }}Dapatkan ringkasan artikel arsitektur backend, migrasi sistem, dan seri GPS langsung di inbox Anda (bebas spam, unsubs kapan saja).{{ else }}Get updates on backend architecture, legacy migrations, and the GPS series delivered straight to your inbox (zero spam, unsubscribe anytime).{{ end }}</p>
   </div>
   {{- if $key -}}
-  <form action="https://api.web3forms.com/submit" method="POST" class="newsletter-form">
+  <form
+    action="https://api.web3forms.com/submit"
+    method="POST"
+    class="newsletter-form"
+    data-msg-sending="{{ if $isID }}Mengirim...{{ else }}Submitting...{{ end }}"
+    data-msg-success="{{ if $isID }}Terima kasih! Email Anda berhasil terdaftar.{{ else }}Thanks! Your email has been subscribed.{{ end }}"
+    data-msg-error="{{ if $isID }}Pendaftaran gagal. Silakan coba lagi.{{ else }}Subscription failed. Please try again.{{ end }}"
+    data-msg-captcha="{{ if $isID }}Mohon selesaikan verifikasi captcha terlebih dahulu.{{ else }}Please complete the captcha verification first.{{ end }}"
+    data-msg-network="{{ if $isID }}Koneksi bermasalah. Silakan coba lagi beberapa saat lagi.{{ else }}Network error. Please try again in a moment.{{ end }}"
+  >
     <input type="hidden" name="access_key" value="{{ $key }}">
-    <input type="hidden" name="subject" value="{{ if $isID }}New Newsletter Subscriber (najib.id){{ else }}New Newsletter Subscriber (najib.id){{ end }}">
+    <input type="hidden" name="subject" value="New Newsletter Subscriber (najib.id)">
     <input type="hidden" name="from_name" value="najib.id Newsletter">
-    <input type="checkbox" name="botcheck" style="display:none">
+    <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
     <div class="newsletter-input-group">
-      <input type="email" name="email" required placeholder="{{ if $isID }}Masukkan alamat email Anda...{{ else }}Enter your email address...{{ end }}" aria-label="Email Address">
+      <input type="email" name="email" required placeholder="{{ if $isID }}Masukkan alamat email Anda...{{ else }}Enter your email address...{{ end }}" aria-label="{{ if $isID }}Alamat email{{ else }}Email address{{ end }}">
       <button type="submit" class="cta-primary">{{ if $isID }}Langganan{{ else }}Subscribe{{ end }}</button>
     </div>
+    <div class="h-captcha" data-captcha="true"></div>
+    <p class="newsletter-status" role="status" aria-live="polite" hidden></p>
   </form>
+  {{- if not (.Page.Scratch.Get "web3forms_script") -}}
+    {{- .Page.Scratch.Set "web3forms_script" true -}}
+    <script src="https://web3forms.com/client/script.js" async defer></script>
+  {{- end -}}
+  <script>
+  (function () {
+    document.querySelectorAll('.newsletter-form').forEach(function (form) {
+      if (form.dataset.enhanced === 'true') return;
+      form.dataset.enhanced = 'true';
+
+      var statusEl = form.querySelector('.newsletter-status');
+      var submitBtn = form.querySelector('button[type="submit"]');
+      var defaultLabel = submitBtn ? submitBtn.textContent : '';
+
+      function setStatus(text, state) {
+        if (!statusEl) return;
+        statusEl.textContent = text;
+        statusEl.classList.remove('is-success', 'is-error');
+        if (state) statusEl.classList.add('is-' + state);
+        statusEl.hidden = !text;
+      }
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+        var formData = new FormData(form);
+        var captchaField = form.querySelector('textarea[name="h-captcha-response"]');
+        if (captchaField && !formData.get('h-captcha-response')) {
+          setStatus(form.dataset.msgCaptcha, 'error');
+          return;
+        }
+
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = form.dataset.msgSending;
+        }
+        setStatus('', null);
+
+        fetch(form.action, {
+          method: 'POST',
+          body: formData,
+          headers: { Accept: 'application/json' }
+        })
+          .then(function (res) {
+            return res.json().then(function (data) {
+              return { ok: res.ok, data: data };
+            });
+          })
+          .then(function (result) {
+            if (result.ok && result.data && result.data.success) {
+              setStatus(form.dataset.msgSuccess, 'success');
+              form.reset();
+              if (window.hcaptcha && typeof window.hcaptcha.reset === 'function') {
+                try { window.hcaptcha.reset(); } catch (e) {}
+              }
+              if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+                window.goatcounter.count({
+                  path: 'event/newsletter-subscribe',
+                  title: 'Newsletter Subscribe (' + location.pathname + ')',
+                  event: true
+                });
+              }
+            } else {
+              var errMsg = (result.data && result.data.message) || form.dataset.msgError;
+              setStatus(errMsg, 'error');
+            }
+          })
+          .catch(function () {
+            setStatus(form.dataset.msgNetwork, 'error');
+          })
+          .finally(function () {
+            if (submitBtn) {
+              submitBtn.disabled = false;
+              submitBtn.textContent = defaultLabel;
+            }
+          });
+      });
+    });
+  })();
+  </script>
   {{- else -}}
   <p class="dim" style="font-size: 85%;">{{ if $isID }}Ikuti update artikel terbaru juga melalui <a href="{{ "writing/index.xml" | absLangURL }}">RSS Feed</a>.{{ else }}You can also follow new articles via <a href="{{ "writing/index.xml" | absLangURL }}">RSS Feed</a>.{{ end }}</p>
   {{- end -}}

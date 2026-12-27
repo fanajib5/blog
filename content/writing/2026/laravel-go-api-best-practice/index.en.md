@@ -13,6 +13,7 @@ tags:
   - laravel
   - api
   - architecture
+pillar: "backend"
 ---
 
 While working on a PHP-to-Go migration, I audited the existing routes and controllers. Before moving them, I needed to see which patterns were worth keeping and which should go. The audit was eye-opening, hahaha.

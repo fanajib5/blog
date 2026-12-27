@@ -14,6 +14,7 @@ tags:
   - cerita
 series: "hijrah-backend"
 series_part: 9
+pillar: "postgresql"
 ---
 
 Seri ini sudah ditutup di [episode lalu](/writing/2026/hijrah-backend-08/). Namun ada satu cerita yang tidak sempat masuk ke bagian utama. Kejadiannya berlangsung setelah hampir semua episode lain ditulis. Anggap saja adegan pasca-kredit: layar sudah gelap, lampu sudah menyala, tapi masih ada satu adegan lagi hehe.

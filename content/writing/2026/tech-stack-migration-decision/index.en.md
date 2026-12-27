@@ -11,6 +11,7 @@ tags:
   - notes
   - architecture
   - migration
+pillar: "backend"
 ---
 
 There was a moment where I stopped typing, leaned back in my chair, and realized: _"This isn't about refactoring anymore."_

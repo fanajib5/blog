@@ -11,6 +11,7 @@ tags:
   - communication
   - soft-skill
   - teaching
+pillar: "backend"
 ---
 
 _"Ini cuma bug kecil kan? Paling 5 menit selesai."_

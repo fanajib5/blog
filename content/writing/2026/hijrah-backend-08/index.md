@@ -14,6 +14,7 @@ tags:
   - cerita
 series: "hijrah-backend"
 series_part: 8
+pillar: "backend"
 ---
 
 Ini episode terakhir seri ini. Angka "18 bulan" di judul perlu tanda kutip: dari hari pertama sampai tulisan ini dibuat, waktunya sudah lebih dari itu. Ya sudahlah, angka di _slide_ memang punya versinya sendiri. Dari awal seri ini memang bercerita tentang selisih itu hahaha.[^1]

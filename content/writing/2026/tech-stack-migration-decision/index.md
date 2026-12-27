@@ -11,6 +11,7 @@ tags:
   - catatan
   - arsitektur
   - migration
+pillar: "backend"
 ---
 
 Ada momen di mana saya berhenti ngetik, _lean back_ di kursi, dan sadar: _"Ini bukan lagi soal refactor."_

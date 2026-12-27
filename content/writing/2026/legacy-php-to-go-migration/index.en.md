@@ -12,6 +12,7 @@ tags:
   - php
   - architecture
   - migration
+pillar: "backend"
 ---
 
 The PHP codebase I worked on had become hard to maintain. New features were harder to add, bugs showed up more often, and every deploy felt like flipping a coin. PHP itself wasn't the culprit. The system had grown for years without a clear architecture. One day I had to roll back three times after a deploy that should have been simple. That was a stressful afternoon.

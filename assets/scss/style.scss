@@ -491,6 +491,33 @@ h1 {
       padding: 0.6rem 1.25rem;
       cursor: pointer;
       font-size: 0.9rem;
+
+      &:disabled {
+        opacity: 0.65;
+        cursor: wait;
+      }
+    }
+  }
+
+  .h-captcha {
+    margin-top: 0.85rem;
+  }
+
+  .newsletter-status {
+    margin: 0.75rem 0 0;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.88rem;
+    border-left: 3px solid var(--c-border);
+    background-color: var(--c-bg);
+
+    &.is-success {
+      border-left-color: var(--c-txt);
+      color: var(--c-txt);
+    }
+
+    &.is-error {
+      border-left-color: var(--c-accent);
+      color: var(--c-accent);
     }
   }
 }

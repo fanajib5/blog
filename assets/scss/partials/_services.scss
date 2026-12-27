@@ -169,6 +169,24 @@
   }
 }
 
+// Related articles block on writing/single.html
+.related-articles {
+  margin: 2rem 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--c-border);
+
+  h2 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    font-size: 1.05rem;
+    font-family: $serif-fonts;
+  }
+}
+
+.post-pillar-item {
+  margin-bottom: 0.5rem;
+}
+
 // CTA button styles
 .cta-primary {
   display: inline-block;

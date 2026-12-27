@@ -12,6 +12,7 @@ tags:
   - rpa
   - automation
   - uipath
+pillar: "ai-dev"
 ---
 
 Every morning, I opened the same files, checked the same data, and sent a report in the same format. Day one felt normal. By day three, it was getting boring. By day ten, I was asking myself, _"Is this really human work, or just copy-paste with extra steps?"_ hehe.

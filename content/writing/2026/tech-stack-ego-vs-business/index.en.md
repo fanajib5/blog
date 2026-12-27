@@ -11,6 +11,7 @@ tags:
   - architecture
   - soft-skill
   - notes
+pillar: "backend"
 ---
 
 _So anyway_, a while back I was sitting in an internal meeting, Zoom or Google Meet, I honestly can't remember, when a colleague suddenly lit up with enthusiasm:

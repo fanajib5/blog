@@ -18,6 +18,8 @@ series: "building-akordium-lab"
 series_part: 2
 ---
 
+> **Date note:** Initially drafted on November 26, 2026 and updated on December 2, 2026 to reflect the actual release schedule through early December.
+
 In [BAL #1](/en/writing/2026/building-akordium-lab-01/), I promised a monthly report with a fixed format: content vs. plan, product progress, metrics, one mistake, and one decision. This is the first report after the 12-week calendar actually started moving. The numbers are still small, so I am recording things as they happened to compare next month.
 
 ## Content vs. Plan

@@ -12,6 +12,7 @@ tags:
   - php
   - arsitektur
   - migration
+pillar: "backend"
 ---
 
 _Codebase_ PHP yang saya tangani makin susah dipelihara. Fitur baru susah ditambahkan, _bug_ makin sering muncul, dan setiap _deploy_ rasanya seperti lempar koin. Bukan berarti PHP yang salah. Sistemnya tumbuh bertahun-tahun tanpa arsitektur yang jelas. Sampai suatu hari saya harus _rollback_ tiga kali dalam sehari gara-gara _deploy_ yang seharusnya sederhana. Lumayan bikin stres.

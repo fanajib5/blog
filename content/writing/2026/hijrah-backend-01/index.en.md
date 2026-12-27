@@ -14,6 +14,7 @@ tags:
   - story
 series: "hijrah-backend"
 series_part: 1
+pillar: "backend"
 ---
 
 The migration story began before I officially joined the company.

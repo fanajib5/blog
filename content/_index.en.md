@@ -11,7 +11,7 @@ comments: false
 <div class="hero">
 <p class="hero-tagline">Engineer. Builder. Learner.</p>
 <p class="hero-subtitle">Building backend systems, shipping digital products, and documenting lessons learned in production.</p>
-<p class="hero-proof"><a href="/en/projects/gps-fleet-tracking/">370+ endpoints migrated &middot; 194K LoC &middot; 40% fewer prod bugs &rarr;</a></p>
+<p class="hero-proof"><a href="/en/projects/gps-fleet-tracking/">370+ endpoints &middot; 194K LoC migrated &rarr;</a> &middot; <a href="/en/projects/marketing-privacy-saas/">40% fewer prod bugs (Q3&ndash;Q4 2024) &rarr;</a></p>
 </div>
 
 I'm **Faiq Najib Al-Aziz**, a software engineer focused on **Go (Golang)** and **PostgreSQL**, specializing in scalable backend systems and legacy migrations (PHP/Laravel to Go).
@@ -37,5 +37,5 @@ Curated pieces on software architecture, business tradeoffs, and system engineer
 
 - [Decision Notes: When to Migrate Your Tech Stack](/en/writing/2026/tech-stack-migration-decision/): how to evaluate business signals before deciding between refactoring vs full migration.
 - [Tech Stack Choice: Between Ego and Business](/en/writing/2026/tech-stack-ego-vs-business/): resisting shiny new tools in favor of tangible business value.
-- [Legacy PHP to Go Migration: Why, How, and Lessons Learned](/en/writing/2026/legacy-php-to-go-migration/): real-world gradual migration of 370+ endpoints with zero downtime.
+- [Legacy PHP to Go Migration: Why, How, and Lessons Learned](/en/writing/2026/legacy-php-to-go-migration/): real-world gradual, parallel migration of 370+ endpoints without breaking changes.
 - [Understanding GPS Protocol: How Tracker Devices Communicate](/en/writing/2026/memahami-gps-protocol/): deep dive into real-time tracking architectures, TCP sockets, and binary packets.

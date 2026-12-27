@@ -12,6 +12,7 @@ tags:
   - rpa
   - otomasi
   - uipath
+pillar: "ai-dev"
 ---
 
 Setiap pagi saya membuka file yang sama, memeriksa data yang sama, lalu mengirim laporan dengan format yang sama. Hari pertama terasa biasa. Hari ketiga mulai membosankan. Hari kesepuluh saya bertanya, _"Ini kerjaan manusia atau kerjaan copy-paste berjamaah?"_ hehe.

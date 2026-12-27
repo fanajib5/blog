@@ -14,6 +14,7 @@ tags:
   - story
 series: "hijrah-backend"
 series_part: 2
+pillar: "backend"
 ---
 
 In [the previous episode](/en/writing/2026/hijrah-backend-01/) I mentioned an endpoint that could take 15 seconds per call. What I remember most wasn't the technical part, but how confident I was in explanations that turned out to be wrong. Ahem.

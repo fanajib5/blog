@@ -14,6 +14,7 @@ tags:
   - story
 series: "hijrah-backend"
 series_part: 4
+pillar: "backend"
 ---
 
 If I had to boil down the one rule that ran this whole migration, I'd say: **the old system is right.**[^2]

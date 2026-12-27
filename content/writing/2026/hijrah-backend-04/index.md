@@ -14,6 +14,7 @@ tags:
   - cerita
 series: "hijrah-backend"
 series_part: 4
+pillar: "backend"
 ---
 
 Kalau disuruh merangkum satu aturan yang memegang kendali penuh atas migrasi ini, jawaban saya: **yang benar adalah yang lama.**[^2]

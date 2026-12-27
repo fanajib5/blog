@@ -14,6 +14,7 @@ tags:
   - cerita
 series: "hijrah-backend"
 series_part: 5
+pillar: "postgresql"
 ---
 
 Di [episode kedua](/writing/2026/hijrah-backend-02/), _query_-nya tidak bersalah. Di CLI cuma 78 milidetik, sementara _endpoint_-nya makan 15 detik. Kali ini kebalikannya: _query_-nya memang bersalah. Bukan karena rumit, tapi karena satu pembungkus fungsi membuatnya **mengabaikan _index_ yang sudah disiapkan**.

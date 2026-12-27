@@ -44,7 +44,13 @@
 
   {{ partial "series-nav.html" . }}
 
+  {{ partial "related-articles.html" . }}
+
   <ul class="lsn dim post-footer">
+    {{- with .Params.pillar }}
+    {{- $pSlug := . | urlize -}}
+    <li class="post-pillar-item"><a href="{{ (printf "pillar/%s/" $pSlug) | relLangURL }}" class="topic-pill">{{ partial "pillar-label.html" $pSlug }}</a></li>
+    {{- end }}
     {{- with .Params.tags }}
     <li title="label artikel"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
         fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"

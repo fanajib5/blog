@@ -14,6 +14,7 @@ tags:
   - cerita
 series: "hijrah-backend"
 series_part: 6
+pillar: "backend"
 ---
 
 Setelah migrasi ke Go, ada satu warisan yang cukup bikin saya geleng-geleng: semua repository numpuk di dua folder besar, `repository` dan `usecase`. Isinya campur aduk, dari _alert_ dan _billing_ sampai _geofence_ dan _fuel_. Secara teknis sistemnya jalan. Tapi kalau mau cari satu rumah di kota sebesar itu, saya harus hafal semua jalan.

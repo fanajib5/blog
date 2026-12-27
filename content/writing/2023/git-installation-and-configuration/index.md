@@ -13,6 +13,7 @@ tags:
   - catatan
   - git
   - github
+pillar: "backend"
 ---
 
 ![Logo Git-scm dan GitHub](git-and-github_50_1_80.webp)

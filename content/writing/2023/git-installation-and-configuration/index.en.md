@@ -13,6 +13,7 @@ tags:
   - notes
   - git
   - github
+pillar: "backend"
 ---
 
 ![Git-scm and GitHub Logo](git-and-github_50_1_80.webp)

@@ -14,6 +14,7 @@ tags:
   - story
 series: "hijrah-backend"
 series_part: 8
+pillar: "backend"
 ---
 
 This is the series' final episode. The "eighteen months" in the title needs quotation marks: by the time I wrote this, more time had passed since day one. Oh well, numbers on slides make their own rules. This series has been about that gap from the start hahaha.[^1]

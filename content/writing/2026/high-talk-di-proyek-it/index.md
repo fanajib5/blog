@@ -11,6 +11,7 @@ tags:
   - soft-skill
   - catatan
   - personal
+pillar: "backend"
 ---
 
 Ada satu jenis obrolan yang bikin saya diam sebentar, mengerutkan dahi, lalu mengangguk-angguk seolah paham. Padahal dalam hati saya sudah minta tangga lipat.

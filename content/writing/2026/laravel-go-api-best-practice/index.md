@@ -13,6 +13,7 @@ tags:
   - laravel
   - api
   - arsitektur
+pillar: "backend"
 ---
 
 Di proyek migrasi PHP ke Go yang saya kerjakan, saya mengaudit semua _route_ dan _controller_ yang ada. Sebelum migrasi, saya harus tahu _pattern_ mana yang layak dibawa dan mana yang lebih baik ditinggal. Hasil auditnya lumayan bikin melek, hahaha.

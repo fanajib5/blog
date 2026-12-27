@@ -12,6 +12,7 @@ tags:
   - rpa
   - automation
   - uipath
+pillar: "ai-dev"
 ---
 
 In some jobs, large numbers can start to feel ordinary. I saw hundreds of millions and tens of billions every day. Then one day I found a **Rp8 billion** difference in a bond worksheet. My first reaction was, _"Oh, another mismatch. Let me check it for a minute."_

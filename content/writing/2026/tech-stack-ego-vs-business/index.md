@@ -11,6 +11,7 @@ tags:
   - arsitektur
   - soft-skill
   - catatan
+pillar: "backend"
 ---
 
 _Nganu_, jadi beberapa waktu lalu saya duduk di sebuah rapat internal, entah via Zoom, entah via Google Meet, sudah lupa. Yang jelas, seorang rekan tiba-tiba semangat sekali mengusulkan sesuatu:

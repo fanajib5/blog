@@ -11,7 +11,7 @@ comments: false
 <div class="hero">
 <p class="hero-tagline">Engineer. Builder. Learner.</p>
 <p class="hero-subtitle">Membangun sistem backend, mengembangkan produk digital, dan mendokumentasikan proses belajar serta pelajaran dari produksi.</p>
-<p class="hero-proof"><a href="/projects/gps-fleet-tracking/">370+ endpoints migrated &middot; 194K LoC &middot; 40% fewer prod bugs &rarr;</a></p>
+<p class="hero-proof"><a href="/projects/gps-fleet-tracking/">370+ endpoints &middot; 194K LoC migrated &rarr;</a> &middot; <a href="/projects/marketing-privacy-saas/">40% fewer prod bugs (Q3&ndash;Q4 2024) &rarr;</a></p>
 </div>
 
 Saya **Faiq Najib Al-Aziz**, software engineer yang berfokus pada **Go (Golang)** dan **PostgreSQL**, terutama untuk sistem backend scalable dan migrasi legacy (PHP/Laravel ke Go).
@@ -37,5 +37,5 @@ Tulisan pilihan seputar arsitektur, pertimbangan bisnis, dan rekayasa sistem:
 
 - [Catatan Keputusan: Kapan Tech Stack Harus Dimigrasi](/writing/2026/tech-stack-migration-decision/): cara membaca sinyal bisnis sebelum memutuskan antara refactor vs migrasi total.
 - [Pemilihan Tech Stack: Antara Ego dan Bisnis](/writing/2026/tech-stack-ego-vs-business/): godaan teknologi terbaru vs dampak riil terhadap operasional perusahaan.
-- [Migrasi Legacy PHP ke Go: Kenapa, Bagaimana, dan Pelajarannya](/writing/2026/legacy-php-to-go-migration/): pengalaman nyata migrasi bertahap tanpa downtime dan mitigasi bug di production.
+- [Migrasi Legacy PHP ke Go: Kenapa, Bagaimana, dan Pelajarannya](/writing/2026/legacy-php-to-go-migration/): pengalaman nyata migrasi bertahap secara paralel endpoint demi endpoint tanpa breaking changes.
 - [Memahami GPS Protocol: Cara Komunikasi Device Tracker](/writing/2026/memahami-gps-protocol/): deep dive arsitektur sistem GPS real-time, socket TCP, dan packet binary.

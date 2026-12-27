@@ -14,6 +14,7 @@ tags:
   - story
 series: "hijrah-backend"
 series_part: 6
+pillar: "backend"
 ---
 
 After the migration to Go, one inherited mess was still there: all the repositories were piled into two big folders, `repository` and `usecase`. Alerts, billing, geofence, fuel, everything was mixed together. The system worked, technically. But finding one house in that city meant knowing every street.

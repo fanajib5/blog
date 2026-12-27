@@ -38,7 +38,7 @@ List...
 - [Winter Woods](https://www.webtoons.com/en/drama/winter-woods/list?title_no=344) --- _dropped at_ Ep.55 (lupa ngga dilanjutkan).
 - [Cheese in the Trap [EN]](https://www.webtoons.com/en/drama/cheese-in-the-trap/list?title_no=99) --- _dropped at_ Ep.8.
 - [Catharsis [EN]](https://www.webtoons.com/en/fantasy/catharsis/list?title_no=396) --- _dropped at_ Ep.4.
-- [Sidekicks [EN](https://www.webtoons.com/en/super-hero/sidekicks/list?title_no=92) --- _dropped at_ Ep.10.
+- [Sidekicks [EN]](https://www.webtoons.com/en/super-hero/sidekicks/list?title_no=92) --- _dropped at_ Ep.10.
 - [No Homo](https://www.webtoons.com/id/comedy/no-homo/list?title_no=597) --- _Complete_.
 - [For the Sake of Sita [EN]](https://www.webtoons.com/en/romance/for-the-sake-of-sita/list?title_no=349) --- _Complete_ dan masih sering dibaca ulang. Alur ceritanya menyentuh hati. 😭
 - [Ecstasy Heart](https://www.webtoons.com/en/sports/ecstasy-hearts/list?title_no=604) --- _dropped at_ Ep.11 (lupa ngga dilanjutkan lagi).

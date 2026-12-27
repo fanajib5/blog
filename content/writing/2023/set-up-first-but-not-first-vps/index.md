@@ -13,6 +13,7 @@ tags:
   - catatan
   - vps
   - linux
+pillar: "backend"
 ---
 
 ![Header image for cloud VPS](let-say-it-is-cloud.webp)

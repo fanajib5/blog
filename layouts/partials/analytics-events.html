@@ -1,0 +1,52 @@
+<script>
+(function () {
+	'use strict';
+
+	function track(path, title) {
+		if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+			window.goatcounter.count({
+				path: path,
+				title: title,
+				event: true
+			});
+		}
+	}
+
+	document.addEventListener('click', function (event) {
+		var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+		if (!link) return;
+
+		var href = link.getAttribute('href') || '';
+		var from = location.pathname;
+
+		if (/akordium\.id/i.test(href)) {
+			track('event/outbound-akordium', 'Outbound Akordium: ' + href + ' (' + from + ')');
+			return;
+		}
+
+		if (/faiq-resume\.pdf/i.test(href)) {
+			track('event/cv-download', 'CV Download (' + from + ')');
+			return;
+		}
+
+		if (link.closest('.series-nav')) {
+			track('event/series-nav-click', 'Series Nav: ' + href + ' (' + from + ')');
+			return;
+		}
+
+		if (link.closest('.related-articles')) {
+			track('event/related-article-click', 'Related Article: ' + href + ' (' + from + ')');
+			return;
+		}
+
+		if (link.closest('.project-links') && /^https?:\/\//i.test(href)) {
+			track('event/project-external-click', 'Project External: ' + href + ' (' + from + ')');
+			return;
+		}
+
+		if (link.classList.contains('cta-primary') || link.classList.contains('cta-secondary')) {
+			track('event/cta-click', 'CTA: ' + (link.textContent || '').trim() + ' -> ' + href + ' (' + from + ')');
+		}
+	});
+})();
+</script>

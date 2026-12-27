@@ -1,0 +1,73 @@
+{{- $current := . -}}
+{{- $isID := eq .Site.Language.Lang "id" -}}
+{{- $currentSeries := "" -}}
+{{- if reflect.IsSlice .Params.series -}}
+  {{- if gt (len .Params.series) 0 -}}{{- $currentSeries = index .Params.series 0 | urlize -}}{{- end -}}
+{{- else if .Params.series -}}
+  {{- $currentSeries = .Params.series | urlize -}}
+{{- end -}}
+{{- $currentPillar := "" -}}
+{{- if .Params.pillar -}}{{- $currentPillar = .Params.pillar | urlize -}}{{- end -}}
+{{- $currentTags := slice -}}
+{{- if reflect.IsSlice .Params.tags -}}{{- $currentTags = .Params.tags -}}{{- end -}}
+
+{{- $pool := (where .Site.RegularPages "Section" "writing").ByDate.Reverse -}}
+{{- $seen := slice $current.RelPermalink -}}
+{{- $related := slice -}}
+
+{{- if $currentPillar -}}
+  {{- range $pool -}}
+    {{- if lt (len $related) 4 -}}
+      {{- $candSeries := "" -}}
+      {{- if reflect.IsSlice .Params.series -}}
+        {{- if gt (len .Params.series) 0 -}}{{- $candSeries = index .Params.series 0 | urlize -}}{{- end -}}
+      {{- else if .Params.series -}}
+        {{- $candSeries = .Params.series | urlize -}}
+      {{- end -}}
+      {{- $candPillar := "" -}}
+      {{- if .Params.pillar -}}{{- $candPillar = .Params.pillar | urlize -}}{{- end -}}
+      {{- $sameSeries := and $currentSeries (eq $currentSeries $candSeries) -}}
+      {{- if and (eq $candPillar $currentPillar) (not $sameSeries) (not (in $seen .RelPermalink)) -}}
+        {{- $related = $related | append . -}}
+        {{- $seen = $seen | append .RelPermalink -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if and (lt (len $related) 3) (gt (len $currentTags) 0) -}}
+  {{- range $pool -}}
+    {{- if lt (len $related) 4 -}}
+      {{- $candSeries := "" -}}
+      {{- if reflect.IsSlice .Params.series -}}
+        {{- if gt (len .Params.series) 0 -}}{{- $candSeries = index .Params.series 0 | urlize -}}{{- end -}}
+      {{- else if .Params.series -}}
+        {{- $candSeries = .Params.series | urlize -}}
+      {{- end -}}
+      {{- $sameSeries := and $currentSeries (eq $currentSeries $candSeries) -}}
+      {{- if and (not $sameSeries) (not (in $seen .RelPermalink)) (reflect.IsSlice .Params.tags) -}}
+        {{- if gt (len (intersect $currentTags .Params.tags)) 0 -}}
+          {{- $related = $related | append . -}}
+          {{- $seen = $seen | append .RelPermalink -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- if gt (len $related) 0 -}}
+<section class="related-articles" aria-labelledby="related-articles-heading">
+  <h2 id="related-articles-heading">{{ if $isID }}Artikel Terkait{{ else }}Related Articles{{ end }}</h2>
+  <ul class="lsn post-list">
+    {{- range $related }}
+    <li>
+      <a href="{{ .RelPermalink }}" class="post-item tdln">
+        <span class="post-title">{{ .Title | markdownify }}</span>
+        <span class="dotted-line" aria-hidden="true"></span>
+        <time class="dim post-day" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01" }}</time>
+      </a>
+    </li>
+    {{- end }}
+  </ul>
+</section>
+{{- end -}}

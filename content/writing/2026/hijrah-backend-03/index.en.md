@@ -14,6 +14,7 @@ tags:
   - story
 series: "hijrah-backend"
 series_part: 3
+pillar: "gps-iot"
 ---
 
 The vehicle was parked, its engine off, but the system read its speed as **66 km/h**. Satellites were healthy and data kept arriving. After a good while of head-scratching, the cause turned out to be a single character in the parser. One. Character. Hahaha.

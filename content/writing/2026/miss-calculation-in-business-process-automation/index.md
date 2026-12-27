@@ -12,6 +12,7 @@ tags:
   - rpa
   - otomasi
   - uipath
+pillar: "ai-dev"
 ---
 
 Di pekerjaan tertentu, angka besar lama-lama bisa terasa biasa. Saya setiap hari melihat nominal miliaran, puluhan miliar, sampai ratusan juta. Suatu hari saya menemukan selisih **Rp8 miliar** di kertas kerja obligasi. Reaksi pertama saya malah, _"Oh, ada selisih lagi. Cek bentar ya."_

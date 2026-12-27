@@ -14,6 +14,7 @@ tags:
   - cerita
 series: "hijrah-backend"
 series_part: 1
+pillar: "backend"
 ---
 
 Cerita migrasi ini dimulai bahkan sebelum saya resmi bekerja.

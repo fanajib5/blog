@@ -14,6 +14,7 @@ tags:
   - story
 series: "hijrah-backend"
 series_part: 5
+pillar: "postgresql"
 ---
 
 In [episode two](/en/writing/2026/hijrah-backend-02/), the query was innocent. It took 78 milliseconds in the CLI while the endpoint burned 15 seconds. This time it is the other way around: the query really was guilty. Not because it was complicated, but because one small function wrapper made it **ignore an index that was already there for it**.

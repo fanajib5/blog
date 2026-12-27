@@ -10,6 +10,7 @@ comments: false
 tags:
   - notes
   - architecture
+pillar: "backend"
 ---
 
 I once wrote code that made sense at the time. The logic was clear, the flow was neat, and the variable names were descriptive. Three months later I opened the same file and thought, _"what was this even supposed to do?"_ Turns out I can confuse myself with my own code too hehe.

@@ -18,6 +18,8 @@ series: "building-akordium-lab"
 series_part: 2
 ---
 
+> **Catatan tanggal:** Draf awal ditulis 26 November 2026 dan diperbarui 2 Desember 2026 untuk mencerminkan jadwal rilis aktual sampai awal Desember.
+
 Di [BAL #1](/writing/2026/building-akordium-lab-01/) saya menjanjikan laporan bulanan dengan format tetap: konten vs rencana, progres produk, metrik, satu kesalahan, dan satu keputusan. Ini laporan pertama setelah kalender 12 minggu benar-benar berjalan. Angkanya belum besar, tapi saya tetap catat apa adanya supaya bisa dibandingkan bulan depan.
 
 ## Konten vs Rencana

@@ -14,6 +14,7 @@ tags:
   - cerita
 series: "hijrah-backend"
 series_part: 3
+pillar: "gps-iot"
 ---
 
 Ada kendaraan yang sedang parkir, mesin mati, tapi sistem membaca kecepatannya **66 km/jam**. Satelitnya ramai dan datanya terus masuk. Setelah lumayan lama pusing, ternyata penyebabnya cuma satu karakter di kode parser. Satu. Karakter. Hahaha.

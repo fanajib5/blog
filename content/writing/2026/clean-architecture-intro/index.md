@@ -10,6 +10,7 @@ comments: false
 tags:
   - catatan
   - arsitektur
+pillar: "backend"
 ---
 
 Saya pernah menulis kode yang rasanya masuk akal saat itu. Logikanya jelas, alurnya rapi, nama variabelnya deskriptif. Tiga bulan kemudian saya buka lagi file yang sama, lalu mikir, _"ini tadi mau ngapain sih?"_ Ya, ternyata saya sendiri juga bisa bingung sama kode buatan sendiri hehe.

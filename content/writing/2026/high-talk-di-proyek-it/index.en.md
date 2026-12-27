@@ -11,6 +11,7 @@ tags:
   - soft-skill
   - notes
   - personal
+pillar: "backend"
 ---
 
 Some conversations make me pause, furrow my brow, and nod as if I understand. In my head, I’m already asking for a stepladder.
