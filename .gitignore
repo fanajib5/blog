@@ -16,5 +16,8 @@ public/
 # Local Git worktrees
 .worktrees/
 
+# Local Serena MCP metadata
+.serena/
+
 # Hugo asset cache (regenerated)
 resources/_gen/assets/
