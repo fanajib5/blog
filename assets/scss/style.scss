@@ -1,5 +1,7 @@
 @import "predefined.scss", "syntax.scss";
 
+$reading-width: 38rem;
+
 // CJK serif fallbacks draw curly quotes full-width (e.g. "What ’s"); use a Latin serif for them.
 // Single-token family name avoids CSS minifiers stripping quotes around a name containing the "serif" keyword.
 @font-face {
@@ -393,8 +395,10 @@ textarea {
 }
 
 h1 {
+  max-width: $reading-width;
   margin-top: .5rem;
   margin-bottom: 1.5rem;
+  margin-inline: auto;
 }
 
 #home-social {
@@ -740,7 +744,8 @@ textarea {
 }
 
 .content {
-  max-width: 68ch;
+  max-width: $reading-width;
+  margin-inline: auto;
   overflow-wrap: break-word;
 
   figure {
@@ -855,6 +860,7 @@ textarea {
 }
 
 .clients-section {
+  max-width: $reading-width;
   margin-top: 2.5rem;
   margin-bottom: 1.5rem;
   padding-top: 1.5rem;
@@ -936,6 +942,8 @@ textarea {
 }
 
 .recent-posts-section {
+  max-width: $reading-width;
+
   .recent-posts-list {
     margin: 0;
     padding-left: 1.25rem;
