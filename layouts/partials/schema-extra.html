@@ -43,20 +43,23 @@
     {{- end -}}
   {{- end -}}
 {{- end -}}
+{{- $authorName := cond (ne .Params.author nil) .Params.author "Faiq Najib Al-Aziz" -}}
+{{- $headline := .Title | markdownify | plainify -}}
+{{- $desc := cond (ne .Description "") .Description (.Summary | plainify) -}}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BlogPosting",
-      "headline": {{ .Title | markdownify | plainify | jsonify }},
-      "description": {{ (cond (ne .Description "") .Description (.Summary | plainify)) | jsonify }},
-      "image": {{ $ogImg | jsonify }},
+      "headline": {{ $headline }},
+      "description": {{ $desc }},
+      "image": {{ $ogImg }},
       "datePublished": "{{ .PublishDate.Format "2006-01-02T15:04:05Z" }}",
       "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z" }}",
       "author": {
         "@type": "Person",
-        "name": {{ (cond (ne .Params.author nil) .Params.author "Faiq Najib Al-Aziz") | jsonify }}
+        "name": {{ $authorName }}
       },
       "publisher": {
         "@type": "Person",
@@ -89,7 +92,7 @@
         {
           "@type": "ListItem",
           "position": 3,
-          "name": {{ .Title | markdownify | plainify | jsonify }},
+          "name": {{ $headline }},
           "item": "{{ .Permalink }}"
         }
       ]
@@ -102,8 +105,8 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": {{ .Title | markdownify | plainify | jsonify }},
-  "description": {{ (cond (ne .Description "") .Description (.Summary | plainify)) | jsonify }},
+  "name": {{ .Title | markdownify | plainify }},
+  "description": {{ cond (ne .Description "") .Description (.Summary | plainify) }},
   "url": "{{ .Permalink }}",
   "isPartOf": {
     "@id": "{{ .Site.BaseURL }}#website"
