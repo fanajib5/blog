@@ -33,13 +33,14 @@
 
 <section class="wrapper recent-posts-section">
   <h2>{{ if eq .Site.Language.Lang "id" }}Tulisan Terbaru{{ else }}Recent Posts{{ end }}</h2>
-  <ul class="recent-posts-list lsc">
+  <ul class="lsn post-list">
     {{ range first 5 (where site.RegularPages "Type" "in" "writing") -}}
-    <li class="recent-post-item">
-      <div class="recent-post-inner">
-        <span class="post-date">{{ .Date.Local.Format "2006-01-02" }}</span>
-        <a href="{{.RelPermalink}}" class="post-title">{{.Title | markdownify}}</a>
-      </div>
+    <li>
+      <a href="{{ .RelPermalink }}" class="post-item tdln">
+        <span class="post-title">{{ .Title | markdownify }}</span>
+        <span class="dotted-line" aria-hidden="true"></span>
+        <time class="dim post-day" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+      </a>
     </li>
     {{ end }}
   </ul>

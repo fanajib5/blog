@@ -1,16 +1,22 @@
 {{ define "main" }}
 <main id="main" tabindex="-1" class="wrapper">
-  <h1>{{ if eq .Site.Language.Lang "id" }}Seri Tulisan{{ else }}Serial Tracks{{ end }}</h1>
-  <p class="dim">{{ if eq .Site.Language.Lang "id" }}Kumpulan artikel berseri yang disusun berurutan:{{ else }}Curated multi-part series organized chronologically:{{ end }}</p>
+  <div class="breadcrumb">
+    <a href="{{ "writing/" | relLangURL }}" class="back-link">&larr; {{ if eq .Site.Language.Lang "id" }}Arsip Tulisan{{ else }}Writing Archive{{ end }}</a>
+  </div>
+  <h1>{{ if eq .Site.Language.Lang "id" }}Seri Tulisan{{ else }}Series{{ end }}</h1>
+  <p class="dim">{{ if eq .Site.Language.Lang "id" }}Kumpulan artikel berseri yang disusun berurutan:{{ else }}Curated multi-part series organized sequentially:{{ end }}</p>
 
   <ul class="lsn post-list">
     {{ range .Data.Terms.Alphabetical -}}
-    <li class="post-item">
-      <span class="dim">{{ .Count }} {{ if eq $.Site.Language.Lang "id" }}artikel{{ else }}articles{{ end }}</span>
-      <a href="{{ .Page.RelPermalink }}" class="post-title">{{ .Page.Title }}</a>
+    <li>
+      <a href="{{ .Page.RelPermalink }}" class="post-item tdln">
+        <span class="post-title">{{ partial "series-label.html" .Page.Data.Term }}</span>
+        <span class="dotted-line" aria-hidden="true"></span>
+        <span class="dim post-day">{{ .Count }} {{ if eq $.Site.Language.Lang "id" }}artikel{{ else }}articles{{ end }}</span>
+      </a>
     </li>
     {{- else }}
-    <li class="post-item dim">{{ if eq .Site.Language.Lang "id" }}Belum ada seri yang dipublikasikan.{{ else }}No series published yet.{{ end }}</li>
+    <li class="dim">{{ if eq .Site.Language.Lang "id" }}Belum ada seri yang dipublikasikan.{{ else }}No series published yet.{{ end }}</li>
     {{- end }}
   </ul>
 </main>

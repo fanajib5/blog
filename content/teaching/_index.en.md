@@ -33,12 +33,11 @@ I believe that sharing knowledge is the best way to learn. Beyond working as a d
 
 **Online Tutor, Information Systems Program**
 
-Universitas Terbuka is Indonesia's leading open and distance learning university. My responsibilities include:
+Universitas Terbuka is Indonesia's leading open and distance learning university. My role focuses on:
 
-- **Online tutorials**: guiding students in Information Systems courses through synchronous and asynchronous sessions
-- **Learning facilitation**: providing guidance on course materials, assignments, and exam preparation
-- **Material development**: creating supplementary learning resources to enhance student comprehension in distance learning environments
-- **Academic mentoring**: providing feedback and support for students from diverse backgrounds in distance learning settings
+- **Online tutorials**: facilitating synchronous tutorial sessions (Zoom/Microsoft Teams) for Information Systems courses
+- **Assignment grading**: evaluating coursework and providing feedback based on course rubrics
+- **Learning support**: answering student questions on course materials and assignments
 
 ## Academic Background
 

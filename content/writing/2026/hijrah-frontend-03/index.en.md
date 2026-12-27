@@ -12,7 +12,8 @@ tags:
   - typescript
   - type-safety
   - story
-series: "Hijrah Frontend"
+series: "hijrah-frontend"
+series_part: 3
 ---
 
 Three pages sent the same field in different ways. One sent a number, another sent an empty string when there was no value, and the third wrapped a number in a string. These habits lasted for years, until the receiver changed to a system that would not guess.

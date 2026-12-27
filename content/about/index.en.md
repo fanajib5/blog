@@ -1,15 +1,15 @@
 ---
 title: "About"
-description: "Faiq Najib Al-Aziz, Developer, Builder, Educator. Backend engineer specializing in Go & PostgreSQL, based in Jombang, East Java."
+description: "Faiq Najib Al-Aziz, Engineer, Builder, Learner. Backend engineer specializing in Go & PostgreSQL, based in Jombang, East Java."
 date: 2018-03-20T20:16:07+08:00
-lastmod: 2026-04-15T00:00:00+07:00
+lastmod: 2026-12-27T00:00:00+07:00
 draft: false
 comments: false
 ---
 
-I'm **Faiq Najib Al-Aziz**, a **Developer, Builder, and Educator** based in Jombang, East Java. I build scalable backend systems, develop digital products, and share knowledge through teaching.
+I'm **Faiq Najib Al-Aziz**, an **Engineer, Builder, and Learner** based in Jombang, East Java. I build scalable backend systems, develop digital products, and document what I learn along the way.
 
-## Developer
+## Engineer
 
 Backend engineer with a primary focus on **Go (Golang)** and **PostgreSQL**. Experienced in building high-traffic systems, from a GPS fleet tracking platform with 370+ API endpoints to a SaaS platform for European clients.
 
@@ -28,18 +28,16 @@ I also have experience delivering freelance projects across various sectors, fro
 
 Need a solution for your business? Check out the [Services](/en/services/) page.
 
-## Educator
+## Teaching Experience & Academic Background
 
-Online tutor at **Universitas Terbuka** for the Information Systems program, with a strong academic background:
+Outside of engineering work, I serve as an **online tutor** at **Universitas Terbuka** for the Information Systems program (facilitating synchronous tutorial sessions and grading coursework). Full details on the [Teaching](/en/teaching/) page.
+
+Academic background:
 
 - **Ir. (Computer Engineering)**: Institut Teknologi Indonesia (CGPA: 3.90/4.00)
 - **M.Com. (Information Systems)**: Institut Teknologi Sepuluh Nopember (CGPA: 3.81/4.00, Best Master Thesis)
 - **B.Eng. (Telecommunications Engineering)**: Telkom University (CGPA: 3.49/4.00)
 - **A.A.S. (Telecommunications Engineering)**: Politeknik Elektronika Negeri Surabaya (CGPA: 3.42/4.00)
-
-My teaching focus: ensuring every participant **understands fundamental concepts**, not just follows tutorials, because a strong foundation enables adaptation to any technology in the future.
-
-Full details on the [Teaching](/en/teaching/) page.
 
 ## Collaboration
 
@@ -59,15 +57,9 @@ Interested in working together? Check out the [Services](/en/services/) page or 
 * [/uses](/uses)
 * [/komik](/komik)
 
-<br/></br>
+<img style="max-width: 30%;" src="/img/about/faiq-professional.webp" alt="Faiq Najib Al-Aziz - professional" title="Faiq Najib Al-Aziz">
 
-<img style="max-width: 30%; float=left;" src="/img/about/faiq-professional.webp" alt="Faiq Najib Al-Aziz - professional" title="Faiq Najib Al-Aziz">
-
-<br/></br>
-
-<img style="max-width: 30%; float=left;" src="Faiqnajib-handwriting-_1_.webp" alt="Faiq Najib Al-Aziz's signature" title="Faiq Najib Al-Aziz">
-
-<br/></br>
+<img style="max-width: 30%; margin-top: 1rem;" src="Faiqnajib-handwriting-_1_.webp" alt="Faiq Najib Al-Aziz's signature" title="Faiq Najib Al-Aziz">
 
 ---
 

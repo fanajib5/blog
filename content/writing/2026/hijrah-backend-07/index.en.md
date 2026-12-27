@@ -12,7 +12,8 @@ tags:
   - infrastructure
   - rabbitmq
   - timescaledb
-series: "Hijrah Backend"
+series: "hijrah-backend"
+series_part: 7
 ---
 
 Every second, the fleet has something to report. Tens of thousands of GPS trackers send TCP packets with positions, ignition status, and signal strength. The system has to take them all in, around the clock, with no "please send less data" campaign hahaha.

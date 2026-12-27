@@ -1,0 +1,23 @@
+{{ define "main" }}
+<main id="main" tabindex="-1" class="wrapper">
+  <div class="breadcrumb">
+    <a href="{{ "writing/" | relLangURL }}" class="back-link">&larr; {{ if eq .Site.Language.Lang "id" }}Arsip Tulisan{{ else }}Writing Archive{{ end }}</a>
+  </div>
+  <h1>{{ if eq .Site.Language.Lang "id" }}Topik Tulisan{{ else }}Topics{{ end }}</h1>
+  <p class="dim">{{ if eq .Site.Language.Lang "id" }}Jelajahi artikel berdasarkan pilar pembahasan:{{ else }}Explore articles by core topic:{{ end }}</p>
+
+  <ul class="lsn post-list">
+    {{ range .Data.Terms.Alphabetical -}}
+    <li>
+      <a href="{{ .Page.RelPermalink }}" class="post-item tdln">
+        <span class="post-title">{{ partial "pillar-label.html" .Page.Data.Term }}</span>
+        <span class="dotted-line" aria-hidden="true"></span>
+        <span class="dim post-day">{{ .Count }} {{ if eq $.Site.Language.Lang "id" }}artikel{{ else }}articles{{ end }}</span>
+      </a>
+    </li>
+    {{- else }}
+    <li class="dim">{{ if eq .Site.Language.Lang "id" }}Belum ada topik.{{ else }}No topics yet.{{ end }}</li>
+    {{- end }}
+  </ul>
+</main>
+{{- end }}

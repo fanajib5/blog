@@ -5,7 +5,7 @@ date: 2023-10-01
 lastmod: 2026-04-15T00:00:00+07:00
 draft: false
 comments: false
-project_type: "Production System"
+project_type: "Client Production"
 tech_stack: ["Go", "PostgreSQL", "REST API", "Docker"]
 live_url: ""
 repo_url: ""

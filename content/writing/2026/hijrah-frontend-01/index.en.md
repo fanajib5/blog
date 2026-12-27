@@ -11,7 +11,8 @@ tags:
   - frontend
   - nextjs
   - story
-series: "Hijrah Frontend"
+series: "hijrah-frontend"
+series_part: 1
 ---
 
 The [Hijrah Backend](/en/writing/2026/hijrah-backend-01/) series is finally done. The GPS backend now runs on Go, its 14 domain modules are in order, and the endpoint that used to take 15 seconds is much faster. Alhamdulillah.

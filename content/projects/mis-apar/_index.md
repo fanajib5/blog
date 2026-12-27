@@ -5,7 +5,7 @@ date: 2026-01-01
 lastmod: 2026-04-15T00:00:00+07:00
 draft: false
 comments: false
-project_type: "Freelance / Product"
+project_type: "Produk Sendiri"
 tech_stack: ["Laravel", "Livewire", "Alpine.js", "Tailwind CSS", "MySQL", "Redis"]
 live_url: ""
 repo_url: ""

@@ -12,7 +12,8 @@ tags:
   - php
   - migration
   - story
-series: "Hijrah Backend"
+series: "hijrah-backend"
+series_part: 1
 ---
 
 The migration story began before I officially joined the company.

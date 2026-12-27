@@ -1,0 +1,62 @@
+{{- $rawSeries := .Params.series -}}
+{{- $slug := "" -}}
+{{- if reflect.IsSlice $rawSeries -}}
+  {{- if gt (len $rawSeries) 0 -}}
+    {{- $slug = index $rawSeries 0 | urlize -}}
+  {{- end -}}
+{{- else if $rawSeries -}}
+  {{- $slug = $rawSeries | urlize -}}
+{{- end -}}
+{{- if $slug -}}
+  {{- $termPage := .Site.GetPage (printf "/series/%s" $slug) -}}
+  {{- $episodes := where site.RegularPages "Params.series" $slug -}}
+  {{- if $termPage -}}
+    {{- $episodes = $termPage.Pages.ByParam "series_part" -}}
+  {{- else -}}
+    {{- $episodes = $episodes.ByParam "series_part" -}}
+  {{- end -}}
+  {{- if gt (len $episodes) 1 -}}
+    {{- $total := len $episodes -}}
+    {{- $currentIdx := -1 -}}
+    {{- range $i, $ep := $episodes -}}
+      {{- if eq $ep.RelPermalink $.RelPermalink -}}
+        {{- $currentIdx = $i -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $isID := eq .Site.Language.Lang "id" -}}
+    {{- $label := partial "series-label.html" $slug -}}
+    <nav class="series-nav" aria-label="{{ if $isID }}Navigasi seri {{ $label }}{{ else }}Series navigation: {{ $label }}{{ end }}">
+      <div class="series-nav-header">
+        <a href="{{ (printf "series/%s/" $slug) | relLangURL }}" class="series-nav-title">{{ $label }}</a>
+        {{- if ge $currentIdx 0 }}
+        <span class="series-nav-progress">{{ if $isID }}Bagian {{ add $currentIdx 1 }} dari {{ $total }}{{ else }}Part {{ add $currentIdx 1 }} of {{ $total }}{{ end }}</span>
+        {{- end }}
+      </div>
+      <ol class="series-nav-list">
+        {{- range $i, $ep := $episodes }}
+        <li{{ if eq $ep.RelPermalink $.RelPermalink }} class="is-current"{{ end }}>
+          {{- if eq $ep.RelPermalink $.RelPermalink -}}
+          <span>{{ $ep.Title | markdownify }}</span>
+          {{- else -}}
+          <a href="{{ $ep.RelPermalink }}">{{ $ep.Title | markdownify }}</a>
+          {{- end -}}
+        </li>
+        {{- end }}
+      </ol>
+      {{- if ge $currentIdx 0 }}
+      <div class="series-nav-links">
+        {{- if gt $currentIdx 0 }}
+        {{- $prev := index $episodes (sub $currentIdx 1) }}
+        <a href="{{ $prev.RelPermalink }}" class="series-nav-prev">&larr; {{ if $isID }}Sebelumnya{{ else }}Previous{{ end }}</a>
+        {{- else }}
+        <span></span>
+        {{- end }}
+        {{- if lt (add $currentIdx 1) $total }}
+        {{- $next := index $episodes (add $currentIdx 1) }}
+        <a href="{{ $next.RelPermalink }}" class="series-nav-next">{{ if $isID }}Selanjutnya{{ else }}Next{{ end }} &rarr;</a>
+        {{- end }}
+      </div>
+      {{- end }}
+    </nav>
+  {{- end -}}
+{{- end -}}

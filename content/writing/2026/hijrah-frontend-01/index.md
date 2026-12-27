@@ -11,7 +11,8 @@ tags:
   - frontend
   - nextjs
   - cerita
-series: "Hijrah Frontend"
+series: "hijrah-frontend"
+series_part: 1
 ---
 
 Seri [Hijrah Backend](/writing/2026/hijrah-backend-01/) akhirnya kelar. Backend GPS sekarang jalan di Go, 14 modul domain sudah tertata, dan _endpoint_ yang dulu butuh 15 detik sekarang jauh lebih ngebut. Alhamdulillah.

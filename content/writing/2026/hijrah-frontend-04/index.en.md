@@ -12,7 +12,8 @@ tags:
   - ui
   - consistency
   - story
-series: "Hijrah Frontend"
+series: "hijrah-frontend"
+series_part: 4
 ---
 
 In [episode two](/en/writing/2026/hijrah-frontend-02/) I mentioned the numbers: one UI library appears in 101 files, the other in just 13. This time I poked around a little more. I found two things that made me pause, then laugh at my screen, hehe.

@@ -1,0 +1,26 @@
+{{ define "main" }}
+<main id="main" tabindex="-1" class="wrapper">
+  <div class="breadcrumb">
+    <a href="{{ "writing/" | relLangURL }}" class="back-link">&larr; {{ if eq .Site.Language.Lang "id" }}Arsip Tulisan{{ else }}Writing Archive{{ end }}</a>
+  </div>
+  <h1>{{ partial "pillar-label.html" .Data.Term }}</h1>
+
+  {{ if .Content -}}
+  <div class="content">{{ .Content }}</div>
+  {{- end }}
+
+  <ul class="lsn post-list">
+    {{ range .Pages.ByDate.Reverse -}}
+    <li>
+      <a href="{{ .RelPermalink }}" class="post-item tdln">
+        <span class="post-title">{{ .Title | markdownify }}</span>
+        <span class="dotted-line" aria-hidden="true"></span>
+        <time class="dim post-day" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+      </a>
+    </li>
+    {{- else }}
+    <li class="dim">{{ if eq .Site.Language.Lang "id" }}Belum ada artikel pada topik ini.{{ else }}No articles under this topic yet.{{ end }}</li>
+    {{- end }}
+  </ul>
+</main>
+{{- end }}

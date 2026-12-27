@@ -5,7 +5,7 @@ date: 2022-02-01
 lastmod: 2026-04-15T00:00:00+07:00
 draft: false
 comments: false
-project_type: "Freelance"
+project_type: "Client Production"
 tech_stack: ["PHP", "REST API", "Barcode", "MySQL"]
 live_url: ""
 repo_url: ""

@@ -33,18 +33,17 @@ Saya percaya bahwa berbagi pengetahuan adalah cara terbaik untuk belajar. Selain
 
 **Tutor Online, Program Studi Sistem Informasi**
 
-Universitas Terbuka adalah universitas terbuka dan jarak jauh terkemuka di Indonesia. Saya bertanggung jawab dalam:
+Universitas Terbuka adalah universitas terbuka dan jarak jauh terkemuka di Indonesia. Peran saya berfokus pada:
 
-- **Penyampaian tutorial daring**: membimbing mahasiswa dalam mata kuliah Sistem Informasi secara sinkronus dan asinkronus
-- **Fasilitasi belajar**: memberikan panduan materi perkuliahan, tugas, dan persiapan ujian
-- **Pengembangan materi**: membuat bahan ajar tambahan untuk meningkatkan pemahaman mahasiswa di lingkungan pembelajaran jarak jauh
-- **Mentoring akademik**: memberikan feedback dan dukungan untuk mahasiswa dengan latar belakang yang beragam
+- **Fasilitasi tutorial daring**: memandu sesi tutorial sinkronus (Zoom/Microsoft Teams) untuk mata kuliah Sistem Informasi
+- **Evaluasi tugas**: menilai dan memberi umpan balik tugas mahasiswa sesuai rubrik
+- **Pendampingan belajar**: membantu menjawab pertanyaan mahasiswa seputar materi dan tugas perkuliahan
 
 ## Latar Belakang Akademik
 
 - **Diploma (A.Md.)**: Teknik Telekomunikasi, Politeknik Elektronika Negeri Surabaya (CGPA: 3.42/4.00)
 - **Sarjana Teknik (S.T.)**: Teknik Telekomunikasi, Telkom University (CGPA: 3.49/4.00)
-- **Magister Komputer (M.Com.)**: Sistem Informasi, Institut Teknologi Sepuluhuh Nopember (CGPA: 3.81/4.00)
+- **Magister Komputer (M.Com.)**: Sistem Informasi, Institut Teknologi Sepuluh Nopember (CGPA: 3.81/4.00)
   - Tesis: *Pemodelan sistem dinamika rantai pasok cabai di Jawa Timur* (Best Master Thesis)
 - **Insinyur Profesional (Ir.)**: Teknik Informatika, Institut Teknologi Indonesia (CGPA: 3.9/4.00)
 

@@ -15,10 +15,16 @@
 	{{- partial "twitter_cards.html" . }}
 	{{- partial "schema-extra.html" . -}}
 	<link rel="canonical" href="{{ .Permalink }}">
-	{{ range .Translations -}}
+	{{- $xDefaultURL := .Permalink -}}
+	{{- if .IsTranslated -}}
+	{{- range .AllTranslations -}}
+	<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+	{{- if eq .Language.Lang "id" }}{{ $xDefaultURL = .Permalink }}{{ end -}}
+	{{- end -}}
+	{{- else -}}
 	<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
 	{{- end }}
-	<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+	<link rel="alternate" hreflang="x-default" href="{{ $xDefaultURL }}">
 	<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 	<link rel="dns-prefetch" href="https://fanajib5.goatcounter.com">
 	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">

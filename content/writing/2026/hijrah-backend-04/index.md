@@ -12,7 +12,8 @@ tags:
   - migration
   - arsitektur
   - cerita
-series: "Hijrah Backend"
+series: "hijrah-backend"
+series_part: 4
 ---
 
 Kalau disuruh merangkum satu aturan yang memegang kendali penuh atas migrasi ini, jawaban saya: **yang benar adalah yang lama.**[^2]

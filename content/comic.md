@@ -149,7 +149,7 @@ List...
 <details>
 <summary>Link tidak diberikan, silakan cari sendiri hehehe</summary>
 
-- a
+Belum ada daftar yang dicantumkan.
 
 </details>
 

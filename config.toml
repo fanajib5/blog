@@ -20,8 +20,8 @@ locale = "id-ID"
 label = "Bahasa Indonesia"
 weight = 1
 [languages.id.params]
-description = "Faiq Najib Al-Aziz – Backend Developer spesialis Go dan PostgreSQL, migrasi legacy PHP ke Go, arsitektur sistem scalable."
-ogImageAlt = "Kartu gelap berisi logo monogram FN: Faiq Najib Al-Aziz, Backend Developer & Independent Builder"
+description = "Faiq Najib Al-Aziz – Engineer, Builder, Learner. Backend systems (Go & PostgreSQL), produk digital di Akordium Lab, dan catatan engineering."
+ogImageAlt = "Kartu gelap berisi logo monogram FN: Faiq Najib Al-Aziz, Engineer, Builder & Learner"
 
 [languages.en]
 title = "Faiq Najib"
@@ -29,8 +29,8 @@ locale = "en-US"
 label = "English"
 weight = 2
 [languages.en.params]
-description = "Faiq Najib Al-Aziz – Backend Developer specialized in Go and PostgreSQL, legacy PHP-to-Go migration, and scalable system architecture."
-ogImageAlt = "Dark card featuring FN monogram logo: Faiq Najib Al-Aziz, Go Backend Developer & Architect"
+description = "Faiq Najib Al-Aziz – Engineer, Builder, Learner. Backend systems in Go and PostgreSQL, digital products at Akordium Lab, and engineering notes."
+ogImageAlt = "Dark card featuring FN monogram logo: Faiq Najib Al-Aziz, Engineer, Builder & Learner"
 
 [markup]
 defaultMarkdownHandler = "goldmark"
@@ -84,9 +84,9 @@ tabWidth = 4
   page = ["html", "markdown", "json"]
 
 [params]
-description = "Faiq Najib Al-Aziz – Backend Developer spesialis Go dan PostgreSQL, migrasi legacy PHP ke Go, arsitektur sistem scalable."
+description = "Faiq Najib Al-Aziz – Engineer, Builder, Learner. Backend systems (Go & PostgreSQL), produk digital di Akordium Lab, dan catatan engineering."
   images = ["/img/og-image.png"]
-  ogImageAlt = "Kartu gelap berisi logo monogram FN Blogfolio Najib: Faiq Najib Al-Aziz, Backend Developer & Independent Builder"
+  ogImageAlt = "Kartu gelap berisi logo monogram FN: Faiq Najib Al-Aziz, Engineer, Builder & Learner"
 
 [[params.clients]]
 name = "CV Andika Jaya Infinite"
@@ -96,10 +96,6 @@ logo = "/img/clients/cv-aji.png"
 name = "Orin GPS Tracker"
 logo = "/img/clients/orin.png"
 url = "/projects/gps-fleet-tracking/"
-
-[[params.clients]]
-name = "PT Aria Jasa Reksatama"
-logo = "/img/clients/ajr.png"
 
 [[params.clients]]
 name = "Teavaro Gmbh"
@@ -135,13 +131,6 @@ pageref = "/writing"
 weight = 20
 [menu.main.params]
 description = "Arsip artikel"
-
-[[menu.main]]
-name = "Teaching"
-pageref = "/teaching"
-weight = 22
-[menu.main.params]
-description = "Pengajaran & Mentoring"
 
 [[menu.main]]
 name = "About"
@@ -180,13 +169,6 @@ pageref = "/writing"
 weight = 20
 [languages.en.menu.main.params]
 description = "Blog archive"
-
-[[languages.en.menu.main]]
-name = "Teaching"
-pageref = "/teaching"
-weight = 22
-[languages.en.menu.main.params]
-description = "Teaching & Mentoring"
 
 [[languages.en.menu.main]]
 name = "About"

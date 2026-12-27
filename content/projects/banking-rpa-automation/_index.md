@@ -5,7 +5,7 @@ date: 2020-11-01
 lastmod: 2026-04-15T00:00:00+07:00
 draft: false
 comments: false
-project_type: "Internal System"
+project_type: "Sistem Internal"
 tech_stack: ["UiPath RPA", "Laravel", "PHP", "SQL Server", "Linux"]
 live_url: ""
 repo_url: ""

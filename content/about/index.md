@@ -1,15 +1,15 @@
 ---
 title: "About"
-description: "Faiq Najib Al-Aziz, Developer, Builder, Educator. Backend engineer spesialis Go & PostgreSQL, berbasis di Jombang, Jawa Timur."
+description: "Faiq Najib Al-Aziz, Engineer, Builder, Learner. Backend engineer spesialis Go & PostgreSQL, berbasis di Jombang, Jawa Timur."
 date: 2018-03-20T20:16:07+08:00
-lastmod: 2026-04-15T00:00:00+07:00
+lastmod: 2026-12-27T00:00:00+07:00
 draft: false
 comments: false
 ---
 
-Saya **Faiq Najib Al-Aziz**, seorang **Developer, Builder, dan Educator** yang berbasis di Jombang, Jawa Timur. Saya membangun sistem backend yang scalable, mengembangkan produk digital, dan berbagi pengetahuan melalui pengajaran.
+Saya **Faiq Najib Al-Aziz**, seorang **Engineer, Builder, dan Learner** yang berbasis di Jombang, Jawa Timur. Saya membangun sistem backend yang scalable, mengembangkan produk digital, dan mendokumentasikan apa yang saya pelajari.
 
-## Developer
+## Engineer
 
 Backend engineer dengan fokus utama pada **Go (Golang)** dan **PostgreSQL**. Berpengalaman membangun sistem yang menangani traffic tinggi, dari GPS fleet tracking dengan 370+ API endpoint hingga SaaS platform untuk klien Eropa.
 
@@ -28,18 +28,16 @@ Saya juga berpengalaman mengerjakan proyek freelance untuk berbagai sektor, dari
 
 Butuh solusi untuk bisnis Anda? Lihat halaman [Layanan](/services/).
 
-## Educator
+## Pengalaman Mengajar & Akademik
 
-Tutor online di **Universitas Terbuka** untuk Program Studi Sistem Informasi, dengan latar belakang akademik yang kuat:
+Di luar pekerjaan engineering, saya juga menjadi **tutor online** di **Universitas Terbuka** untuk Program Studi Sistem Informasi (memfasilitasi sesi tutorial sinkronus dan evaluasi tugas mahasiswa). Detailnya ada di halaman [Pengajaran](/teaching/).
+
+Latar belakang akademik:
 
 - **Ir. (Teknik Informatika)**: Institut Teknologi Indonesia (CGPA: 3.90/4.00)
 - **M.Com. (Sistem Informasi)**: Institut Teknologi Sepuluh Nopember (CGPA: 3.81/4.00, Best Master Thesis)
 - **S.T. (Teknik Telekomunikasi)**: Telkom University (CGPA: 3.49/4.00)
 - **A.Md. (Teknik Telekomunikasi)**: Politeknik Elektronika Negeri Surabaya (CGPA: 3.42/4.00)
-
-Fokus saya dalam mengajar: memastikan setiap peserta **memahami konsep fundamental**, bukan sekadar mengikuti tutorial, karena fondasi yang kuat memungkinkan seseorang beradaptasi dengan teknologi apapun.
-
-Detail lengkap di halaman [Pengajaran](/teaching/).
 
 ## Kolaborasi
 
@@ -59,15 +57,9 @@ Tertarik untuk bekerja sama? Lihat halaman [Layanan](/services/) atau langsung [
 * [/uses](/uses)
 * [/komik](/komik)
 
-<br/></br>
+<img style="max-width: 30%;" src="/img/about/faiq-professional.webp" alt="Faiq Najib Al-Aziz - profesional" title="Faiq Najib Al-Aziz">
 
-<img style="max-width: 30%; float=left;" src="/img/about/faiq-professional.webp" alt="Faiq Najib Al-Aziz - profesional" title="Faiq Najib Al-Aziz">
-
-<br/></br>
-
-<img style="max-width: 30%; float=left;" src="Faiqnajib-handwriting-_1_.webp" alt="Tanda tangan Faiq Najib Al-Aziz" title="Faiq Najib Al-Aziz">
-
-<br/></br>
+<img style="max-width: 30%; margin-top: 1rem;" src="Faiqnajib-handwriting-_1_.webp" alt="Tanda tangan Faiq Najib Al-Aziz" title="Faiq Najib Al-Aziz">
 
 ---
 

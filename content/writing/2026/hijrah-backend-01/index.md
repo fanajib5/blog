@@ -12,7 +12,8 @@ tags:
   - php
   - migration
   - cerita
-series: "Hijrah Backend"
+series: "hijrah-backend"
+series_part: 1
 ---
 
 Cerita migrasi ini dimulai bahkan sebelum saya resmi bekerja.

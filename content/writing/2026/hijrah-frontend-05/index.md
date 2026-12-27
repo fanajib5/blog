@@ -11,7 +11,8 @@ tags:
   - frontend
   - refleksi
   - cerita
-series: "Hijrah Frontend"
+series: "hijrah-frontend"
+series_part: 5
 ---
 
 Ini episode terakhir seri _frontend_. Seperti [seri sebelah](/writing/2026/hijrah-backend-09/), saya tidak mau menulis seolah semua masalah sudah beres. Saya cuma ingin mencatat apa yang selesai, apa yang belum disentuh, dan apa yang saya pelajari setelah ikut mengurus kedua sisi gedung ini.

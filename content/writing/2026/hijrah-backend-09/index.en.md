@@ -12,7 +12,8 @@ tags:
   - mysql
   - migration
   - story
-series: "Hijrah Backend"
+series: "hijrah-backend"
+series_part: 9
 ---
 
 The series ended in [the previous episode](/en/writing/2026/hijrah-backend-08/). But one story didn't make it into the main run. It happened after I had written almost every other episode. Think of it as a post-credits scene: the screen is dark, the lights are on, and there's one more scene hehe.

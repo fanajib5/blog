@@ -16,48 +16,85 @@
       "@id": "{{ .Site.BaseURL }}#person",
       "name": "Faiq Najib Al-Aziz",
       "url": "{{ .Site.BaseURL }}",
-      "jobTitle": "Backend Developer",
-      "description": "Backend Developer (Go), Independent Builder & Educator",
-      "knowsAbout": ["Go", "Golang", "PostgreSQL", "Clean Architecture", "Backend Development", "PHP", "Laravel", "Git", "Linux", "VPS", "Cloud Computing", "Software Engineering"],
+      "jobTitle": "Software Engineer",
+      "description": "Engineer, Builder & Learner (Go, PostgreSQL, Akordium Lab)",
+      "knowsAbout": ["Go", "Golang", "PostgreSQL", "TimescaleDB", "Clean Architecture", "Backend Development", "PHP", "Laravel", "Git", "Linux", "VPS", "Cloud Computing", "Software Engineering"],
       "sameAs": [
-        "https://twitter.com/fanajib5",
+        "https://x.com/fanajib5",
         "https://github.com/fanajib5",
         "https://linkedin.com/in/fanajib5",
-        "http://t.me/fanajib5"
+        "https://t.me/fanajib5"
       ]
     }
   ]
 }
 </script>
 {{- else if and .IsPage (eq .Type "writing") -}}
+{{- $ogImg := printf "%s/img/og-image.png" (strings.TrimRight "/" .Site.BaseURL) -}}
+{{- with .Params.images -}}
+  {{- $first := index . 0 -}}
+  {{- with $.Resources.GetMatch $first -}}
+    {{- $ogImg = .Permalink -}}
+  {{- else -}}
+    {{- if strings.HasPrefix $first "http" -}}
+      {{- $ogImg = $first -}}
+    {{- else -}}
+      {{- $ogImg = $first | absURL -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "{{ .Title | markdownify | plainify }}",
-  "description": "{{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}",
-  "image": "{{ with .Params.images }}{{ index . 0 | relURL }}{{ else }}{{ .Site.BaseURL }}/img/og-image.png{{ end }}",
-  "datePublished": "{{ .PublishDate.Format "2006-01-02T15:04:05Z" }}",
-  "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z" }}",
-  "author": {
-    "@type": "Person",
-    "name": "{{ with .Params.author }}{{ . }}{{ else }}Faiq Najib Al-Aziz{{ end }}"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Blogfolio Najib",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "{{ .Site.BaseURL }}/img/og-image.png"
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": {{ .Title | markdownify | plainify | jsonify }},
+      "description": {{ (cond (ne .Description "") .Description (.Summary | plainify)) | jsonify }},
+      "image": {{ $ogImg | jsonify }},
+      "datePublished": "{{ .PublishDate.Format "2006-01-02T15:04:05Z" }}",
+      "dateModified": "{{ .Lastmod.Format "2006-01-02T15:04:05Z" }}",
+      "author": {
+        "@type": "Person",
+        "name": {{ (cond (ne .Params.author nil) .Params.author "Faiq Najib Al-Aziz") | jsonify }}
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Faiq Najib Al-Aziz",
+        "url": "{{ .Site.BaseURL }}"
+      },
+      "url": "{{ .Permalink }}",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "{{ .Permalink }}"
+      },
+      "wordCount": {{ .WordCount }},
+      "inLanguage": "{{ .Lang }}"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "{{ "" | absLangURL }}"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Writing",
+          "item": "{{ "writing/" | absLangURL }}"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": {{ .Title | markdownify | plainify | jsonify }},
+          "item": "{{ .Permalink }}"
+        }
+      ]
     }
-  },
-  "url": "{{ .Permalink }}",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "{{ .Permalink }}"
-  },
-  "wordCount": {{ .WordCount }},
-  "inLanguage": "{{ .Lang }}"
+  ]
 }
 </script>
 {{- else -}}
@@ -65,8 +102,8 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "{{ .Title | markdownify | plainify }}",
-  "description": "{{ with .Description }}{{ . }}{{ else }}{{ .Summary }}{{ end }}",
+  "name": {{ .Title | markdownify | plainify | jsonify }},
+  "description": {{ (cond (ne .Description "") .Description (.Summary | plainify)) | jsonify }},
   "url": "{{ .Permalink }}",
   "isPartOf": {
     "@id": "{{ .Site.BaseURL }}#website"

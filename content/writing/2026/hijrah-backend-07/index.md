@@ -12,7 +12,8 @@ tags:
   - infrastruktur
   - rabbitmq
   - timescaledb
-series: "Hijrah Backend"
+series: "hijrah-backend"
+series_part: 7
 ---
 
 Setiap detik, armada mengirim kabar. Puluhan ribu _tracker_ GPS mengirim paket TCP berisi posisi, status mesin, dan kekuatan sinyal. Sistem harus menerima semuanya sepanjang hari, tanpa kampanye "ayo hemat kirim data" hahaha.

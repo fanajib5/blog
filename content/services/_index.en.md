@@ -1,47 +1,44 @@
 ---
 title: "Services"
-description: "Professional services by Faiq Najib Al-Aziz, software development, technical consulting, teaching, and technical writing."
+description: "Professional services by Faiq Najib Al-Aziz: backend reliability, legacy PHP-to-Go modernization, architecture advisory, and technical mentoring."
 draft: false
 comments: false
-lastmod: 2026-04-15T00:00:00+07:00
+lastmod: 2026-12-27T00:00:00+07:00
 ---
 
-I provide professional services in information technology, focusing on backend development and scalable solutions.
+I help engineering teams and businesses keep backend systems fast, maintainable, and ready to scale. Personal engagements below focus on backend engineering and advisory; end-to-end product delivery is handled separately through **Akordium Lab**.
 
-## Development & Building
+## Backend Engineering & Modernization
 
-Engineering and technical content production using **Go (Golang)**, **PostgreSQL**, and clean architecture.
+Best for teams whose systems are slowing down, getting harder to maintain, or ready to move from PHP/Laravel to Go without downtime.
 
-- REST API & microservices design
-- Database design & optimization (PostgreSQL, MySQL)
-- Legacy migration (PHP/Laravel → Go)
-- API integration & third-party services
-- API documentation & technical writing
+- **Reliable Backend Systems**: designing and shipping maintainable Go & PostgreSQL APIs.
+- **Database Performance & Reliability**: query tuning, TimescaleDB time-series schema design, and read/write splitting.
+- **Legacy Modernization**: gradual PHP/Laravel-to-Go migrations with parity guarantees for safer rollouts.
+- **Integration & Technical Documentation**: third-party integrations and API docs your team can actually maintain.
 
-## Technical Consulting
+## Technical Architecture Advisory
 
-One-on-one discussions to help you make the right technical decisions.
+One-on-one sessions for CTOs, tech leads, or founders before making high-stakes architecture decisions.
 
-- Architecture review & system design
-- Technology stack selection
-- Code review & best practices
-- Performance optimization strategy
+- Architecture & bottleneck review for existing systems
+- Tech stack evaluation grounded in business constraints
+- Code review & incremental refactoring roadmap
 
-## Teaching & Mentoring
+## Engineering Training & Mentoring
 
-Teaching and mentoring sessions for individuals and teams.
+For teams that want to build strong backend fundamentals internally.
 
-- Go programming workshop
-- Backend development fundamentals
-- Database design & SQL mastery
-- Code review culture & best practices
+- Backend engineering with Go & PostgreSQL
+- Database design & SQL optimization
+- Code review culture & maintainability
 
-## End-to-End Business Solutions
+## End-to-End Solutions (Akordium Lab)
 
-If your organization requires a complete product build &mdash; from UI/UX and full-stack development to dedicated engineering team execution &mdash; we deliver turn-key solutions through my software agency: [**Akordium Lab**](https://akordium.id).
+If your organization needs a complete product build, from planning and UI/UX to full-stack development and ongoing engineering execution, that work is delivered through [**Akordium Lab**](https://akordium.id) (PT Akordium Digital Berkah).
 
 ---
 
-Interested in collaborating or discussing your system architecture?
+Want to discuss a technical bottleneck or architecture decision?
 
-<a href="/en/contact/" class="cta-primary">Book Discovery Call</a>
+<a href="/en/contact/" class="cta-primary">Get in Touch</a>

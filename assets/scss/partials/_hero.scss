@@ -7,23 +7,40 @@
 
 .hero-tagline {
   font-family: $serif-fonts;
-  font-size: 1.25rem;
+  font-size: clamp(1.35rem, 2.5vw, 1.6rem);
   font-style: italic;
-  color: var(--c-txt-alt);
-  letter-spacing: 0.05em;
+  color: var(--c-txt);
+  letter-spacing: 0.01em;
   margin: 0;
+}
 
-  &:last-child {
-    font-family: $mono-fonts;
-    font-style: normal;
-    font-size: 0.85rem !important;
-    opacity: 0.9 !important;
-    margin-top: 0.75rem;
-    color: var(--c-txt);
+.hero-subtitle {
+  margin: 0.65rem 0 0;
+  max-width: 60ch;
+  color: var(--c-txt-alt);
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.hero-proof {
+  margin: 1rem 0 0;
+  font-family: $mono-fonts;
+  font-size: 0.82rem;
+
+  a {
     display: inline-block;
-    padding: 0.25rem 0.75rem;
+    padding: 0.3rem 0.7rem;
     background-color: var(--c-bg-alt);
     border: 1px solid var(--c-border);
     border-radius: 4px;
+    color: var(--c-txt);
+    text-decoration: none;
+    transition: border-color 0.2s ease, color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      border-color: var(--c-accent);
+      color: var(--c-accent);
+    }
   }
 }

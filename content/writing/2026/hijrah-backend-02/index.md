@@ -12,7 +12,8 @@ tags:
   - debugging
   - database
   - cerita
-series: "Hijrah Backend"
+series: "hijrah-backend"
+series_part: 2
 ---
 
 Di [episode sebelumnya](/writing/2026/hijrah-backend-01/) saya sempat cerita soal _endpoint_ yang bisa makan 15 detik sekali panggil. Bagian yang paling saya ingat justru bukan teknisnya, tapi betapa yakinnya saya pada jawaban-jawaban yang ternyata salah. Ehem.

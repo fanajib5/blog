@@ -14,8 +14,6 @@ tags:
   - reliability
   - streaming
 pillar: "gps-iot"
-series: ""
-series_part: 0
 ---
 
 Sistem GPS bisa terlihat sehat karena server menerima koneksi dan beberapa titik lokasi muncul di peta. Namun, satu bagian pipeline yang tertahan dapat membuat posisi yang ditampilkan sudah usang: listener masih menerima byte, worker tertinggal, antrean membesar, atau penulisan ke penyimpanan gagal berulang.

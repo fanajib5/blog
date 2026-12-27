@@ -5,7 +5,7 @@ date: 2026-09-01
 lastmod: 2026-09-14T00:00:00+07:00
 draft: false
 comments: false
-project_type: "Client Project / Web Platform"
+project_type: "Client Production"
 tech_stack: ["React", "TypeScript", "Vite", "Node.js", "Express", "MySQL", "JWT/SSO", "Docker"]
 live_url: "https://jijp.akordium.id"
 repo_url: ""

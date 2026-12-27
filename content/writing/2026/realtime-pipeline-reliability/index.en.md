@@ -14,8 +14,6 @@ tags:
   - reliability
   - streaming
 pillar: "gps-iot"
-series: ""
-series_part: 0
 ---
 
 A GPS system can look healthy because the server accepts connections and some location points appear on a map. Yet a stalled stage in the pipeline can make the displayed position stale: the listener still receives bytes, workers fall behind, a queue grows, or database writes repeatedly fail.

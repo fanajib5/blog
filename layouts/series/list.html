@@ -1,6 +1,9 @@
 {{ define "main" }}
 <main id="main" tabindex="-1" class="wrapper">
-  <h1>{{ .Title }}</h1>
+  <div class="breadcrumb">
+    <a href="{{ "writing/" | relLangURL }}" class="back-link">&larr; {{ if eq .Site.Language.Lang "id" }}Arsip Tulisan{{ else }}Writing Archive{{ end }}</a>
+  </div>
+  <h1>{{ partial "series-label.html" .Data.Term }}</h1>
 
   {{ if .Content -}}
   <div class="content">{{ .Content }}</div>
@@ -8,15 +11,15 @@
 
   <ul class="lsn post-list">
     {{ range .Pages.ByParam "series_part" -}}
-    <li class="post-item">
-      <span class="dim post-day">
-        {{ with .Params.series_part }}Part {{ . }} &middot; {{ end }} {{
-        dateFormat "Jan 02" .Date }}
-      </span>
-      <a href="{{ .RelPermalink }}" class="post-title">{{ .Title }}</a>
+    <li>
+      <a href="{{ .RelPermalink }}" class="post-item tdln">
+        <span class="post-title">{{ with .Params.series_part }}Part {{ . }} &middot; {{ end }}{{ .Title | markdownify }}</span>
+        <span class="dotted-line" aria-hidden="true"></span>
+        <time class="dim post-day" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+      </a>
     </li>
     {{- else }}
-    <li class="post-item dim">Belum ada artikel dalam seri ini.</li>
+    <li class="dim">{{ if eq .Site.Language.Lang "id" }}Belum ada artikel dalam seri ini.{{ else }}No articles in this series yet.{{ end }}</li>
     {{- end }}
   </ul>
 </main>

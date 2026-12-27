@@ -11,7 +11,8 @@ tags:
   - frontend
   - retrospect
   - story
-series: "Hijrah Frontend"
+series: "hijrah-frontend"
+series_part: 5
 ---
 
 This is the final _frontend_ episode. Like the closing episode of [the neighboring series](/en/writing/2026/hijrah-backend-09/), I don’t want to write as if every problem is solved. I just want to note what’s done, what we haven’t touched, and what I learned while looking after both sides of this building.

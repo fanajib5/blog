@@ -12,7 +12,8 @@ tags:
   - nextjs
   - migrasi
   - cerita
-series: "Hijrah Frontend"
+series: "hijrah-frontend"
+series_part: 2
 ---
 
 Pindahan di [episode pertama](/writing/2026/hijrah-frontend-01/) akhirnya selesai. Di hari serah terima, manifestnya cuma punya satu angka penting: **tujuh puluh enam kotak masuk, tujuh puluh enam kotak keluar. Tidak ada halaman yang tertinggal.**

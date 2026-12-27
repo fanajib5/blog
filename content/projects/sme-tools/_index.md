@@ -5,7 +5,7 @@ date: 2026-09-12
 lastmod: 2026-09-14T00:00:00+07:00
 draft: false
 comments: false
-project_type: "Digital Product / Research Platform"
+project_type: "Produk Sendiri"
 tech_stack: ["React 19", "TypeScript", "TanStack Start", "TanStack Router", "Tailwind CSS v4", "Drizzle ORM", "PostgreSQL", "Nitro", "Docker"]
 live_url: "https://tools.akordium.id"
 repo_url: ""

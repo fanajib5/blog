@@ -12,7 +12,8 @@ tags:
   - typescript
   - type-safety
   - cerita
-series: "Hijrah Frontend"
+series: "hijrah-frontend"
+series_part: 3
 ---
 
 Tiga halaman mengirim _field_ yang sama dengan cara berbeda. Ada yang mengirim angka, ada yang mengirim _string_ kosong kalau nilainya tidak ada, ada juga yang membungkus angka jadi _string_. Kebiasaan ini bertahan bertahun-tahun, sampai penerimanya berubah jadi sistem yang tidak mau menebak.

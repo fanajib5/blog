@@ -1,0 +1,8 @@
+{{- $labels := dict
+  "hijrah-backend" "Hijrah Backend"
+  "hijrah-frontend" "Hijrah Frontend"
+  "gps-backend-series" "GPS Backend Series"
+  "building-akordium-lab" "Building Akordium Lab"
+-}}
+{{- $key := . | urlize -}}
+{{- with index $labels $key -}}{{ . }}{{- else -}}{{ $key | humanize | title }}{{- end -}}

@@ -5,7 +5,7 @@ date: 2024-08-01
 lastmod: 2026-10-12T00:00:00+07:00
 draft: false
 comments: false
-project_type: "Open Reference / Deep Tech"
+project_type: "Open Source"
 tech_stack: ["Go", "TCP Sockets", "Binary Protocols", "TimescaleDB", "Redis", "Docker"]
 live_url: "/series/gps-backend-series/"
 repo_url: ""

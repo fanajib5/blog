@@ -1,0 +1,9 @@
+{{- $labels := dict
+  "gps-iot" "GPS & IoT"
+  "postgresql" "PostgreSQL"
+  "backend" "Backend"
+  "ai-dev" "AI Dev"
+  "akordium" "Akordium"
+-}}
+{{- $key := . | urlize -}}
+{{- with index $labels $key -}}{{ . }}{{- else -}}{{ $key | humanize | title }}{{- end -}}

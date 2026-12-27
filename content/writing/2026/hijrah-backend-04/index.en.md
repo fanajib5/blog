@@ -12,7 +12,8 @@ tags:
   - migration
   - architecture
   - story
-series: "Hijrah Backend"
+series: "hijrah-backend"
+series_part: 4
 ---
 
 If I had to boil down the one rule that ran this whole migration, I'd say: **the old system is right.**[^2]

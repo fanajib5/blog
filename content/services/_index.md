@@ -1,47 +1,44 @@
 ---
 title: "Layanan"
-description: "Layanan profesional Faiq Najib Al-Aziz, pengembangan software, konsultasi teknis, pengajaran, dan technical writing."
+description: "Layanan profesional Faiq Najib Al-Aziz: backend reliability, migrasi legacy PHP ke Go, advisory arsitektur, dan mentoring teknis."
 draft: false
 comments: false
-lastmod: 2026-04-15T00:00:00+07:00
+lastmod: 2026-12-27T00:00:00+07:00
 ---
 
-Saya menyediakan layanan profesional di bidang teknologi informasi, berfokus pada backend development dan solusi yang scalable.
+Saya membantu tim teknis dan bisnis menjaga sistem backend tetap cepat, mudah dirawat, dan siap bertumbuh. Layanan personal di bawah ini berfokus pada pekerjaan backend dan advisory; pengembangan produk end-to-end ditangani terpisah oleh **Akordium Lab**.
 
-## Development & Building
+## Backend Engineering & Modernisasi
 
-Pengembangan dan produksi konten teknis menggunakan **Go (Golang)**, **PostgreSQL**, dan arsitektur yang bersih.
+Cocok untuk tim yang sistemnya mulai lambat, sulit dirawat, atau perlu pindah dari PHP/Laravel ke Go tanpa menghentikan operasional.
 
-- REST API & microservices design
-- Database design & optimization (PostgreSQL, MySQL)
-- Legacy migration (PHP/Laravel → Go)
-- API integration & third-party services
-- API documentation & technical writing
+- **Sistem Backend Andal**: desain dan implementasi API berbasis Go & PostgreSQL yang teruji dan terukur.
+- **Performa & Reliabilitas Database**: tuning query, desain skema time-series (TimescaleDB), dan strategi read/write split.
+- **Modernisasi Legacy**: migrasi bertahap PHP/Laravel ke Go dengan paritas fitur agar transisi aman.
+- **Integrasi & Dokumentasi Teknis**: integrasi layanan pihak ketiga serta dokumentasi API yang bisa langsung dipakai tim.
 
-## Konsultasi Teknis
+## Technical Architecture Advisory
 
-Diskusi one-on-one untuk membantu Anda membuat keputusan teknis yang tepat.
+Diskusi 1-on-1 untuk CTO, tech lead, atau founder sebelum mengambil keputusan arsitektur bernilai besar.
 
-- Architecture review & system design
-- Technology stack selection
-- Code review & best practices
-- Performance optimization strategy
+- Evaluasi arsitektur & bottleneck sistem saat ini
+- Pemilihan tech stack berdasarkan kebutuhan bisnis (bukan hype)
+- Code review & rencana perbaikan bertahap
 
-## Teaching & Mentoring
+## Pelatihan & Pendampingan Tim
 
-Sesi pengajaran dan mentoring untuk individu maupun tim.
+Untuk tim yang ingin memperkuat fondasi backend dari dalam (bukan sekadar outsourcing).
 
-- Go programming workshop
-- Backend development fundamentals
-- Database design & SQL mastery
-- Code review culture & best practices
+- Backend engineering dengan Go & PostgreSQL
+- Desain database & optimasi SQL
+- Budaya code review & maintainability
 
-## Solusi End-to-End untuk Bisnis
+## Solusi End-to-End (Akordium Lab)
 
-Jika kebutuhan bisnis Anda membutuhkan eksekusi penuh dari tahap perencanaan, UI/UX, full-stack app, hingga tim engineering yang siap pakai, layanan menyeluruh tersebut dikerjakan melalui software agency saya: [**Akordium Lab**](https://akordium.id).
+Jika bisnis Anda membutuhkan produk lengkap dari tahap perencanaan, UI/UX, full-stack development, hingga tim engineering siap jalan, pekerjaan tersebut ditangani secara resmi melalui [**Akordium Lab**](https://akordium.id) (PT Akordium Digital Berkah).
 
 ---
 
-Tertarik berkolaborasi atau mendiskusikan arsitektur sistem Anda?
+Ingin mendiskusikan masalah teknis atau arsitektur sistem Anda?
 
-<a href="/contact/" class="cta-primary">Book Discovery Call</a>
+<a href="/contact/" class="cta-primary">Hubungi Saya</a>

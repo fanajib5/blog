@@ -12,7 +12,8 @@ tags:
   - nextjs
   - migration
   - story
-series: "Hijrah Frontend"
+series: "hijrah-frontend"
+series_part: 2
 ---
 
 The move from [episode one](/en/writing/2026/hijrah-frontend-01/) is finally done. On handover day, the manifest had just one important number: **seventy-six boxes in, seventy-six boxes out. Not a single page left behind.**

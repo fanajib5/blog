@@ -15,7 +15,7 @@ tags:
   - golang
 ---
 
-Halaman ini mengumpulkan **tools, template, dan resource gratis** yang saya buat atau rekomendasikan untuk backend developer, independent builder, dan educator.
+Halaman ini mengumpulkan **tools, template, dan resource gratis** yang saya buat atau rekomendasikan untuk backend developer dan independent builder.
 
 ## Ebook Gratis
 
@@ -23,7 +23,7 @@ Halaman ini mengumpulkan **tools, template, dan resource gratis** yang saya buat
 
 ![Cover ebook Membangun GPS Backend dengan Go](gps-backend-go-cover.png)
 
-Kompilasi seri **GPS Backend** di blog ini — dari byte mentah tracker sampai dashboard real-time, dengan kode yang diuji bukan ditulis dari ingatan: protokol TCP, decode GT06 & Teltonika, PostgreSQL + TimescaleDB, geofencing PostGIS, sampai WebSocket dashboard.
+Kompilasi seri **GPS Backend** di blog ini, dari byte mentah tracker sampai dashboard real-time, dengan kode yang diuji bukan ditulis dari ingatan: protokol TCP, decode GT06 & Teltonika, PostgreSQL + TimescaleDB, geofencing PostGIS, sampai WebSocket dashboard.
 
 - **Unduh PDF (42 halaman, A4):** [gps-backend-go.pdf](/docs/gps-backend-go.pdf)
 - **Baca serinya:** [Bagian 1](/writing/2026/memahami-gps-protocol/) · [2](/writing/2026/tcp-listener-gps-go/) · [3](/writing/2026/decode-packet-gt06-teltonika/) · [4](/writing/2026/gps-data-postgresql-timescaledb/) · [5](/writing/2026/geofencing-postgis/) · [6](/writing/2026/real-time-gps-dashboard/)
@@ -70,7 +70,7 @@ Panduan cepat untuk optimasi query PostgreSQL:
 | Query lambat | `EXPLAIN ANALYZE` untuk identify slow query |
 | Missing index | `CREATE INDEX CONCURRENTLY` untuk hindari lock |
 | N+1 query | Gunakan eager loading (`JOIN` atau `IN` clause) |
-| Connection exhaustion | PNDOO connection pooling (PgBouncer) |
+| Connection exhaustion | Connection pooling (PgBouncer) |
 | Table bloat | `VACUUM FULL` atau `pg_repack` |
 
 ## Tutorial yang Direkomendasikan
@@ -88,11 +88,11 @@ Panduan setup VPS Hetzner dari nol hingga siap deploy aplikasi.
 ### Clean Architecture untuk Go
 Pengenalan prinsip Clean Architecture dan penerapannya di proyek Go.
 
-- **Baca:** [Pengenalan Clean Architecture](/writing/2023/clean-architecture-intro/)
+- **Baca:** [Pengenalan Clean Architecture](/writing/2026/clean-architecture-intro/)
 
 ## Kontribusi
 
-Jika Anda menemukan bug atau ingin menambahkan resource, silakan buat issue atau pull request di repositori terkait. Semua resource di halaman ini gratis untuk digunakan secara komersial maupun non-komersi.
+Jika Anda menemukan bug atau ingin menambahkan resource, silakan buat issue atau pull request di repositori terkait. Semua resource di halaman ini gratis untuk digunakan secara komersial maupun non-komersial.
 
 ---
 

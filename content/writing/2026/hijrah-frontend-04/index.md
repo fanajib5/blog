@@ -12,7 +12,8 @@ tags:
   - ui
   - konsistensi
   - cerita
-series: "Hijrah Frontend"
+series: "hijrah-frontend"
+series_part: 4
 ---
 
 Di [episode kedua](/writing/2026/hijrah-frontend-02/) saya sempat menyebut angkanya: satu _library_ UI dipakai di 101 _file_, satunya di 13 saja. Kali ini saya bongkar penggunaannya lebih dekat. Ada dua hal yang bikin saya mengernyit, lalu tertawa sendiri di depan layar, hehe.

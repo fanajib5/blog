@@ -5,7 +5,7 @@ date: 2024-06-01
 lastmod: 2026-09-11T02:30:00+07:00
 draft: false
 comments: false
-project_type: "Production System"
+project_type: "Client Production"
 tech_stack: ["Go", "MySQL", "PostgreSQL", "TimescaleDB", "RabbitMQ", "Docker"]
 live_url: ""
 repo_url: ""

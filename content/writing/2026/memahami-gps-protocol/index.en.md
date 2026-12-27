@@ -15,8 +15,7 @@ tags:
   - tcp
   - networking
 pillar: "gps-iot"
-series:
-  - gps-backend-series
+series: "gps-backend-series"
 series_part: 1
 ---
 
