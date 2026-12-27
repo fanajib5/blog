@@ -57,9 +57,9 @@ Tertarik untuk bekerja sama? Lihat halaman [Layanan](/services/) atau langsung [
 * [/uses](/uses)
 * [/komik](/komik)
 
-<img style="max-width: 30%;" src="/img/about/faiq-professional.webp" alt="Faiq Najib Al-Aziz - profesional" title="Faiq Najib Al-Aziz">
+<img style="display: block; max-width: 30%;" src="/img/about/faiq-professional.webp" alt="Faiq Najib Al-Aziz - profesional" title="Faiq Najib Al-Aziz">
 
-<img style="max-width: 30%; margin-top: 1rem;" src="Faiqnajib-handwriting-_1_.webp" alt="Tanda tangan Faiq Najib Al-Aziz" title="Faiq Najib Al-Aziz">
+<img style="display: block; max-width: 30%; margin-top: 1rem;" src="Faiqnajib-handwriting-_1_.webp" alt="Tanda tangan Faiq Najib Al-Aziz" title="Faiq Najib Al-Aziz">
 
 ---
 
