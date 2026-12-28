@@ -49,7 +49,7 @@ When the speed issue got loud, I once countered with a technical note: calling i
 
 The system I received turned out to be two PHP worlds living side by side.
 
-World one: a Laravel 8 API with roughly 290 endpoints, which becomes 370+ if you count the cron jobs.[^2] World two: a CodeIgniter 3 app that served as the front door for data, a TCP listener receiving packets from dozens of GPS tracker types (Teltonika, GT06, JT808, and dozens of their cousins), plus 100+ cron jobs processing all of it every night.
+World one: a Laravel 8 API with 370+ API endpoints.[^2] World two: a CodeIgniter 3 app that served as the front door for data, a TCP listener receiving packets from dozens of GPS tracker types (Teltonika, GT06, JT808, and dozens of their cousins), plus 100+ cron jobs processing all of it every night.
 
 The data was no joke either. Tens of thousands of GPS units live-tracking, tens of millions of rows of location and alert data, all flowing into MySQL.
 
@@ -90,4 +90,4 @@ If you're looking for a tutorial on building a GPS backend from scratch, I wrote
 
 [^1]: Company details are deliberately anonymized, colleague names are replaced with roles or fictional initials, and numbers are rounded just enough to tell the story. This series is about the technical journey, not the company.
 
-[^2]: Around 290 API endpoints in Laravel, plus 100+ cron jobs and endpoints in the CodeIgniter 3 app. The "370+" figure I used in [the April article](/en/writing/2026/legacy-php-to-go-migration/) is the sum of both.
+[^2]: The "370+" figure I used in [the April article](/en/writing/2026/legacy-php-to-go-migration/) counts HTTP method and API route pairs, including Laravel resources; PUT and PATCH are counted separately. It does not include cron jobs.

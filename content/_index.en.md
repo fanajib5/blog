@@ -11,7 +11,7 @@ comments: false
 <div class="hero">
 <p class="hero-tagline">Engineer. Builder. Learner.</p>
 <p class="hero-subtitle">Building backend systems, shipping digital products, and documenting lessons learned in production.</p>
-<p class="hero-proof"><a href="/en/projects/gps-fleet-tracking/">370+ endpoints &middot; 194K LoC migrated &rarr;</a> &middot; <a href="/en/projects/marketing-privacy-saas/">40% fewer prod bugs (Q3&ndash;Q4 2024) &rarr;</a></p>
+<p class="hero-proof"><a href="/en/projects/gps-fleet-tracking/">370+ API endpoints &middot; ~194K legacy PHP LoC &rarr;</a> &middot; <a href="/en/projects/marketing-privacy-saas/">40% fewer prod bugs (Q3&ndash;Q4 2024) &rarr;</a></p>
 </div>
 
 I'm **Faiq Najib Al-Aziz**, a software engineer focused on **Go (Golang)** and **PostgreSQL**, specializing in scalable backend systems and legacy migrations (PHP/Laravel to Go).

@@ -102,7 +102,7 @@ A few numbers from the project:
 
 - **370+ endpoints** successfully migrated
 - **33 entities** converted from MySQL to PostgreSQL[^5]
-- **194K+ lines** of PHP transformed into a cleaner Go architecture
+- A system with **~194K lines of PHP** transformed into a cleaner Go architecture
 - **More consistent response times**: no more unexpected spikes
 - **Test coverage rose from almost nothing**
 - **Faster developer onboarding**: clear code structure lets new developers contribute sooner

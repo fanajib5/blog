@@ -34,7 +34,7 @@ Complete backend refactoring to a **service–repository pattern** using Go and 
 ## Results
 
 - **Test coverage up to 75%**: from a very low baseline
-- **Production bugs down 40%** between Q3–Q4 2024
+- **Production bugs down 40%** in a comparison before and after adding test cases during Q3–Q4 2024
 - **More reliable deployments**: new features and bug fixes delivered on schedule
 - More readable code with significantly reduced onboarding time for new developers
 

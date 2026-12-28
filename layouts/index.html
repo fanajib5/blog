@@ -1,5 +1,5 @@
 {{ define "main" }}
-<main id="main" tabindex="-1" class="wrapper">
+<main id="main" tabindex="-1" class="wrapper home-main">
   <div>
     <h1>{{ .Title | markdownify }}</h1>
   </div>
@@ -8,8 +8,6 @@
     {{ .Content }}
   </div>
   {{- end }}
-</main>
-
 {{ with .Site.Params.clients }}
 <section class="wrapper clients-section">
   <div class="section-label dim">{{ if eq $.Site.Language.Lang "id" }}Pengalaman & Kolaborasi Klien:{{ else }}Client Experience & Collaborations:{{ end }}</div>
@@ -48,4 +46,5 @@
     <a href="{{ "writing/" | relLangURL }}">{{ if eq .Site.Language.Lang "id" }}Lihat semua arsip tulisan &rarr;{{ else }}Browse all writing &rarr;{{ end }}</a>
   </div>
 </section>
+</main>
 {{- end }}

@@ -1,0 +1,33 @@
+{{- $tabindex := "0" -}}
+{{- with .Attributes -}}
+  {{- with index . "tabindex" -}}{{- $tabindex = . -}}{{- end -}}
+{{- end -}}
+<table tabindex="{{ $tabindex }}"
+  {{- range $key, $value := .Attributes -}}
+    {{- if and $value (ne $key "tabindex") -}}
+      {{- printf " %s=%q" $key $value | safeHTMLAttr -}}
+    {{- end -}}
+  {{- end -}}>
+  {{- with .THead }}
+  <thead>
+    {{- range . }}
+    <tr>
+      {{- range . }}
+      <th{{ with .Alignment }} style="text-align: {{ . }}"{{ end }}>{{ .Text }}</th>
+      {{- end }}
+    </tr>
+    {{- end }}
+  </thead>
+  {{- end }}
+  {{- with .TBody }}
+  <tbody>
+    {{- range . }}
+    <tr>
+      {{- range . }}
+      <td{{ with .Alignment }} style="text-align: {{ . }}"{{ end }}>{{ .Text }}</td>
+      {{- end }}
+    </tr>
+    {{- end }}
+  </tbody>
+  {{- end }}
+</table>

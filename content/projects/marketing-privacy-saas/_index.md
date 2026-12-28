@@ -34,7 +34,7 @@ Refactoring total arsitektur backend menjadi **service–repository pattern** me
 ## Hasil
 
 - **Test coverage naik ke 75%**: dari baseline yang sangat rendah
-- **Production bugs turun 40%** antara Q3-Q4 2024
+- **Production bugs turun 40%** dalam perbandingan sebelum dan sesudah penambahan test case pada periode Q3-Q4 2024
 - **Deployment lebih reliable**: fitur baru dan bug fix deliver on schedule
 - Kode lebih readable dan onboarding time untuk developer baru berkurang signifikan
 

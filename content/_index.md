@@ -11,7 +11,7 @@ comments: false
 <div class="hero">
 <p class="hero-tagline">Engineer. Builder. Learner.</p>
 <p class="hero-subtitle">Membangun sistem backend, mengembangkan produk digital, dan mendokumentasikan proses belajar serta pelajaran dari produksi.</p>
-<p class="hero-proof"><a href="/projects/gps-fleet-tracking/">370+ endpoints &middot; 194K LoC migrated &rarr;</a> &middot; <a href="/projects/marketing-privacy-saas/">40% fewer prod bugs (Q3&ndash;Q4 2024) &rarr;</a></p>
+<p class="hero-proof"><a href="/projects/gps-fleet-tracking/">370+ API endpoints &middot; ~194K LoC PHP legacy &rarr;</a> &middot; <a href="/projects/marketing-privacy-saas/">40% fewer prod bugs (Q3&ndash;Q4 2024) &rarr;</a></p>
 </div>
 
 Saya **Faiq Najib Al-Aziz**, software engineer yang berfokus pada **Go (Golang)** dan **PostgreSQL**, terutama untuk sistem backend scalable dan migrasi legacy (PHP/Laravel ke Go).

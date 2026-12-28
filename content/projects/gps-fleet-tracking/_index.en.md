@@ -9,7 +9,7 @@ project_type: "Client Production"
 tech_stack: ["Go", "MySQL", "PostgreSQL", "TimescaleDB", "RabbitMQ", "Docker"]
 live_url: ""
 repo_url: ""
-results: ["~194K LoC migrated", "370+ API endpoints", "Automatic read/write split"]
+results: ["~194K legacy PHP LoC", "370+ API endpoints", "Automatic read/write split"]
 ---
 
 ## The Problem
@@ -64,7 +64,7 @@ Each layer has clear responsibilities:
 
 ## Results
 
-- **~194K lines of Go code** replacing the PHP codebase
+- Migrated a system with **~194K lines of legacy PHP code** to Go
 - **370+ API endpoints** with full parity against the Laravel version
 - **Automatic read/write split**: heavy queries routed to slave DB
 - **TimescaleDB hypertable** for the device data table receiving millions of records per day

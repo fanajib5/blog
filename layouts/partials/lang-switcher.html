@@ -4,7 +4,7 @@
   <li>
     {{- $langLabel := cond (eq .Lang "id") "Bahasa Indonesia" "English" -}}
     {{- if (eq .Lang $.Page.Lang) -}}
-    <span class="lang-active" title="{{ $langLabel }}" aria-label="{{ $langLabel }}">
+    <span class="lang-active" role="img" title="{{ $langLabel }}" aria-label="{{ $langLabel }}">
       {{- if eq .Lang "id" -}}
       <svg class="flag-icon" viewBox="0 0 20 14" width="20" height="14" aria-hidden="true"><rect width="20" height="7" fill="#E70011"/><rect y="7" width="20" height="7" fill="#FFFFFF"/><rect width="20" height="14" fill="none" stroke="currentColor" stroke-width="1" opacity="0.25"/></svg>
       {{- else if eq .Lang "en" -}}

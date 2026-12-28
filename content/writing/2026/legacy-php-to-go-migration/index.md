@@ -102,7 +102,7 @@ Ini beberapa angka dari proyeknya:
 
 - **370+ _endpoint_** berhasil dimigrasi
 - **33 _entity_** dikonversi dari MySQL ke PostgreSQL[^5]
-- **194K+ baris kode** PHP ditransformasi menjadi arsitektur Go yang lebih bersih
+- Sistem dengan **~194K baris kode PHP** ditransformasi menjadi arsitektur Go yang lebih bersih
 - **_Response time_ lebih konsisten**: tidak ada lagi _spike_ yang tidak terduga
 - **_Test coverage_ naik dari hampir tidak ada**
 - **_Developer onboarding_ lebih cepat**: struktur kode yang jelas membuat _developer_ baru bisa _contribute_ lebih cepat

@@ -49,7 +49,7 @@ Waktu isu kecepatan itu ramai, saya sempat menimpali dengan catatan teknis: meny
 
 Sistem yang saya terima ternyata dua dunia PHP yang hidup berdampingan.
 
-Dunia pertama: API Laravel 8 dengan sekitar 290 _endpoint_, jadi 370+ kalau _cron job_ ikut dihitung.[^2] Dunia kedua: aplikasi CodeIgniter 3 yang jadi pintu masuk data, TCP _listener_ yang menerima paket dari puluhan tipe GPS _tracker_ (Teltonika, GT06, JT808, dan puluhan kerabatnya), ditambah 100-an _cron job_ yang mengolah data itu tiap malam.
+Dunia pertama: API Laravel 8 dengan 370+ _endpoint_ API.[^2] Dunia kedua: aplikasi CodeIgniter 3 yang jadi pintu masuk data, TCP _listener_ yang menerima paket dari puluhan tipe GPS _tracker_ (Teltonika, GT06, JT808, dan puluhan kerabatnya), ditambah 100-an _cron job_ yang mengolah data itu tiap malam.
 
 Datanya juga tidak main-main. Puluhan ribu unit GPS _live tracking_, puluhan juta baris data lokasi dan _alert_, semuanya masuk ke MySQL.
 
@@ -92,4 +92,4 @@ Terima kasih sudah membaca!
 
 [^1]: Detail perusahaan sengaja saya anonimkan, nama rekan kerja diganti peran atau inisial fiktif, dan angka-angka dibulatkan secukupnya untuk bercerita. Tulisan ini soal perjalanan teknisnya, bukan soal perusahaannya.
 
-[^2]: Sekitar 290 _endpoint_ API di Laravel, plus 100-an _cron job_ dan _endpoint_ di aplikasi CodeIgniter 3. Angka "370+" yang saya pakai di [tulisan April](/writing/2026/legacy-php-to-go-migration/) berasal dari jumlahan keduanya.
+[^2]: Angka "370+" yang saya pakai di [tulisan April](/writing/2026/legacy-php-to-go-migration/) menghitung pasangan HTTP method dan route API, termasuk resource Laravel; PUT dan PATCH dihitung terpisah. _Cron job_ tidak termasuk hitungan ini.
