@@ -29,7 +29,7 @@
   <hr />
   <aside id="toc" aria-labelledby="toc-heading">
     <div class="toc-title" style="font-style: italic;">
-      <h2 id="toc-heading">Table of Contents</h2>
+      <h2 id="toc-heading">{{ if eq .Site.Language.Lang "id" }}Daftar Isi{{ else }}Table of Contents{{ end }}</h2>
     </div>
     {{ .TableOfContents }}
   </aside>

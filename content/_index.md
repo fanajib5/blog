@@ -2,7 +2,7 @@
 title: "Faiq Najib"
 date: 2023-06-24T15:01:44.4447251+08:00
 lastmod: 2026-12-27T00:00:00+07:00
-description: "Faiq Najib Al-Aziz: Engineer, Builder, Learner. Membangun backend system (Go & PostgreSQL), produk digital di Akordium Lab, dan mendokumentasikan proses belajarnya."
+description: "Faiq Najib Al-Aziz menelusuri akar masalah sistem backend, mendokumentasikan keputusan engineering, dan membagikan pelajaran dari produksi."
 keywords: "Faiq Najib Al-Aziz,Fanajib5,software engineer,backend developer,Go,Golang,PostgreSQL,migrasi PHP ke Go,Akordium Lab"
 draft: false
 comments: false
@@ -10,17 +10,16 @@ comments: false
 
 <div class="hero">
 <p class="hero-tagline">Engineer. Builder. Learner.</p>
-<p class="hero-subtitle">Membangun sistem backend, mengembangkan produk digital, dan mendokumentasikan proses belajar serta pelajaran dari produksi.</p>
-<p class="hero-proof"><a href="/projects/gps-fleet-tracking/">370+ API endpoints &middot; ~194K LoC PHP legacy &rarr;</a> &middot; <a href="/projects/marketing-privacy-saas/">40% fewer prod bugs (Q3&ndash;Q4 2024) &rarr;</a></p>
+<p class="hero-subtitle">Menelusuri akar masalah sistem nyata, mendokumentasikan keputusan engineering, dan membagikan pelajaran dari produksi.</p>
+<p class="hero-proof"><a href="/projects/gps-fleet-tracking/">370+ API endpoints &middot; ~194K LoC PHP legacy &rarr;</a>
+<a href="/projects/marketing-privacy-saas/">40% fewer prod bugs (Q3&ndash;Q4 2024) &rarr;</a></p>
 </div>
 
-Saya **Faiq Najib Al-Aziz**, software engineer yang berfokus pada **Go (Golang)** dan **PostgreSQL**, terutama untuk sistem backend scalable dan migrasi legacy (PHP/Laravel ke Go).
-
-> **Butuh solusi perangkat lunak end-to-end untuk bisnis Anda?** Pengembangan full-stack, UI/UX, hingga tim engineering saya jalankan terpisah melalui [**Akordium Lab**](https://akordium.id).
+Saya **Faiq Najib Al-Aziz**, software engineer yang menulis tentang investigasi akar masalah, keputusan teknis, dan sistem backend berbasis **Go (Golang)** serta **PostgreSQL**.
 
 <div class="cta-group">
-<a href="/projects/" class="cta-primary">Lihat Proyek</a>
-<a href="/writing/" class="cta-secondary">Baca Tulisan</a>
+<a href="/writing/" class="cta-primary">Baca Tulisan</a>
+<a href="/projects/" class="cta-secondary">Lihat Proyek</a>
 </div>
 
 <div id="home-social" style="font-size: 150%">
@@ -39,3 +38,5 @@ Tulisan pilihan seputar arsitektur, pertimbangan bisnis, dan rekayasa sistem:
 - [Pemilihan Tech Stack: Antara Ego dan Bisnis](/writing/2026/tech-stack-ego-vs-business/): godaan teknologi terbaru vs dampak riil terhadap operasional perusahaan.
 - [Migrasi Legacy PHP ke Go: Kenapa, Bagaimana, dan Pelajarannya](/writing/2026/legacy-php-to-go-migration/): pengalaman nyata migrasi bertahap secara paralel endpoint demi endpoint tanpa breaking changes.
 - [Memahami GPS Protocol: Cara Komunikasi Device Tracker](/writing/2026/memahami-gps-protocol/): deep dive arsitektur sistem GPS real-time, socket TCP, dan packet binary.
+
+> Di luar tulisan teknis di sini, saya juga membangun [**Akordium Lab**](https://akordium.id), studio software independen yang mengerjakan produk dan solusi digital untuk bisnis.

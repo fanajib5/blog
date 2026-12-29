@@ -2,7 +2,7 @@
 title: "Faiq Najib"
 date: 2023-06-24T15:01:44.4447251+08:00
 lastmod: 2026-12-27T00:00:00+07:00
-description: "Faiq Najib Al-Aziz: Engineer, Builder, Learner. Building backend systems (Go & PostgreSQL), digital products at Akordium Lab, and documenting what I learn."
+description: "Faiq Najib Al-Aziz investigates backend root causes, documents engineering decisions, and shares lessons from production systems."
 keywords: "Faiq Najib Al-Aziz,Fanajib5,software engineer,backend developer,Go,Golang,PostgreSQL,PHP to Go migration,Akordium Lab"
 draft: false
 comments: false
@@ -10,17 +10,16 @@ comments: false
 
 <div class="hero">
 <p class="hero-tagline">Engineer. Builder. Learner.</p>
-<p class="hero-subtitle">Building backend systems, shipping digital products, and documenting lessons learned in production.</p>
-<p class="hero-proof"><a href="/en/projects/gps-fleet-tracking/">370+ API endpoints &middot; ~194K legacy PHP LoC &rarr;</a> &middot; <a href="/en/projects/marketing-privacy-saas/">40% fewer prod bugs (Q3&ndash;Q4 2024) &rarr;</a></p>
+<p class="hero-subtitle">Investigating root causes in real systems, documenting engineering decisions, and sharing lessons from production.</p>
+<p class="hero-proof"><a href="/en/projects/gps-fleet-tracking/">370+ API endpoints &middot; ~194K legacy PHP LoC &rarr;</a>
+<a href="/en/projects/marketing-privacy-saas/">40% fewer prod bugs (Q3&ndash;Q4 2024) &rarr;</a></p>
 </div>
 
-I'm **Faiq Najib Al-Aziz**, a software engineer focused on **Go (Golang)** and **PostgreSQL**, specializing in scalable backend systems and legacy migrations (PHP/Laravel to Go).
-
-> **Looking for end-to-end software solutions for your business?** Full-stack development, UI/UX, and dedicated engineering execution are handled separately through [**Akordium Lab**](https://akordium.id).
+I'm **Faiq Najib Al-Aziz**, a software engineer writing about root-cause investigations, engineering decisions, and backend systems built with **Go (Golang)** and **PostgreSQL**.
 
 <div class="cta-group">
-<a href="/en/projects/" class="cta-primary">Explore Projects</a>
-<a href="/en/writing/" class="cta-secondary">Read Writing</a>
+<a href="/en/writing/" class="cta-primary">Read Writing</a>
+<a href="/en/projects/" class="cta-secondary">Explore Projects</a>
 </div>
 
 <div id="home-social" style="font-size: 150%">
@@ -39,3 +38,5 @@ Curated pieces on software architecture, business tradeoffs, and system engineer
 - [Tech Stack Choice: Between Ego and Business](/en/writing/2026/tech-stack-ego-vs-business/): resisting shiny new tools in favor of tangible business value.
 - [Legacy PHP to Go Migration: Why, How, and Lessons Learned](/en/writing/2026/legacy-php-to-go-migration/): real-world gradual, parallel migration of 370+ endpoints without breaking changes.
 - [Understanding GPS Protocol: How Tracker Devices Communicate](/en/writing/2026/memahami-gps-protocol/): deep dive into real-time tracking architectures, TCP sockets, and binary packets.
+
+> Outside this technical blog, I also build [**Akordium Lab**](https://akordium.id), an independent software studio developing digital products and solutions for businesses.

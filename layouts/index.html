@@ -8,6 +8,24 @@
     {{ .Content }}
   </div>
   {{- end }}
+<section class="wrapper recent-posts-section">
+  <h2>{{ if eq .Site.Language.Lang "id" }}Tulisan Terbaru{{ else }}Recent Posts{{ end }}</h2>
+  <ul class="lsn post-list">
+    {{ range first 5 (where site.RegularPages "Type" "in" "writing") -}}
+    <li>
+      <a href="{{ .RelPermalink }}" class="post-item tdln">
+        <span class="post-title">{{ .Title | markdownify }}</span>
+        <span class="dotted-line" aria-hidden="true"></span>
+        <time class="dim post-day" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
+      </a>
+    </li>
+    {{ end }}
+  </ul>
+  <div class="view-all-link">
+    <a href="{{ "writing/" | relLangURL }}">{{ if eq .Site.Language.Lang "id" }}Lihat semua arsip tulisan &rarr;{{ else }}Browse all writing &rarr;{{ end }}</a>
+  </div>
+</section>
+
 {{ with .Site.Params.clients }}
 <section class="wrapper clients-section">
   <div class="section-label dim">{{ if eq $.Site.Language.Lang "id" }}Pengalaman & Kolaborasi Klien:{{ else }}Client Experience & Collaborations:{{ end }}</div>
@@ -28,23 +46,5 @@
   </div>
 </section>
 {{ end }}
-
-<section class="wrapper recent-posts-section">
-  <h2>{{ if eq .Site.Language.Lang "id" }}Tulisan Terbaru{{ else }}Recent Posts{{ end }}</h2>
-  <ul class="lsn post-list">
-    {{ range first 5 (where site.RegularPages "Type" "in" "writing") -}}
-    <li>
-      <a href="{{ .RelPermalink }}" class="post-item tdln">
-        <span class="post-title">{{ .Title | markdownify }}</span>
-        <span class="dotted-line" aria-hidden="true"></span>
-        <time class="dim post-day" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time>
-      </a>
-    </li>
-    {{ end }}
-  </ul>
-  <div class="view-all-link">
-    <a href="{{ "writing/" | relLangURL }}">{{ if eq .Site.Language.Lang "id" }}Lihat semua arsip tulisan &rarr;{{ else }}Browse all writing &rarr;{{ end }}</a>
-  </div>
-</section>
 </main>
 {{- end }}

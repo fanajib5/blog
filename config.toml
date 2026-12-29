@@ -112,37 +112,37 @@ name = "Faiq Najib Al-Aziz"
 [menu]
 
 [[menu.main]]
-name = "Projects"
-pageref = "/projects"
+name = "Tulisan"
+pageref = "/writing"
 weight = 10
 [menu.main.params]
-description = "Proyek"
+description = "Arsip tulisan"
 
 [[menu.main]]
-name = "Services"
-pageref = "/services"
-weight = 15
-[menu.main.params]
-description = "Layanan"
-
-[[menu.main]]
-name = "Writing"
-pageref = "/writing"
-weight = 20
-[menu.main.params]
-description = "Arsip artikel"
-
-[[menu.main]]
-name = "About"
+name = "Tentang"
 pageref = "/about"
-weight = 25
+weight = 20
 [menu.main.params]
 description = "Tentang"
 
 [[menu.main]]
-name = "Contact"
-pageref = "/contact"
+name = "Proyek"
+pageref = "/projects"
 weight = 30
+[menu.main.params]
+description = "Proyek"
+
+[[menu.main]]
+name = "Layanan"
+pageref = "/services"
+weight = 40
+[menu.main.params]
+description = "Layanan"
+
+[[menu.main]]
+name = "Kontak"
+pageref = "/contact"
+weight = 50
 [menu.main.params]
 description = "Kontak"
 button = true
@@ -150,37 +150,37 @@ button = true
 [languages.en.menu]
 
 [[languages.en.menu.main]]
-name = "Projects"
-pageref = "/projects"
-weight = 10
-[languages.en.menu.main.params]
-description = "Projects"
-
-[[languages.en.menu.main]]
-name = "Services"
-pageref = "/services"
-weight = 15
-[languages.en.menu.main.params]
-description = "Services"
-
-[[languages.en.menu.main]]
 name = "Writing"
 pageref = "/writing"
-weight = 20
+weight = 10
 [languages.en.menu.main.params]
 description = "Blog archive"
 
 [[languages.en.menu.main]]
 name = "About"
 pageref = "/about"
-weight = 25
+weight = 20
 [languages.en.menu.main.params]
 description = "About"
 
 [[languages.en.menu.main]]
+name = "Projects"
+pageref = "/projects"
+weight = 30
+[languages.en.menu.main.params]
+description = "Projects"
+
+[[languages.en.menu.main]]
+name = "Services"
+pageref = "/services"
+weight = 40
+[languages.en.menu.main.params]
+description = "Services"
+
+[[languages.en.menu.main]]
 name = "Contact"
 pageref = "/contact"
-weight = 30
+weight = 50
 [languages.en.menu.main.params]
 description = "Contact"
 button = true
