@@ -48,7 +48,7 @@ The safety nets are not wrong. They helped keep the transition moving. But their
 
 ## Let's Make the Contract Clear
 
-The long-term fix isn't adding a 400th safety net. We need to change the question from _"what shape is this value today?"_ to _"what does the contract say?"_
+The long-term fix is changing the question from _"what shape is this value today?"_ to _"what does the contract say?"_ Additional safety nets won't answer it.
 
 One field, one promised type, followed by every page that sends it. An empty string claiming to be a number can be rejected earlier, somewhere that can explain the problem. A simple written list of contracts could settle debates the frontend had left open for years.
 

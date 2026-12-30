@@ -1,6 +1,6 @@
 ---
 title: "Menyimpan Data GPS dengan PostgreSQL + TimescaleDB"
-description: "Menyimpan jutaan titik GPS tanpa membuat PostgreSQL tumbang: setup hypertable, continuous aggregate untuk reporting, compression policy untuk data lama: semua diuji dengan 155 ribu baris data."
+description: "Menyimpan jutaan titik GPS tanpa membuat PostgreSQL tumbang: setup hypertable, continuous aggregate untuk reporting, dan compression policy untuk data lama, semua diuji dengan 155 ribu baris data."
 author: "Faiq Najib Al-Aziz"
 date: 2026-10-28
 lastmod: 2026-12-02
@@ -187,7 +187,7 @@ Di pengujian ini, ukuran chunk sehari turun dari 2856 kB menjadi **24 kB**. Data
 - **Continuous aggregate untuk reporting agregat.** Ringkas data di belakang layar agar dashboard tidak menghitung semuanya dari awal. Di uji lokal tadi, query ringkasan turun dari 158 ms ke 0,5 ms pada dataset kecil.
 - **Pikirkan compression dan retention sejak awal.** Memutuskan berapa lama data disimpan adalah urusan bisnis juga. Jangan tunggu sampai storage penuh baru bertanya, "ini data tahun lalu masih perlu?"
 
-Nah, koordinatnya sudah tersimpan dan bisa di-query. Tapi GPS tracking juga perlu menjawab pertanyaan seperti "kendaraan saya sudah keluar area kirim belum?" Di [Part 5](/writing/2026/geofencing-postgis/), saya lanjut ke geofencing dengan PostGIS, polygon, `ST_Contains`, dan deteksi kendaraan masuk atau keluar area.
+Nah, koordinatnya sudah tersimpan dan bisa di-query. Tapi GPS tracking juga perlu menjawab pertanyaan seperti "kendaraan saya sudah keluar area kirim belum?" Di [Part 5](/writing/2026/geofencing-postgis/), saya lanjut ke geofencing dengan PostGIS, polygon, `ST_Within`, dan deteksi kendaraan masuk atau keluar area.
 
 ## Selanjutnya dalam Seri Ini
 

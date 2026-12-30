@@ -26,9 +26,9 @@ Short story, at that time I didn't know anything but was curious following [this
 
 > What if _static sites_ could be engineered to still consume dynamic data? <cite>a writer learning web stuff in a haphazard way[^3]</cite>
 
-Without any _fa-fi-fu was-wes-wos_, I immediately registered an account and ~~bought~~ rented a VPS from Hetzner _(the cheapest one of course)_. I diligently followed that tutorial. One by one all obstacles _stretched out, not a problem and won't be a burden on my mind_&mdash;I _googled_ for the solutions as much as possible.
+Without any _fa-fi-fu was-wes-wos_, I immediately registered an account and ~~bought~~ rented a VPS from Hetzner _(the cheapest one of course)_. I diligently followed that tutorial. One by one all obstacles _stretched out, not a problem and won't be a burden on my mind_, I _googled_ for the solutions as much as possible.
 
-My days were divided between work matters, heart matters&mdash;_ehem_ stomach and the Hetzner server matters. Until one time I followed the whisper in my ear. Yes, I _sulked_/_got mad_/_was sulky_/_was resentful_ and didn't continue that curiosity hahaha.
+My days were divided between work matters, heart matters (_ehem_, stomach), and the Hetzner server matters. Until one time I followed the whisper in my ear. Yes, I _sulked_/_got mad_/_was sulky_/_was resentful_ and didn't continue that curiosity hahaha.
 
 That Hetzner VPS was finally neglected. Until a strange _email_ came in. The content informed that my billing (_invoices_) address had changed. _Ja*cok_. I just found out what it feels like to get hacked.
 

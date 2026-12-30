@@ -151,11 +151,11 @@ Ikuti petunjuk dalam [artikel dari GitHub ini](https://help.github.com/en/articl
 
 Instalasi Git pada setiap OS cukup berbeda, terutama Windows yang tidak dibekali dengan _Package Manager_. Berbeda dengan Ubuntu yang ada ```apt``` dan MacOS dengan ```brew```.
 
-Terdapat artikel yang membahas ada algoritma _asymmetric cryptography_ yang yang tidak disarankan lagi untuk _generate_ SSH, karena sudah dianggap lemah. Namun sepertinya saya lupa tidak menyimpan _link_ artikel tersebut hehehe. Oh! Barusan ketemu artikel yang mirip, [ternyata kunci DSA](https://thechief.io/c/news/github-is-making-protocol-security-changes-for-ssh-users/).
+Terdapat artikel yang membahas ada algoritma _asymmetric cryptography_ yang tidak disarankan lagi untuk _generate_ SSH, karena sudah dianggap lemah. Namun sepertinya saya lupa tidak menyimpan _link_ artikel tersebut hehehe. Oh! Barusan ketemu artikel yang mirip, [ternyata kunci DSA](https://thechief.io/c/news/github-is-making-protocol-security-changes-for-ssh-users/).
 
-Terima kasih bagi yang sudah tersasar ke _section_ catatan ini dan membacanya. Semoga catatan ini bermanfaat bagi Anda.
+Terima kasih bagi yang sudah tersasar ke _section_ catatan ini dan membacanya. Semoga catatan ini bermanfaat bagi kamu.
 
-Setelah Git terpasang, langkah selanjutnya adalah menyiapkan environment development yang sesuai. Lihat catatan [setup VPS pertama](/writing/2023/set-up-first-but-not-first-vps/) untuk persiapan server, dan [pengenalan Clean Architecture](/writing/2023/clean-architecture-intro/) untuk struktur project yang maintainable.
+Setelah Git terpasang, langkah selanjutnya adalah menyiapkan environment development yang sesuai. Lihat catatan [setup VPS pertama](/writing/2023/set-up-first-but-not-first-vps/) untuk persiapan server, dan [pengenalan Clean Architecture](/writing/2026/clean-architecture-intro/) untuk struktur project yang maintainable.
 
 Sekian. Salam.
 

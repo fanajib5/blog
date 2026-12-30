@@ -40,7 +40,7 @@ Dari sisi bisnis, ini berarti **kecepatan deliver value ke _user_ menurun**. Fit
 
 ### 2. _Bug_ yang Hanya Muncul di _Production_
 
-_Kalau di lokal aman, tapi di production error, di mana harusnya saya cari?_ (pertanyaan yang sering bikin saya begadang sambil _scrolling Stack Overflow_ hahaha)
+_Kalau di lokal aman, tapi di production error, di mana harusnya saya cari?_ (pertanyaan yang sering bikin saya begadang sambil _scrolling Stack Overflow_.)
 
 Ini _classic symptom_ dari sistem yang tightly coupled. Kode yang berjalan di satu _environment_ tidak berjalan sama di _environment_ lain karena ada _side effect_ yang tidak terduga. _Debug_-nya jadi soal _mengapa_ konteks _production_ berbeda dari ekspektasi. Pernah waktu itu saya sampai _remote_ ke _server production_ jam 2 pagi cuma buat _check_ satu environment variable yang ternyata... memang belum di-_set_. _Facepalm_.
 
@@ -48,13 +48,13 @@ Bagi bisnis, artinya **tidak ada kepastian**. Client bisa _get_ laporan yang sal
 
 ### 3. _Onboarding_ _Developer_ Baru Makin Lama
 
-Dulu, _developer_ baru bisa mulai _contribute_ dalam seminggu. Saat itu, butuh hampir sebulan baru mereka nyaman _ngode_ tanpa takut merusak sesuatu. Bukan karena mereka kurang _skill_, tapi karena _codebase_ butuh **context** yang banyak untuk dipahami. Saya masih ingat ekspresi salah satu _developer_ baru waktu dia baru pertama kali buka _codebase_-nya. Mukanya... _yah_, seperti orang yang baru bangun tidur terus langsung disuruh lari marathon hehe~
+Dulu, _developer_ baru bisa mulai _contribute_ dalam seminggu. Saat itu, butuh hampir sebulan baru mereka nyaman _ngode_ tanpa takut merusak sesuatu. _Codebase_-nya butuh **context** yang banyak untuk dipahami. Saya masih ingat ekspresi salah satu _developer_ baru waktu pertama kali buka _codebase_-nya: seperti orang yang baru bangun tidur terus langsung disuruh lari marathon hehe~.
 
 Di sisi biaya, **menambah kapasitas tim jadi lebih mahal**. Setiap _developer_ baru butuh waktu lebih lama sebelum jadi produktif.
 
 ### 4. _Fear_ Setiap _Deploy_
 
-Setiap kali mau _deploy_, ada _feeling_ "semoga kali ini tidak ada yang _break_". Bukan karena tidak ada _testing_, tapi karena _testing_ yang ada tidak _cover_ semua _edge case_. Dan di sistem yang tightly coupled, satu perubahan kecil bisa punya efek _domino_. Seperti menarik satu benang di sweater, eh taunya yang lain ikut rontok juga. _Deploy_ di hari Jumat sore? _Amit-amit jabang bayi_, jangan sampai hahaha.
+Setiap kali mau _deploy_, ada _feeling_ "semoga kali ini tidak ada yang _break_". _Testing_ yang ada belum _cover_ semua _edge case_. Di sistem yang tightly coupled, satu perubahan kecil bisa punya efek _domino_. Seperti menarik satu benang di sweater, eh taunya yang lain ikut rontok juga. _Deploy_ di hari Jumat sore? _Amit-amit jabang bayi_, jangan sampai.
 
 Terakhir, **tim jadi konservatif**. Fitur yang sebenarnya aman ditunda karena takut efek sampingnya. Inovasi melambat karena takut _break_, padahal idenya tidak kurang.
 
@@ -66,7 +66,7 @@ Setelah melihat gejala-gejala itu, saya mulai bertanya pada diri sendiri: **apak
 
 Ini pertanyaan pertama dan paling penting. Kalau masalahnya cara kita menulis kode, misalnya, tidak ada _layering_, tidak ada _testing_, tidak ada _code review_, maka migrasi _tech stack_ tidak akan menyelesaikan apa-apa. Kita cuma pindah masalah ke _tool_ baru.
 
-Dalam kasus GPS _tracker_ ini, jawabannya: **keduanya**. Cara kode ditulis memang perlu diperbaiki, tapi bahasa dan _framework_ yang dipakai juga punya _limitation_ yang membuat penulisan kode yang _clean_ jadi lebih sulit dari seharusnya. Bahasa dengan tipe data dinamis[^3] tanpa penjagaan yang ketat di _runtime_ membuat _bug_ _type-related_ muncul di _production_, bukan saat _development_. Dan _bug type-related_ di _production_ itu... _hadeh_, bikin hati dag-dig-dug setiap kali ada notifikasi error hehe.
+Dalam kasus GPS _tracker_ ini, jawabannya: **keduanya**. Cara kode ditulis memang perlu diperbaiki, tapi bahasa dan _framework_ yang dipakai juga punya _limitation_ yang membuat penulisan kode yang _clean_ jadi lebih sulit dari seharusnya. Bahasa dengan tipe data dinamis[^3] tanpa penjagaan yang ketat di _runtime_ membuat _bug_ _type-related_ muncul di _production_, bukan saat _development_. Dan _bug type-related_ di _production_ itu bikin hati dag-dig-dug setiap kali ada notifikasi error.
 
 ### "Kalau Kita _Refactor_ Saja, Apakah Cukup?"
 
@@ -93,9 +93,9 @@ Kalau total biaya _inaction_ dalam satu tahun **melebihi** estimasi biaya migras
 
 Migrasi _tech stack_ butuh _skill_ baru. Tim harus belajar _stack_ yang mungkin belum familiar. Ada _ramp-up time_. Ada _mistakes_ yang pasti terjadi.
 
-Pertanyaannya bukan "bisakah?" tapi "apakah kita punya **ruang** untuk melakukannya?" Kalau tim sudah _overwhelmed_ dengan _deadline_ dan _bug fix_, migrasi hanya akan menambah beban. Tapi kalau ada _window_, entah itu antar proyek, atau saat kapasitas sedang cukup, itu saat yang tepat untuk mulai.
+Yang lebih penting ditanyakan adalah "apakah kita punya **ruang** untuk melakukannya?" Kalau tim sudah _overwhelmed_ dengan _deadline_ dan _bug fix_, migrasi hanya akan menambah beban. Tapi kalau ada _window_, entah itu antar proyek, atau saat kapasitas sedang cukup, itu saat yang tepat untuk mulai.
 
-Dalam kasus saya, kami tidak migrasi semua sekaligus. Kami mulai dari satu _module_, satu _endpoint_ pada satu waktu, sambil tetap menjalankan _business as usual_. _Pelan-pelan asal kenceng_, begitu kata teman saya hehe. Detail teknisnya ada di [catatan migrasi saya yang lain](/writing/2026/legacy-php-to-go-migration/).
+Dalam kasus saya, kami tidak migrasi semua sekaligus. Kami mulai dari satu _module_, satu _endpoint_ pada satu waktu, sambil tetap menjalankan _business as usual_. _Pelan-pelan asal kenceng_, begitu kata teman saya. Detail teknisnya ada di [catatan migrasi saya yang lain](/writing/2026/legacy-php-to-go-migration/).
 
 ### "Kapan Kita Tahu Migrasi Itu Berhasil?"
 
@@ -130,9 +130,9 @@ Kalau ketiganya terpenuhi, **migrasi masuk akal**. Kalau satu saja belum, mendin
 
 ## Keputusan dan Apa yang Terjadi
 
-Saya memutuskan untuk migrasi. Bukan keputusan dalam semalam, tapi proses beberapa minggu setelah mengumpulkan data dan berdiskusi dengan tim. Ada _moment_ di mana saya sempat ragu juga sih, _"Apa beneran harus migrasi? Apa nggak cukup di-refactor aja?"_ Tapi setelah melihat datanya, _ya udah_, keputusan diambil.
+Saya memutuskan untuk migrasi lewat proses beberapa minggu setelah mengumpulkan data dan berdiskusi dengan tim. Ada _moment_ di mana saya sempat ragu juga sih, _"Apa beneran harus migrasi? Apa nggak cukup di-refactor aja?"_ Tapi setelah melihat datanya, _ya udah_, keputusan diambil.
 
-Hasilnya? _Alhamdulillah_. Fitur baru yang dulu butuh dua minggu sekarang bisa dikirim dalam hitungan hari. _Bug_ _production_ menurun. Onboarding _developer_ baru lebih cepat. Dan yang paling penting: _deploy_ tidak lagi ditakuti. Sekarang _deploy_ di hari Jumat sore pun... _yah_, masih agak deg-degan sih, tapi nggak separah dulu hahaha.
+Hasilnya? _Alhamdulillah_. Fitur baru yang dulu butuh dua minggu sekarang bisa dikirim dalam hitungan hari. _Bug_ _production_ menurun. Onboarding _developer_ baru lebih cepat. Dan yang paling penting: _deploy_ tidak lagi ditakuti. Sekarang _deploy_ di hari Jumat sore pun masih agak deg-degan sih, tapi nggak separah dulu.
 
 Pendekatan per-_module_, _pattern_ yang dipakai, dan pelajaran teknisnya saya bahas di [catatan terpisah](/writing/2026/legacy-php-to-go-migration/).
 
@@ -140,15 +140,15 @@ Pendekatan per-_module_, _pattern_ yang dipakai, dan pelajaran teknisnya saya ba
 
 ### 1. Kumpulkan Data Dulu, Keputusan Kemudian
 
-Jangan migrasi karena "kayaknya sih butuh" atau karena _tech stack_ baru lagi _trending_[^4]. Kumpulkan data: berapa lama fitur baru dikirim, seberapa sering _bug_ muncul, dan berapa lama onboarding. Dengan data konkret, kita bisa menjelaskan alasan keputusan ini ke _stakeholder_ dengan lebih mudah. Bilang ke atasan _"kita harus migrasi karena Go itu keren"_ nggak akan berhasil. Tapi kalau bilang _"fitur yang dulu 2 hari sekarang 2 minggu, ini datanya"_, baru deh ngobrol hehe.
+Jangan migrasi karena "kayaknya sih butuh" atau karena _tech stack_ baru lagi _trending_[^4]. Kumpulkan data: berapa lama fitur baru dikirim, seberapa sering _bug_ muncul, dan berapa lama onboarding. Dengan data konkret, kita bisa menjelaskan alasan keputusan ini ke _stakeholder_ dengan lebih mudah. Bilang ke atasan _"kita harus migrasi karena Go itu keren"_ nggak akan berhasil. Tapi kalau bilang _"fitur yang dulu 2 hari sekarang 2 minggu, ini datanya"_, baru deh ngobrol.
 
 ### 2. Migrasi Itu Keputusan Bisnis, Bukan Cuma Teknis
 
-Sering kali diskusi migrasi _stuck_ di "bahasa A lebih baik dari bahasa B". Padahal pertanyaan yang seharusnya diajukan: "apakah _tech stack_ saat ini masih memungkinkan kita _deliver value_ dengan kecepatan yang dibutuhkan?" Kalau jawabannya tidak, maka saatnya bicara migrasi. Soalnya kan tujuan akhirnya bikin produk yang berguna buat _user_, bukan menang debat di forum online hahaha.
+Sering kali diskusi migrasi _stuck_ di "bahasa A lebih baik dari bahasa B". Padahal pertanyaan yang seharusnya diajukan: "apakah _tech stack_ saat ini masih memungkinkan kita _deliver value_ dengan kecepatan yang dibutuhkan?" Kalau jawabannya tidak, maka saatnya bicara migrasi. Tujuan akhirnya bikin produk yang berguna buat _user_, bukan menang debat di forum online.
 
 ### 3. _Refactor_ vs Migrasi Bukan Binary
 
-Bukan pilihan antara "refactor semua" atau "migrasi semua". Kadang jawabannya _refactor_ dulu, kemudian migrasi bertahap. Kadang _refactor_ saja sudah cukup. Konteks dan skala sistem menentukan; keputusan teknis jarang hitam-putih hehe~
+Bukan pilihan antara "refactor semua" atau "migrasi semua". Kadang jawabannya _refactor_ dulu, kemudian migrasi bertahap. Kadang _refactor_ saja sudah cukup. Konteks dan skala sistem menentukan; keputusan teknis jarang hitam-putih.
 
 ### 4. Hitung Juga Biaya Tidak Berbuat Apa-apa
 
@@ -162,7 +162,7 @@ Semoga catatan ini ada gunanya kalau kamu sedang menimbang migrasi. Kalau mau ng
 
 [^1]: Sistem GPS _tracker_ yang sudah berjalan sejak beberapa tahun lalu, dengan berbagai penambahan fitur dan _patch_ di sana-sini.
 
-[^2]: Banyak _developer_ yang datang dan pergi selama bertahun-tahun. Masing-masing punya gaya _coding_ sendiri. Jadinya... _yah_, _mixed styles_ hehe.
+[^2]: Banyak _developer_ yang datang dan pergi selama bertahun-tahun. Masing-masing punya gaya _coding_ sendiri. Jadinya memang campur aduk.
 
 [^3]: Bukan berarti _dynamically typed language_ itu jelek, _ya_. Cuma untuk kasus tertentu, _static typing_ bisa sangat membantu.
 

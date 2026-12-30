@@ -39,7 +39,7 @@ Back in my master's program, my thesis supervisor gave me remarkable freedom. No
 
 I used that freedom to put off my thesis. Repeatedly, for months. Looking back, my excuses were pretty weak hehe~
 
-It wasn't a matter of being unable. It's just that once the constraints loosen, the temptation to use that space for other things gets very real. Webtoons read cover to cover. Games played until late at night. The thesis? Later, later...
+It wasn't a matter of being unable. It's just that once the constraints loosen, the temptation to use that space for other things gets very real. Webtoons read cover to cover. Games played until late at night. The thesis? I kept pushing it off.
 
 So when I gave students Copilot access with just a reminder, I knew some of them would use it as a shortcut.
 

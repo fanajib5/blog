@@ -48,11 +48,11 @@ The _state management_ migration is canceled, and I don’t regret it. Plans tha
 
 > After all the wrestling with this v3 web app, I feel even more like a tourist. My heart still objects, but _production_ has to keep running.
 
-In [episode one](/en/writing/2026/hijrah-frontend-01/) I joked about the tourist visa being revoked and replaced with a resident ID. The ID card did arrive, but my heart still carries its passport.
+In [episode one](/en/writing/2026/hijrah-frontend-01/) I admitted to entering _frontend_ like a tourist. The port is done now, but that feeling hasn't gone away.
 
 ## Well, That’s That
 
-With this episode, both Hijrah series are done: the [one _backend_](/en/writing/2026/hijrah-backend-01/) and the _frontend_ series. They cover two sides of the same building, still serving tens of thousands of users every day. The code doesn’t ask for applause, but I can, right? hehe.
+With this episode, both Hijrah series are done: the [_backend_ series](/en/writing/2026/hijrah-backend-01/) and the _frontend_ series. They cover two sides of the same building, still serving tens of thousands of users every day. The code doesn’t ask for applause, but I can, right? hehe.
 
 If you’re looking after an inherited system too, I’d start by measuring. Move it as it is, note what’s left, and don’t force everything to be done at once. I’m still working on that last part myself.
 

@@ -48,4 +48,4 @@ Lost but not forgotten<br/>
 Voices for the broken<br/>
 Can you hear them calling<br/>
 
-_This is some piece of a song lyrics from "The City of Angels &mdash; Arrow to Athens"._
+_This is some piece of a song lyrics from "The City of Angels - Arrow to Athens"._

@@ -224,8 +224,6 @@ In the browser test, each device gets one marker, and its coordinates update whe
 
 ## The Series Is Done, Now What?
 
-That makes six articles covering the GPS backend, from raw bytes on a socket to moving dots on a customer’s map. I plan to put the series together as a **free ebook, "Building a GPS Backend with Go"**. I’ll share release news through the [RSS feed](/en/writing/index.xml) or [Contact](/en/contact/).
+That makes six articles covering the GPS backend, from raw bytes on a socket to moving dots on a customer’s map. The full series is also compiled as a **free ebook, "Building a GPS Backend with Go"**, available on the [Resources page](/en/resources/).
 
-For a follow-up series, I’m considering message brokers (RabbitMQ/Kafka), an API with Fiber + pgx, or deployment on Coolify. If there’s one you’d rather read about, [let me know](/en/contact/).
-
-To discuss the WebSocket setup, Redis bridge, or marker updates, [reach out directly](/en/contact/). You can follow future posts via [RSS](/en/writing/index.xml).
+For a follow-up series, I’m considering message brokers (RabbitMQ/Kafka), an API with Fiber + pgx, or deployment on Coolify. If you want to suggest a topic or discuss the WebSocket setup, Redis bridge, and marker updates, [reach out directly](/en/contact/). You can follow future posts via [RSS](/en/writing/index.xml).

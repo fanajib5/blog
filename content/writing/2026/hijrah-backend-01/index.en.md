@@ -69,7 +69,7 @@ This decision shaped every episode that follows. Why parity-first saved so much 
 
 ## The Map
 
-The series has eight episodes plus one epilogue. If you're reading this and the next ones are already out, then everything went live at once, as planned hehe:
+The series has eight episodes plus one epilogue:
 
 2. **Anatomy of a 15-second endpoint**: four wrong hypotheses before the real culprit showed up somewhere completely unexpected.
 3. **Porting dozens of GPS protocol parsers**: replacing the code that reads binary packets from all kinds of trackers, without corrupting data for a live fleet.

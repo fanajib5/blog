@@ -18,13 +18,13 @@ _"Ini cuma bug kecil kan? Paling 5 menit selesai."_
 
 Pernah denger kalimat ini? Atau variasinya: _"Tinggal ganti satu baris doang, kan?"_ dan _"Kok bisa seharian cuma buat fix ini?"_
 
-Kalau kamu _developer_, kemungkinan besar pernah dengar dari atasan, _project manager_, atau _client_. Saya sendiri sudah beberapa kali, dan jujur reaksi pertama saya dulu cuma senyum kecut hehe. Padahal mereka memang tidak wajib tahu apa itu _N+1 query_. Yang perlu mereka tahu cuma **kenapa sesuatu yang kelihatannya sepele bisa lama**.
+Kalau kamu _developer_, kemungkinan besar pernah dengar dari atasan, _project manager_, atau _client_. Saya sendiri sudah beberapa kali, dan jujur reaksi pertama saya dulu cuma senyum kecut hehe. Padahal mereka memang tidak wajib tahu apa itu _N+1 query_. Yang perlu mereka tahu cuma kenapa sesuatu yang kelihatannya sepele bisa lama.
 
 Nah, mari saya ceritakan apa saja yang bisa terjadi di balik bug yang kelihatannya sepele itu, lalu cara saya menjelaskannya.
 
 ## Anatomi "1 Bug = 3 Hari"
 
-Misalnya ada _bug_: **data laporan tidak muncul di dashboard**. Sekilas kelihatan gampang, tinggal benerin tampilannya, kan?
+Misalnya ada _bug_: data laporan tidak muncul di dashboard. Sekilas kelihatan gampang, tinggal benerin tampilannya, kan?
 
 Ternyata setelah diperiksa:
 
@@ -34,7 +34,7 @@ Ternyata setelah diperiksa:
 4. **Data yang sudah ada harus dimigrasi**: skema berubah, jadi data lama ikut disesuaikan.
 5. **Harus di-test**: bukan cuma _test case_ baru, tapi juga memastikan fitur lama tidak ikut rusak.
 
-Jadi yang tadinya kelihatan _"data tidak muncul"_ ternyata rantainya begini: **bug di _query_ → _race condition_ → perubahan skema → migrasi data → _testing_ end-to-end**. Dari "ganti satu baris" jadi menyentuh 4 _layer_ sistem. Ya... lumayan juga hahaha.
+Jadi yang tadinya kelihatan _"data tidak muncul"_ ternyata rantainya begini: bug di _query_ → _race condition_ → perubahan skema → migrasi data → _testing_ end-to-end. Dari "ganti satu baris" jadi menyentuh 4 _layer_ sistem. Ya... lumayan juga hahaha.
 
 ### Analogi Rumah Bocor
 
@@ -44,10 +44,10 @@ Pemilik rumah pikir: _"Ah, tinggal cat ulang. 30 menit beres."_
 
 Tapi setelah diperiksa ternyata:
 
-- Noda di dinding karena **pipa di balik tembok bocor**
-- Pipa bocor karena **sambungannya sudah berkarat**
-- Sambungan berkarat karena **ventilasi di atap tersumbat**, jadi uap air menumpuk
-- Untuk memperbaiki semuanya, **atap harus dibuka dulu**, baru ganti pipa, baru cat ulang dinding
+- Noda di dinding karena pipa di balik tembok bocor
+- Pipa bocor karena sambungannya sudah berkarat
+- Sambungan berkarat karena ventilasi di atap tersumbat, jadi uap air menumpuk
+- Untuk memperbaiki semuanya, atap harus dibuka dulu, baru ganti pipa, baru cat ulang dinding
 
 Pemilik rumah melihat noda. Tukang melihat pipa, sambungan, ventilasi, dan atap. Masalahnya sama, tapi yang kelihatan oleh masing-masing beda.
 
@@ -64,9 +64,9 @@ Jangan berhenti di istilah teknis. Jelaskan dampaknya.
 **Kurang efektif:**
 > _"Ada N+1 query di endpoint laporan. Setiap kali load, dia query satu-satu ke database. Kalau datanya 1000 row, berarti 1001 query. Makanya lambat."_
 
-Daripada cuma menyebut jumlah _query_, ceritakan **dampaknya ke bisnis**.
+Daripada cuma menyebut jumlah _query_, ceritakan dampaknya ke bisnis.
 
-**Lebih efektif:**
+**Lebih efektif (angka hanya ilustrasi):**
 > _"Sistem sekarang mengambil data satu per satu, padahal datanya bisa ratusan. Jadi makin banyak data, makin lambat. Kalau dibiarkan, saat user mencapai seribu, halaman laporan bisa load sampai 30 detik. User akan mengira sistemnya error lalu pergi."_
 
 Contohnya:
@@ -91,11 +91,11 @@ Beberapa analogi yang sering saya pakai:
 - **_Race condition_** = dua orang mau masuk lewat pintu yang sama dari arah berlawanan. Kalau tidak ada aturan siapa duluan, ya saling halang.
 - **_Deployment_** = ganti ban mobil sambil jalan. Harus hati-hati supaya penumpang tidak merasa.
 
-Kuncinya: analogi harus dari dunia yang **familiar** buat pendengarnya. Kalau atasanmu orang keuangan, pakai analogi investasi. Kalau orang _marketing_, pakai analogi _campaign_.
+Kuncinya: analogi harus dari dunia yang familiar buat pendengarnya. Kalau atasanmu orang keuangan, pakai analogi investasi. Kalau orang _marketing_, pakai analogi _campaign_.
 
 ### 3. Kaitkan ke Prioritas Mereka
 
-Hubungkan penjelasanmu dengan hal yang perlu mereka putuskan, seperti **deadline, budget, dan risiko**:
+Hubungkan penjelasanmu dengan hal yang perlu mereka putuskan, seperti deadline, budget, dan risiko (angka di contoh pertama hanya ilustrasi):
 
 - _"Kalau kita fix sekarang dengan 2 hari, kita mencegah downtime yang bisa 10x lebih mahal nanti."_
 - _"Ini bukan soal bikin fitur baru, tapi memastikan fitur yang sudah jalan tidak tiba-tiba mati."_

@@ -23,7 +23,7 @@ I officially became a student of [Prof. Erma Suryani, ST., MT., Ph.D.](https://w
 
 After asking for her contact through the department administrative staff, I promptly contacted Prof. Erma. Introducing myself as her new student while also asking about academic advising and filling out the Study Plan Form (FRS).
 
-She replied to my message without waiting long. A quite different experience compared to during my D3&mdash;_Ehem_. By the way, Prof. Erma immediately approved it.
+She replied to my message without waiting long. A quite different experience compared to during my D3 (_Ehem_). By the way, Prof. Erma immediately approved it.
 
 My parents asked about the possibility of me completing my studies in three semesters. This made me have to hold the thesis proposal exam in this second semester.
 
@@ -67,7 +67,7 @@ Without realizing it, semester 4 lectures had started. This made me pass three o
 
 Seeing me every day just wandering around without working on the thesis, my mother scolded me. But I made the excuse that I was still tired from the dense lectures in semester 2.
 
-A series of activities like seeking entertainment, relieving fatigue/stress, calming the mind, to the bad thought that I still had "_spare_ 1 semester". Especially in the middle of semester 3, the frustration and fear of experiences related to "woman problems" also&mdash;_Ehem_. In essence, all that was an excuse so I could procrastinate and be lazy.
+A series of activities like seeking entertainment, relieving fatigue/stress, calming the mind, to the bad thought that I still had "_spare_ 1 semester". Especially in the middle of semester 3, the frustration and fear of experiences related to "woman problems" also (_Ehem_). In essence, all that was an excuse so I could procrastinate and be lazy.
 
 As a result, I again worked on the thesis half-heartedly but with full awareness that thesis research is almost entirely my responsibility.
 

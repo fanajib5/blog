@@ -23,7 +23,7 @@ Saya pun resmi menjadi mahasiswa bimbingan [Prof. Erma Suryani, ST., MT., Ph.D.]
 
 Setelah meminta kontak beliau lewat staf tata usaha jurusan, saya menghubungi Prof. Erma dengan sigap. Memperkenalkan diri saya sebagai mahasiswa bimbingan beliau yang baru sekaligus menanyakan terkait perwalian dan pengisian Formulir Rencana Studi (FRS).
 
-Beliau pun membalas pesan saya tanpa menunggu waktu lama. Pengalaman yang cukup berbeda dibandingkan saat D3&mdash;_Ehem_. Omong-omong, Prof. Erma pun langsung menyetujinya.
+Beliau pun membalas pesan saya tanpa menunggu waktu lama. Pengalaman yang cukup berbeda dibandingkan saat D3 (_Ehem_). Omong-omong, Prof. Erma pun langsung menyetujinya.
 
 Orang tua menanyakan kemungkinan saya menyelesaikan studi dalam tiga semester. Sehingga membuat saya harus melaksakan ujian proposal tesis di semester dua ini.
 
@@ -67,13 +67,13 @@ Tanpa disadari, perkuliahan semesester 4 sudah berjalan. Membuat saya melewati t
 
 Melihat saya yang setiap hari hanya luntang-lantung dengan tanpa mengerjakan tesis, ibu pun menegur. Namun saya berdalih masih lelah dengan padatnya perkuliahan di semester 2.
 
-Rentetan kegiatan seperti mencari hiburan, menghilangkan lelah/stres, menenangkan pikiran, hingga pemikiran busuk bahwa saya masih ada "_spare_ 1 semester". Apalagi di tengah semester 3 ini, kekesalan dan ketakutan akan pengalaman yang berkaitan dengan "masalah wanita" pun&mdash;_Ehem_. Pada intinya semua itu sebagai dalih agar saya dapat menunda dan bermalas-malasan.
+Rentetan kegiatan seperti mencari hiburan, menghilangkan lelah/stres, menenangkan pikiran, hingga pemikiran busuk bahwa saya masih ada "_spare_ 1 semester". Apalagi di tengah semester 3 ini, kekesalan dan ketakutan akan pengalaman yang berkaitan dengan "masalah wanita" pun (_Ehem_). Pada intinya semua itu sebagai dalih agar saya dapat menunda dan bermalas-malasan.
 
 Alhasil, saya lagi-lagi mengerjakan tesis dengan setengah hati namun dengan penuh kesadaran bahwa penelitian tesis adalah hampir sepenuhnya menjadi tanggung jawab saya.
 
 Di sini juga saya merasakan pengalaman dosen pembimbing yang memberikan kebebasan pada mahasiswanya. Kebebasan dalam artian apa pun, mau mengerjakan tesis seperti apa, bahkan tidak mengerjakan pun sepertinya tidak apa-apa.
 
-Apa yang saya alami itu berdampak proses pengerjaan saya pun jadi sangat lambat. Terasa saya melakukan bimbingan tesis hanya dua pekan hingga sebulan sekali.
+Semua itu membuat pengerjaan tesis saya jadi sangat lambat. Rasanya saya hanya bimbingan dua pekan hingga sebulan sekali.
 
 Ketika melihat kesempatan dalam mengatasi hambatan dalam pengerjaan tesis pun, saya dengan polosnya berkata bahwa harus melakukan studi lapangan sebelum ujian tengah semester. Tidak menyadari seberapa lambat progres pengerjaan tesis saya sendiri.
 
@@ -85,7 +85,7 @@ Berkali-kali saya terjebak kegiatan-kegiatan itu lagi dan menunda pengerjaan tes
 
 Kegiatan dengan fase-fase yang berulang seperti itu terus terjadi. Progres pengerjaan tesis masih saya dorong sebisa mungkin agar dapat melakukan sidang tesis di semester ini. Lebih baik selesai dengan hasil seadanya. "Lolos" lebih baik dari "lulus", begitulah pikir saya.
 
-> 'Karena "lolos" berarti hanya sekedar selesai dengan hasil seadanya, sedangkan "lulus" berarti mempunyai hasil yang baik dan dapat dikatakan layak.' <cite>ungkapan konyol teman-teman kelas D3</cite>*
+> 'Karena "lolos" berarti hanya sekadar selesai dengan hasil seadanya, sedangkan "lulus" berarti mempunyai hasil yang baik dan dapat dikatakan layak.' <cite>ungkapan konyol teman-teman kelas D3</cite>*
 
 Dengan saya yang mempercepat pengerjaan tesis dengan gila-gilaan, model penelitian tesis saya pun selesai tepat dua pekan sebelum batas akhir pendaftaran. Bersamaan dengan sesi bimbingan tesis terakhir dengan Prof. Erma.
 
@@ -99,9 +99,9 @@ Dosen pembimbing yang sangat ketat dan memberikan "simulasi dunia nyata" (D3), h
 
 Saya beruntung karena masih mendapatkan kesempatan mendaftar sidang tesis di pekan terakhir. Terutama setelah menghubungi asisten laboratorium yang bertanggung jawab membantu untuk menguruskan jadwal sidang tesis saya.
 
-Semua berkas yang dibutuhkan sudah saya unggah dan kini hanya tinggal menunggu jadwal dirilis. Namun hingga hari Sabtu masih belum ada kejelasan jawal sidang tesis saya. Padahal saat proposal tesis dulu, pihak lab merilis jadwalnya juga hari Sabtu.
+Semua berkas yang dibutuhkan sudah saya unggah dan kini hanya tinggal menunggu jadwal dirilis. Namun hingga hari Sabtu masih belum ada kejelasan jadwal sidang tesis saya. Padahal saat proposal tesis dulu, pihak lab merilis jadwalnya juga hari Sabtu.
 
-Saya pun menanyakannya pada asisten lab saat malam hari. Dan, _fuala_ jadwal sidang tesis saya adalah hari senin.. pukul 8 pagi haha. Sungguh sebuah kejutan!
+Saya pun menanyakannya pada asisten lab saat malam hari. Dan, _voila_, jadwal sidang tesis saya adalah hari Senin pukul 8 pagi haha. Sungguh sebuah kejutan!
 
 Dan, _alhamdulillah_ untuk sekali lagi saya berhasil "lolos" dengan membawa topik penelitian "Pemodelan _System Dynamics_" yang sekaligus menjadi bidang keahlian Prof. Erma.
 
@@ -117,8 +117,8 @@ Terlepas dari itu semua, saya bersyukur dapat melewati seminar akhir sidang tesi
 
 Setelah melalui satu tahun ajaran dengan banyak hal, saya sangat menyadari bahwa penting untuk mempunyai sifat persistensi, selain motivasi. Karena berdasarkan [referensi](https://jurnal.stiaindragiri.ac.id/site/index.php/jiaganis/article/view/21), motivasi adalah sesuatu yang membangkitkan dan mengarahkan seseorang. Sedangkan persistensi adalah usaha terus-menerus seseorang menuju suatu tujuan.
 
-Setiap orang mempunyai perlakuan yang berbeda, begitu juga dengan dosen. Ada dosen yang megetahui bahwa laki-laki akan menjadi pemimpin keluarga, sehingga beliau mendidik lebih keras pada mahasiswa bimbingan laki-laki dibandingkan yang perempuan. Ada dosen yang tidak mengapa kalau mahasiswa bimbingannya telat sidang, asal dia tidak kesulitan dan tergesa-gesa. Ada dosen yang memberikan kebebasan pada mahasiswa bimbingannya, tidak menagih progres mahasiswanya, hingga mengawasi seperlunya asal mahasiswanya masih _on-track_.
+Setiap orang mempunyai perlakuan yang berbeda, begitu juga dengan dosen. Ada dosen yang mengetahui bahwa laki-laki akan menjadi pemimpin keluarga, sehingga beliau mendidik lebih keras pada mahasiswa bimbingan laki-laki dibandingkan yang perempuan. Ada dosen yang tidak mengapa kalau mahasiswa bimbingannya telat sidang, asal dia tidak kesulitan dan tergesa-gesa. Ada dosen yang memberikan kebebasan pada mahasiswa bimbingannya, tidak menagih progres mahasiswanya, hingga mengawasi seperlunya asal mahasiswanya masih _on-track_.
 
-Terima kasih bagi yang sudah tersasar ke sini dan membaca curahan hati penulis hehe. Semoga Anda diberikan kesehatan dan rezeki yang berkah! Aamiin.
+Terima kasih bagi yang sudah tersasar ke sini dan membaca curahan hati penulis hehe. Semoga kamu diberikan kesehatan dan rezeki yang berkah! Aamiin.
 
 Sekian. Salam.

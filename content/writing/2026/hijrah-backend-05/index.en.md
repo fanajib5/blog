@@ -23,7 +23,7 @@ In [episode two](/en/writing/2026/hijrah-backend-02/), the query was innocent. I
 
 The victim: an endpoint counting alerts per device. Its alert table holds tens of millions of rows,[^2] and on top of it sits a composite index: (date, device, alert type). Read the endpoint's needs, "count alerts per device per type, within a date range", and that index looks like it was built for exactly this query. Someone in the past understood the problem perfectly.
 
-My favorite part only came up while writing this episode: the database schema has **three copies of the same index**. Different names, identical contents. Apparently three people at three different points in time added it without checking the schema first hahaha. So the index was not just there, there were too many of them.
+My favorite part only came up while writing this episode: the database schema has **three copies of the same index**. Different names, identical contents. Apparently three people at three different points in time added it without checking the schema first hahaha. So the problem wasn't a missing index; there were too many copies of it.
 
 Yet the query still didn't use it. A full table scan across tens of millions of rows left the endpoint crawling at around 10 seconds. The right index was there, but the query couldn't use it.
 

@@ -224,8 +224,6 @@ Di tes browser, satu device punya satu marker, lalu koordinatnya diperbarui seti
 
 ## Seri Ini Selesai, Terus Apa?
 
-Nah, enam artikel ini sekarang membentuk satu alur backend GPS, dari byte mentah di socket sampai titik yang bergerak di peta. Saya berencana menyatukan seri ini jadi **ebook gratis "Membangun GPS Backend dengan Go"**. Info rilisnya nanti saya bagikan lewat [RSS](/writing/index.xml) atau [Contact](/contact/).
+Nah, enam artikel ini sekarang membentuk satu alur backend GPS, dari byte mentah di socket sampai titik yang bergerak di peta. Keenamnya juga sudah saya satukan menjadi **ebook gratis "Membangun GPS Backend dengan Go"** yang bisa diunduh di halaman [Resources](/resources/).
 
-Untuk seri berikutnya, saya sedang mempertimbangkan antrean pesan (RabbitMQ/Kafka), API dengan Fiber + pgx, atau deployment Coolify. Kalau ada yang lebih ingin kamu baca, [bilang saja](/contact/).
-
-Kalau ingin membahas WebSocket, Redis, atau cara marker diperbarui, [hubungi saya](/contact/). Tulisan berikutnya bisa diikuti lewat [RSS](/writing/index.xml).
+Untuk seri berikutnya, saya sedang mempertimbangkan antrean pesan (RabbitMQ/Kafka), API dengan Fiber + pgx, atau deployment Coolify. Kalau ingin mengusulkan topik atau membahas WebSocket, Redis, dan cara marker diperbarui, [hubungi saya](/contact/). Tulisan berikutnya bisa diikuti lewat [RSS](/writing/index.xml).

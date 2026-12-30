@@ -187,7 +187,7 @@ In this test, a one-day chunk shrank from 2,856 kB to **24 kB**. The synthetic d
 - **Use continuous aggregates for reporting.** Summarize in the background so the dashboard does not have to calculate everything again. In the local test above, the summary query dropped from 158 ms to 0.5 ms on a small dataset.
 - **Think about compression and retention early.** How long to keep data is a business decision too. Do not wait until storage is full to ask, "do we still need last year's data?"
 
-The coordinates are stored and queryable now. Fleet tracking also needs to answer questions like "Did my vehicle leave the delivery zone?" In [Part 5](/en/writing/2026/geofencing-postgis/), I will get into geofencing with PostGIS, polygons, `ST_Contains`, and detecting when a vehicle enters or leaves an area.
+The coordinates are stored and queryable now. Fleet tracking also needs to answer questions like "Did my vehicle leave the delivery zone?" In [Part 5](/en/writing/2026/geofencing-postgis/), I will get into geofencing with PostGIS, polygons, `ST_Within`, and detecting when a vehicle enters or leaves an area.
 
 ## What's Next
 

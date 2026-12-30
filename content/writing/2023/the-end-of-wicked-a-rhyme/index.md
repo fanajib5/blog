@@ -35,4 +35,4 @@ And the commanded angels will bear the Throne of your Lord<br/>
 Don't go to sleep tonight, darling, hold me in your arms<br/>
 These will be our final days and I can't let go<br/>
 
-_This rhyme was inspired by "The Wick** End &mdash; Aven\*\*d Sevenf\*\*d"._
+_This rhyme was inspired by "The Wick** End - Aven\*\*d Sevenf\*\*d"._

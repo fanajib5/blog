@@ -79,11 +79,9 @@ Waktu itu saya mengumumkan pekerjaan selesai dengan keyakinan yang belum penuh, 
 
 ## Catatan yang Saya Bawa Pulang
 
-1. **_Porting_ kode biner itu, beda satu _byte_ = beda dunia.** Bandingkan file demi file, jangan menyamaratakan pola antar file yang "kelihatannya sama".
-2. **Paham dulu, baru _patch_.** _Band-aid_ yang saya buang di sembilan file sekaligus harus saya _revert_ di hari yang sama. Mahalnya bukan di jamnya, tapi di percaya dirinya.
-3. **Pola yang konsisten itu detektor.** Beku = _device_, acak = _drift_, konsisten-persis = curigai _parser_.
-4. **"Selesai" itu hipotesis sampai diverifikasi.** Itu normal. Yang tidak normal adalah berhenti memverifikasi.
-5. **Migrasi mencakup data lama.** Kode baru yang benar harus diikuti pembersihan jejak salah yang tertinggal.
+Saat mem-_port_ kode biner, beda satu _byte_ bisa berarti beda dunia, jadi file perlu dibandingkan satu per satu tanpa menyamaratakan pola antar file yang "kelihatannya sama". Saya juga belajar untuk paham dulu sebelum mem-_patch_: _band-aid_ yang saya buang di sembilan file sekaligus harus saya _revert_ di hari yang sama, dan mahalnya bukan di jam kerja, melainkan di rasa percaya diri yang telanjur terlalu tinggi.
+
+Pola yang konsisten juga bisa jadi detektor: data beku mengarah ke _device_, pola acak mengarah ke _drift_, sedangkan pola yang konsisten persis membuat _parser_ patut dicurigai. Di luar itu, "selesai" pada dasarnya hipotesis sampai diverifikasi, dan migrasi tetap mencakup pembersihan jejak data lama yang telanjur salah.
 
 Episode keempat berangkat dari pertanyaan yang muncul di sini: kapan kode lama dianggap sebagai acuan, dan apa jadinya kalau "perbaikan" malah harus saya hapus sendiri?
 

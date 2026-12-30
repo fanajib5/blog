@@ -105,10 +105,9 @@ Aturan yang ditegakkan dengan rasa takut mungkin ditaati, tapi aturan yang tidak
 
 ## Catatan Akhir
 
-1. **Spesifikasi terbaik untuk migrasi adalah kode lama itu sendiri.** Selalu _up-to-date_, tidak bisa bohong, dan bisa dijalankan sebagai pembanding.
-2. **Setia lebih penting daripada unggul.** Perbaikan boleh datang nanti, setelah sistem baru stabil, sebagai keputusan terpisah.
-3. **Pengecualian parity harus sadar dan tercatat.** Default-nya tiru, dan yang tidak ditiru harus bisa dijelaskan alasannya.
-4. **Aturan dependensi yang bagus berisi alasan, bukan angka.** "Standar library saja" terdengar disiplin, tapi "tiap dependensi wajib punya alasan" yang benar-benar bisa dijalankan.
+Selama masa migrasi, spesifikasi terbaik adalah kode lama itu sendiri karena selalu _up-to-date_, tidak bisa bohong, dan bisa dijalankan sebagai pembanding. Perbaikan boleh datang nanti sebagai keputusan terpisah setelah sistem baru stabil, dan setiap pengecualian parity perlu diambil secara sadar serta tercatat alasannya.
+
+Untuk aturan dependensi, yang benar-benar bisa dijalankan adalah alasan yang jelas, bukan angka target. "Standar library saja" terdengar disiplin, tetapi "tiap dependensi wajib punya alasan" jauh lebih realistis dijalani.
 
 Episode berikutnya kita ke dapur _database_: _query_ ber-_index_ yang memilih tidak memakainya, dan pembungkus `DATE()` yang memperlambat tabel berisi puluhan juta baris.
 

@@ -69,7 +69,7 @@ Keputusan ini yang menentukan arah semua episode berikutnya. Kenapa parity-first
 
 ## Peta Perjalanan
 
-Seri ini isinya delapan episode plus satu epilog. Kalau kamu baca ini dan episode selanjutnya sudah terbit, berarti semuanya tayang serentak sesuai rencana hehe:
+Seri ini isinya delapan episode plus satu epilog:
 
 2. **Anatomi _endpoint_ 15 detik**: empat hipotesis salah dulu, baru penyebab aslinya ketemu di tempat yang sama sekali tidak terduga.
 3. **Mem-_port_ puluhan _parser_ protokol GPS**: mengganti kode pembaca paket biner dari berbagai merek _tracker_, tanpa merusak data armada yang sudah jalan.
